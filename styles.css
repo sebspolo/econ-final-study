@@ -160,3 +160,19 @@ h2{font-size:17px;margin:26px 0 10px;color:var(--navy)}
 .modal{background:#fff;border-radius:12px;padding:24px;width:min(440px,92vw)}
 .modal h3{margin:0 0 8px;color:var(--navy)}
 .modal .row{justify-content:flex-end}
+
+.choice.locked{cursor:default}
+.choice.locked:hover{border-color:#9aa5b8}
+.choice.right:hover{border-color:var(--green)}.choice.wrong:hover{border-color:var(--red)}
+.modes{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.modes label{display:block;margin:8px 0;cursor:pointer}
+.modes .note{display:block;margin-left:24px}
+.hentry{margin-bottom:10px}
+.hentry .item{margin-bottom:0}
+.hentry .item.open{border-color:var(--blue);border-radius:10px 10px 0 0}
+.chev{margin-left:8px;color:var(--muted)}
+.hpanel{background:#fff;border:1px solid var(--blue);border-top:0;border-radius:0 0 10px 10px;padding:14px 18px}
+.hboxes{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.hb{width:34px;height:30px;border-radius:5px;color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.hb.g{background:var(--green)}.hb.r{background:var(--red)}
+.hsum{font-size:14px;color:var(--muted);margin-bottom:12px}

@@ -1,0 +1,390 @@
+[
+ {
+  "id": "C3Q-01",
+  "question": "Markets, viewed from the perspective of the supply and demand model,",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "assume many buyers and many sellers of a standardized product."
+   },
+   {
+    "letter": "B",
+    "text": "assume market power so that buyers and sellers bargain with one another."
+   },
+   {
+    "letter": "C",
+    "text": "do not exist in the real-world economy."
+   },
+   {
+    "letter": "D",
+    "text": "are approximated by markets in which a single seller determines price."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "assume many buyers and many sellers of a standardized product.",
+  "chapter": "C3",
+  "exam": "quiz",
+  "source_type": "quiz",
+  "source_file": "ECO1001 In-Class Work C3_AK.docx",
+  "source_question_number": 1,
+  "image": null,
+  "needs_image": false,
+  "ambiguous_chapters": [],
+  "notes": ""
+ },
+ {
+  "id": "C3Q-02",
+  "question": "The law of demand states that, other things equal,",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "price and quantity demanded are inversely related."
+   },
+   {
+    "letter": "B",
+    "text": "the larger the number of buyers in a market, the lower will be the product price."
+   },
+   {
+    "letter": "C",
+    "text": "price and quantity demanded are directly related."
+   },
+   {
+    "letter": "D",
+    "text": "consumers will buy more of a product at high prices than at low prices."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "price and quantity demanded are inversely related.",
+  "chapter": "C3",
+  "exam": "quiz",
+  "source_type": "quiz",
+  "source_file": "ECO1001 In-Class Work C3_AK.docx",
+  "source_question_number": 2,
+  "image": null,
+  "needs_image": false,
+  "ambiguous_chapters": [],
+  "notes": ""
+ },
+ {
+  "id": "C3Q-03",
+  "question": "Economists use the term \"demand\" to refer to",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "a particular price-quantity combination on a stable demand curve."
+   },
+   {
+    "letter": "B",
+    "text": "the total amount spent on a particular commodity over a fixed time period."
+   },
+   {
+    "letter": "C",
+    "text": "an upward sloping line on a graph that relates consumer purchases and product price."
+   },
+   {
+    "letter": "D",
+    "text": "a schedule of various combinations of market prices and quantities demanded."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "a schedule of various combinations of market prices and quantities demanded.",
+  "chapter": "C3",
+  "exam": "quiz",
+  "source_type": "quiz",
+  "source_file": "ECO1001 In-Class Work C3_AK.docx",
+  "source_question_number": 3,
+  "image": null,
+  "needs_image": false,
+  "ambiguous_chapters": [],
+  "notes": ""
+ },
+ {
+  "id": "C3Q-04",
+  "question": "(Advanced analysis) The equation for the demand curve in the diagram shown",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "is P = 70 − Q."
+   },
+   {
+    "letter": "B",
+    "text": "is P = 35 − 2Q."
+   },
+   {
+    "letter": "C",
+    "text": "is P = 35 − .5Q."
+   },
+   {
+    "letter": "D",
+    "text": "cannot be determined from the information given."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "is P = 35 − .5Q.",
+  "chapter": "C3",
+  "exam": "quiz",
+  "source_type": "quiz",
+  "source_file": "ECO1001 In-Class Work C3_AK.docx",
+  "source_question_number": 4,
+  "image": "images/C3Q-04.png",
+  "needs_image": false,
+  "ambiguous_chapters": [],
+  "notes": "Image is a graph of a linear demand curve (vertical intercept 35, horizontal intercept 70)."
+ },
+ {
+  "id": "C3Q-05",
+  "question": "The law of supply indicates that, other things equal,",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "producers will offer more of a product at high prices than at low prices."
+   },
+   {
+    "letter": "B",
+    "text": "the product supply curve is downward sloping."
+   },
+   {
+    "letter": "C",
+    "text": "consumers will purchase less of a good at high prices than at low prices."
+   },
+   {
+    "letter": "D",
+    "text": "producers will offer more of a product at low prices than at high prices."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "producers will offer more of a product at high prices than at low prices.",
+  "chapter": "C3",
+  "exam": "quiz",
+  "source_type": "quiz",
+  "source_file": "ECO1001 In-Class Work C3_AK.docx",
+  "source_question_number": 5,
+  "image": null,
+  "needs_image": false,
+  "ambiguous_chapters": [],
+  "notes": ""
+ },
+ {
+  "id": "C3Q-06",
+  "question": "Increasing marginal cost of production explains",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "the law of demand."
+   },
+   {
+    "letter": "B",
+    "text": "the income effect."
+   },
+   {
+    "letter": "C",
+    "text": "why the supply curve is upward sloping."
+   },
+   {
+    "letter": "D",
+    "text": "why the demand curve is downward sloping."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "why the supply curve is upward sloping.",
+  "chapter": "C3",
+  "exam": "quiz",
+  "source_type": "quiz",
+  "source_file": "ECO1001 In-Class Work C3_AK.docx",
+  "source_question_number": 6,
+  "image": null,
+  "needs_image": false,
+  "ambiguous_chapters": [],
+  "notes": ""
+ },
+ {
+  "id": "C3Q-07",
+  "question": "Refer to the table (see below). If demand is represented by columns (3) and (1) and supply is represented by columns (3) and (4), equilibrium price and quantity will be\n\n| (1) Qd | (2) Qd | (3) Price | (4) Qs | (5) Qs |\n|---|---|---|---|---|\n| 50 | 40 | $10 | 70 | 80 |\n| 60 | 50 | $9 | 60 | 70 |\n| 80 | 60 | $8 | 50 | 60 |\n| 90 | 70 | $7 | 40 | 50 |\n| 100 | 80 | $6 | 30 | 40 |",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "$10 and 60 units."
+   },
+   {
+    "letter": "B",
+    "text": "$9 and 60 units."
+   },
+   {
+    "letter": "C",
+    "text": "$8 and 80 units."
+   },
+   {
+    "letter": "D",
+    "text": "$8 and 60 units."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "$9 and 60 units.",
+  "chapter": "C3",
+  "exam": "quiz",
+  "source_type": "quiz",
+  "source_file": "ECO1001 In-Class Work C3_AK.docx",
+  "source_question_number": 7,
+  "image": null,
+  "needs_image": false,
+  "ambiguous_chapters": [],
+  "notes": "Table is included in question text as markdown."
+ },
+ {
+  "id": "C3Q-08",
+  "question": "Allocative efficiency refers to",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "the use of the least-cost method of production."
+   },
+   {
+    "letter": "B",
+    "text": "the production of the product mix most wanted by society."
+   },
+   {
+    "letter": "C",
+    "text": "the full employment of all available resources."
+   },
+   {
+    "letter": "D",
+    "text": "production at some point inside of the production possibilities curve."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "the production of the product mix most wanted by society.",
+  "chapter": "C3",
+  "exam": "quiz",
+  "source_type": "quiz",
+  "source_file": "ECO1001 In-Class Work C3_AK.docx",
+  "source_question_number": 8,
+  "image": null,
+  "needs_image": false,
+  "ambiguous_chapters": [],
+  "notes": "Allocative efficiency is also a C1 topic; kept as C3 because it comes from the C3 quiz."
+ },
+ {
+  "id": "C3Q-09",
+  "question": "In a competitive market, every consumer willing to pay the market price can buy a product and every producer willing to sell the product at that price can sell it.",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "True"
+   },
+   {
+    "letter": "B",
+    "text": "False"
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "True",
+  "chapter": "C3",
+  "exam": "quiz",
+  "source_type": "quiz",
+  "source_file": "ECO1001 In-Class Work C3_AK.docx",
+  "source_question_number": 9,
+  "image": null,
+  "needs_image": false,
+  "ambiguous_chapters": [],
+  "notes": "True/false: A=True, B=False. Answer key says TRUE."
+ },
+ {
+  "id": "C3Q-10",
+  "question": "Which of the following statements is correct?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "If demand increases and supply decreases, equilibrium price will fall."
+   },
+   {
+    "letter": "B",
+    "text": "If supply increases and demand decreases, equilibrium price will fall."
+   },
+   {
+    "letter": "C",
+    "text": "If demand decreases and supply increases, equilibrium price will rise."
+   },
+   {
+    "letter": "D",
+    "text": "If supply declines and demand remains constant, equilibrium price will fall."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "If supply increases and demand decreases, equilibrium price will fall.",
+  "chapter": "C3",
+  "exam": "quiz",
+  "source_type": "quiz",
+  "source_file": "ECO1001 In-Class Work C3_AK.docx",
+  "source_question_number": 10,
+  "image": null,
+  "needs_image": false,
+  "ambiguous_chapters": [],
+  "notes": ""
+ },
+ {
+  "id": "C3Q-11",
+  "question": "A price ceiling is a",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "maximum price set by government and designed to help consumers"
+   },
+   {
+    "letter": "B",
+    "text": "minimum price set by government and designed to help consumers"
+   },
+   {
+    "letter": "C",
+    "text": "maximum price set by government and is designed to aid producers."
+   },
+   {
+    "letter": "D",
+    "text": "minimum price set by government and is designed to aid producers."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "maximum price set by government and designed to help consumers",
+  "chapter": "C3",
+  "exam": "quiz",
+  "source_type": "quiz",
+  "source_file": "ECO1001 In-Class Work C3_AK.docx",
+  "source_question_number": 11,
+  "image": null,
+  "needs_image": false,
+  "ambiguous_chapters": [],
+  "notes": ""
+ },
+ {
+  "id": "C3Q-12",
+  "question": "(#EconomicsForYou) Uber's dynamic pricing",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "prevents regulated taxi drivers from changing their fares."
+   },
+   {
+    "letter": "B",
+    "text": "keeps the market for rides in equilibrium by constantly adjusting fares to supply and demand conditions."
+   },
+   {
+    "letter": "C",
+    "text": "creates long wait times for consumers wanting rides at peak demand times."
+   },
+   {
+    "letter": "D",
+    "text": "results in ride pricing that is unfair to consumers."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "keeps the market for rides in equilibrium by constantly adjusting fares to supply and demand conditions.",
+  "chapter": "C3",
+  "exam": "quiz",
+  "source_type": "quiz",
+  "source_file": "ECO1001 In-Class Work C3_AK.docx",
+  "source_question_number": 12,
+  "image": null,
+  "needs_image": false,
+  "ambiguous_chapters": [],
+  "notes": ""
+ }
+]

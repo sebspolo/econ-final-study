@@ -25,7 +25,8 @@
   "chapter": "C9",
   "source_type": "exam",
   "source": "Test 3",
-  "source_number": 1
+  "source_number": 1,
+  "lock_choices": true
  },
  {
   "id": "T3-02",

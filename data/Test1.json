@@ -53,7 +53,8 @@
   "chapter": "C1",
   "source_type": "exam",
   "source": "Test 1",
-  "source_number": 2
+  "source_number": 2,
+  "lock_choices": true
  },
  {
   "id": "T1-03",
@@ -1130,7 +1131,8 @@
   "chapter": "C3",
   "source_type": "exam",
   "source": "Test 1",
-  "source_number": 40
+  "source_number": 40,
+  "lock_choices": true
  },
  {
   "id": "T1-41",

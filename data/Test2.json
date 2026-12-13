@@ -563,7 +563,8 @@
   "chapter": "C4",
   "source_type": "exam",
   "source": "Test 2",
-  "source_number": 21
+  "source_number": 21,
+  "lock_choices": true
  },
  {
   "id": "T2-22",

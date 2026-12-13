@@ -1,0 +1,369 @@
+[
+  {
+    "id": "C9Q-01",
+    "question": "Economic cost can best be defined as",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "any contractual obligation that results in a flow of money expenditures from an enterprise to resource suppliers."
+      },
+      {
+        "letter": "B",
+        "text": "any contractual obligation to labor or material suppliers."
+      },
+      {
+        "letter": "C",
+        "text": "a payment that must be made to obtain and retain the services of a resource."
+      },
+      {
+        "letter": "D",
+        "text": "all costs exclusive of payments to fixed factors of production."
+      }
+    ],
+    "correct_letter": "C",
+    "correct_text": "a payment that must be made to obtain and retain the services of a resource.",
+    "chapter": "C9",
+    "source_type": "quiz",
+    "source": "C9 quiz",
+    "source_number": 1
+  },
+  {
+    "id": "C9Q-02",
+    "question": "Which of the following is not an example of an economic cost?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "wage payments to workers"
+      },
+      {
+        "letter": "B",
+        "text": "the sales of the firm"
+      },
+      {
+        "letter": "C",
+        "text": "the income the entrepreneur must receive to continue to operate the business"
+      },
+      {
+        "letter": "D",
+        "text": "All of these are economic costs."
+      }
+    ],
+    "correct_letter": "B",
+    "correct_text": "the sales of the firm",
+    "chapter": "C9",
+    "source_type": "quiz",
+    "source": "C9 quiz",
+    "source_number": 2
+  },
+  {
+    "id": "C9Q-03",
+    "question": "Which of the following is most likely to be an implicit cost for Amazon?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "forgone rent from the building owned and used by Amazon"
+      },
+      {
+        "letter": "B",
+        "text": "rental payments on IBM equipment"
+      },
+      {
+        "letter": "C",
+        "text": "payments for software purchased from Microsoft"
+      },
+      {
+        "letter": "D",
+        "text": "transportation costs paid to DHL shipping"
+      }
+    ],
+    "correct_letter": "A",
+    "correct_text": "forgone rent from the building owned and used by Amazon",
+    "chapter": "C9",
+    "source_type": "quiz",
+    "source": "C9 quiz",
+    "source_number": 3
+  },
+  {
+    "id": "C9Q-04",
+    "question": "Marginal product is",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "the change in total output attributable to the employment of one more worker."
+      },
+      {
+        "letter": "B",
+        "text": "the change in total revenue attributable to the employment of one more worker."
+      },
+      {
+        "letter": "C",
+        "text": "the change in total cost attributable to the employment of one more worker."
+      },
+      {
+        "letter": "D",
+        "text": "total product divided by the number of workers employed."
+      }
+    ],
+    "correct_letter": "A",
+    "correct_text": "the change in total output attributable to the employment of one more worker.",
+    "chapter": "C9",
+    "source_type": "quiz",
+    "source": "C9 quiz",
+    "source_number": 4
+  },
+  {
+    "id": "C9Q-05",
+    "question": "Average product is defined as the",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "total revenue divided by total product."
+      },
+      {
+        "letter": "B",
+        "text": "change in total product divided by change in labor input."
+      },
+      {
+        "letter": "C",
+        "text": "change in total cost divided by change in labor input."
+      },
+      {
+        "letter": "D",
+        "text": "total product divided by units of labor."
+      }
+    ],
+    "correct_letter": "D",
+    "correct_text": "total product divided by units of labor.",
+    "chapter": "C9",
+    "source_type": "quiz",
+    "source": "C9 quiz",
+    "source_number": 5
+  },
+  {
+    "id": "C9Q-06",
+    "question": "Which of the following best expresses the law of diminishing returns?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "Because large-scale production allows the realization of economies of scale, the real costs of production vary directly with the level of output."
+      },
+      {
+        "letter": "B",
+        "text": "Population growth automatically adjusts to that level at which the average product per worker will be at a maximum."
+      },
+      {
+        "letter": "C",
+        "text": "As successive amounts of one resource (labor) are added to fixed amounts of other resources (capital), beyond some point the resulting extra or marginal output will decline."
+      },
+      {
+        "letter": "D",
+        "text": "Proportionate increases in the inputs of all resources will result in a less-than-proportionate increase in total output."
+      }
+    ],
+    "correct_letter": "C",
+    "correct_text": "As successive amounts of one resource (labor) are added to fixed amounts of other resources (capital), beyond some point the resulting extra or marginal output will decline.",
+    "chapter": "C9",
+    "source_type": "quiz",
+    "source": "C9 quiz",
+    "source_number": 6
+  },
+  {
+    "id": "C9Q-07",
+    "question": "Refer to the diagram. At output level Q, total variable cost is",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "0 BEQ."
+      },
+      {
+        "letter": "B",
+        "text": "BCDE."
+      },
+      {
+        "letter": "C",
+        "text": "0 CDQ."
+      },
+      {
+        "letter": "D",
+        "text": "0 AFQ."
+      }
+    ],
+    "correct_letter": "A",
+    "correct_text": "0 BEQ.",
+    "chapter": "C9",
+    "source_type": "quiz",
+    "source": "C9 quiz",
+    "source_number": 7,
+    "image": "images/C9Q-07.png"
+  },
+  {
+    "id": "C9Q-08",
+    "question": "Refer to the diagram, where variable inputs of labor are being added to a constant amount of property resources. The total output of this firm will cease to expand",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "if a labor force in excess of Q1 is employed."
+      },
+      {
+        "letter": "B",
+        "text": "if a labor force in excess of Q2 is employed."
+      },
+      {
+        "letter": "C",
+        "text": "if a labor force in excess of Q3 is employed."
+      },
+      {
+        "letter": "D",
+        "text": "only if the marginal-product curve becomes negative at all levels of output."
+      }
+    ],
+    "correct_letter": "C",
+    "correct_text": "if a labor force in excess of Q3 is employed.",
+    "chapter": "C9",
+    "source_type": "quiz",
+    "source": "C9 quiz",
+    "source_number": 8,
+    "image": "images/C9Q-08.png"
+  },
+  {
+    "id": "C9Q-09",
+    "question": "In the long run,",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "all costs are variable costs."
+      },
+      {
+        "letter": "B",
+        "text": "all costs are fixed costs."
+      },
+      {
+        "letter": "C",
+        "text": "variable costs equal fixed costs."
+      },
+      {
+        "letter": "D",
+        "text": "fixed costs are greater than variable costs."
+      }
+    ],
+    "correct_letter": "A",
+    "correct_text": "all costs are variable costs.",
+    "chapter": "C9",
+    "source_type": "quiz",
+    "source": "C9 quiz",
+    "source_number": 9
+  },
+  {
+    "id": "C9Q-10",
+    "question": "The diagram shows the short-run average total-cost curves for five different plant sizes of a firm. The shape of each individual curve reflects",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "increasing returns, followed by diminishing returns."
+      },
+      {
+        "letter": "B",
+        "text": "economies of scale, followed by diseconomies of scale."
+      },
+      {
+        "letter": "C",
+        "text": "constant costs."
+      },
+      {
+        "letter": "D",
+        "text": "increasing costs, followed by decreasing costs."
+      }
+    ],
+    "correct_letter": "A",
+    "correct_text": "increasing returns, followed by diminishing returns.",
+    "chapter": "C9",
+    "source_type": "quiz",
+    "source": "C9 quiz",
+    "source_number": 10,
+    "image": "images/C9Q-10.png"
+  },
+  {
+    "id": "C9Q-11",
+    "question": "When diseconomies of scale occur,",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "the long-run average total-cost curve falls."
+      },
+      {
+        "letter": "B",
+        "text": "marginal cost intersects average total cost."
+      },
+      {
+        "letter": "C",
+        "text": "the long-run average total-cost curve rises."
+      },
+      {
+        "letter": "D",
+        "text": "average fixed costs will rise."
+      }
+    ],
+    "correct_letter": "C",
+    "correct_text": "the long-run average total-cost curve rises.",
+    "chapter": "C9",
+    "source_type": "quiz",
+    "source": "C9 quiz",
+    "source_number": 11
+  },
+  {
+    "id": "C9Q-12",
+    "question": "Suppose a firm is in a range of production where it is experiencing economies of scale. Knowing this, we can predict that",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "the long-run average total-cost curve is upsloping."
+      },
+      {
+        "letter": "B",
+        "text": "a 10 percent increase in all inputs will increase output by less than 10 percent."
+      },
+      {
+        "letter": "C",
+        "text": "a 10 percent increase in all inputs will increase output by more than 10 percent."
+      },
+      {
+        "letter": "D",
+        "text": "the firm is encountering problems of managerial bureaucracy because of its size."
+      }
+    ],
+    "correct_letter": "C",
+    "correct_text": "a 10 percent increase in all inputs will increase output by more than 10 percent.",
+    "chapter": "C9",
+    "source_type": "quiz",
+    "source": "C9 quiz",
+    "source_number": 12
+  },
+  {
+    "id": "C9Q-13",
+    "question": "Which of the following types of firms are *least* likely to have their MC, AVC, and ATC curves affected by fluctuations in gasoline prices?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "firms like UPS that use a fleet of gasoline-powered vehicles"
+      },
+      {
+        "letter": "B",
+        "text": "taxicab companies and Uber drivers"
+      },
+      {
+        "letter": "C",
+        "text": "companies that operate bus tours to popular vacation destinations"
+      },
+      {
+        "letter": "D",
+        "text": "firms like iTunes that distribute their products over the internet"
+      }
+    ],
+    "correct_letter": "D",
+    "correct_text": "firms like iTunes that distribute their products over the internet",
+    "chapter": "C9",
+    "source_type": "quiz",
+    "source": "C9 quiz",
+    "source_number": 13
+  }
+]

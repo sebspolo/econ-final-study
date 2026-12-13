@@ -1,0 +1,306 @@
+[
+  {
+    "id": "C11Q-01",
+    "question": "Which of the following is a characteristic of pure monopoly?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "close substitute products"
+      },
+      {
+        "letter": "B",
+        "text": "barriers to entry"
+      },
+      {
+        "letter": "C",
+        "text": "the absence of market power"
+      },
+      {
+        "letter": "D",
+        "text": "\"price-taking\""
+      }
+    ],
+    "correct_letter": "B",
+    "correct_text": "barriers to entry",
+    "chapter": "C11",
+    "source_type": "quiz",
+    "source": "C11 quiz",
+    "source_number": 1
+  },
+  {
+    "id": "C11Q-02",
+    "question": "Large minimum efficient scale of plant combined with limited market demand may lead to",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "natural monopoly."
+      },
+      {
+        "letter": "B",
+        "text": "patent monopoly."
+      },
+      {
+        "letter": "C",
+        "text": "government franchise monopoly."
+      },
+      {
+        "letter": "D",
+        "text": "shared monopoly."
+      }
+    ],
+    "correct_letter": "A",
+    "correct_text": "natural monopoly.",
+    "chapter": "C11",
+    "source_type": "quiz",
+    "source": "C11 quiz",
+    "source_number": 2
+  },
+  {
+    "id": "C11Q-03",
+    "question": "Suppose the company Dash has a monopoly on the sales of mini waffle makers. Dash sells 6 waffle makers per day at a unit price of $15. If it lowers the price to $14, its total revenue increases by $22. This implies that its sales quantity increases by",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "4 units per day."
+      },
+      {
+        "letter": "B",
+        "text": "3 units per day."
+      },
+      {
+        "letter": "C",
+        "text": "2 units per day."
+      },
+      {
+        "letter": "D",
+        "text": "1 unit per day."
+      }
+    ],
+    "correct_letter": "C",
+    "correct_text": "2 units per day.",
+    "chapter": "C11",
+    "source_type": "quiz",
+    "source": "C11 quiz",
+    "source_number": 3
+  },
+  {
+    "id": "C11Q-04",
+    "question": "Refer to the diagram. If this somehow was a costless product (that is, the total cost of any level of output was zero), the firm would maximize profits by",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "selling the product at the highest possible price at which a positive quantity will be demanded."
+      },
+      {
+        "letter": "B",
+        "text": "producing Q1 units and charging a price of P1."
+      },
+      {
+        "letter": "C",
+        "text": "producing Q3 units and charging a price of P3."
+      },
+      {
+        "letter": "D",
+        "text": "producing Q2 units and charging a price of P2."
+      }
+    ],
+    "correct_letter": "D",
+    "correct_text": "producing Q2 units and charging a price of P2.",
+    "chapter": "C11",
+    "source_type": "quiz",
+    "source": "C11 quiz",
+    "source_number": 4,
+    "image": "images/C11Q-04.png"
+  },
+  {
+    "id": "C11Q-05",
+    "question": "If the industry depicted in the graph is purely monopolistic, the profit-maximizing price and quantity will be",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "P3 and Q3."
+      },
+      {
+        "letter": "B",
+        "text": "P1 and Q1."
+      },
+      {
+        "letter": "C",
+        "text": "P2 and Q2."
+      },
+      {
+        "letter": "D",
+        "text": "indeterminate on the basis of the information given."
+      }
+    ],
+    "correct_letter": "A",
+    "correct_text": "P3 and Q3.",
+    "chapter": "C11",
+    "source_type": "quiz",
+    "source": "C11 quiz",
+    "source_number": 5,
+    "image": "images/C11Q-05.png"
+  },
+  {
+    "id": "C11Q-06",
+    "question": "Economic profit in the long run is",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "possible for both a pure monopoly and a pure competitor."
+      },
+      {
+        "letter": "B",
+        "text": "possible for a pure monopoly but not for a pure competitor."
+      },
+      {
+        "letter": "C",
+        "text": "impossible for both a pure monopolist and a pure competitor."
+      },
+      {
+        "letter": "D",
+        "text": "only possible when barriers to entry are nonexistent."
+      }
+    ],
+    "correct_letter": "B",
+    "correct_text": "possible for a pure monopoly but not for a pure competitor.",
+    "chapter": "C11",
+    "source_type": "quiz",
+    "source": "C11 quiz",
+    "source_number": 6
+  },
+  {
+    "id": "C11Q-07",
+    "question": "Natural monopoly may result where products produce substantial network effects and can be simultaneously consumed by a large number of consumers.",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "True"
+      },
+      {
+        "letter": "B",
+        "text": "False"
+      }
+    ],
+    "correct_letter": "A",
+    "correct_text": "True",
+    "chapter": "C11",
+    "source_type": "quiz",
+    "source": "C11 quiz",
+    "source_number": 7
+  },
+  {
+    "id": "C11Q-08",
+    "question": "The practice of price discrimination is associated with pure monopoly because",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "it can be practiced whenever a firm's demand curve is downward-sloping."
+      },
+      {
+        "letter": "B",
+        "text": "monopolists have considerable ability to control output and price."
+      },
+      {
+        "letter": "C",
+        "text": "monopolists usually realize economies of scale."
+      },
+      {
+        "letter": "D",
+        "text": "most monopolists sell differentiated products."
+      }
+    ],
+    "correct_letter": "B",
+    "correct_text": "monopolists have considerable ability to control output and price.",
+    "chapter": "C11",
+    "source_type": "quiz",
+    "source": "C11 quiz",
+    "source_number": 8
+  },
+  {
+    "id": "C11Q-09",
+    "question": "Other things equal, in which of the following cases would economic profit be the greatest?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "an unregulated monopolist that is able to engage in price discrimination"
+      },
+      {
+        "letter": "B",
+        "text": "an unregulated, nondiscriminating monopolist"
+      },
+      {
+        "letter": "C",
+        "text": "a regulated monopolist charging a price equal to average total cost"
+      },
+      {
+        "letter": "D",
+        "text": "a regulated monopolist charging a price equal to marginal cost"
+      }
+    ],
+    "correct_letter": "A",
+    "correct_text": "an unregulated monopolist that is able to engage in price discrimination",
+    "chapter": "C11",
+    "source_type": "quiz",
+    "source": "C11 quiz",
+    "source_number": 9
+  },
+  {
+    "id": "C11Q-10",
+    "question": "Refer to the diagram for a pure monopolist. Suppose a regulatory commission is created to determine a legal price for the monopoly. If the commission seeks to provide the monopolist with a \"fair return,\" it will set price at",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "P1."
+      },
+      {
+        "letter": "B",
+        "text": "P3."
+      },
+      {
+        "letter": "C",
+        "text": "P2."
+      },
+      {
+        "letter": "D",
+        "text": "P4."
+      }
+    ],
+    "correct_letter": "A",
+    "correct_text": "P1.",
+    "chapter": "C11",
+    "source_type": "quiz",
+    "source": "C11 quiz",
+    "source_number": 10,
+    "image": "images/C11Q-10.png"
+  },
+  {
+    "id": "C11Q-11",
+    "question": "Refer to the diagram for a pure monopolist. If the monopolist is unregulated, it will maximize profits by charging",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "a price above P3 and selling a quantity less than Q3."
+      },
+      {
+        "letter": "B",
+        "text": "price P3 and producing output Q3."
+      },
+      {
+        "letter": "C",
+        "text": "price P2 and producing output Q2."
+      },
+      {
+        "letter": "D",
+        "text": "price P1 and producing output Q1."
+      }
+    ],
+    "correct_letter": "B",
+    "correct_text": "price P3 and producing output Q3.",
+    "chapter": "C11",
+    "source_type": "quiz",
+    "source": "C11 quiz",
+    "source_number": 11,
+    "image": "images/C11Q-11.png"
+  }
+]

@@ -1,0 +1,370 @@
+[
+  {
+    "id": "C10Q-01",
+    "question": "Economists would describe the U.S. market for patented pharmaceuticals as",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "purely competitive."
+      },
+      {
+        "letter": "B",
+        "text": "a pure monopoly."
+      },
+      {
+        "letter": "C",
+        "text": "monopolistically competitive."
+      },
+      {
+        "letter": "D",
+        "text": "an oligopoly."
+      }
+    ],
+    "correct_letter": "B",
+    "correct_text": "a pure monopoly.",
+    "chapter": "C10",
+    "source_type": "quiz",
+    "source": "C10 quiz",
+    "source_number": 1
+  },
+  {
+    "id": "C10Q-02",
+    "question": "In which of the following market structures is there clear-cut mutual interdependence with respect to price-output policies?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "pure monopoly"
+      },
+      {
+        "letter": "B",
+        "text": "oligopoly"
+      },
+      {
+        "letter": "C",
+        "text": "monopolistic competition"
+      },
+      {
+        "letter": "D",
+        "text": "pure competition"
+      }
+    ],
+    "correct_letter": "B",
+    "correct_text": "oligopoly",
+    "chapter": "C10",
+    "source_type": "quiz",
+    "source": "C10 quiz",
+    "source_number": 2
+  },
+  {
+    "id": "C10Q-03",
+    "question": "In which of the following market structures is there no price-setting power for firms?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "oligopoly"
+      },
+      {
+        "letter": "B",
+        "text": "pure competition"
+      },
+      {
+        "letter": "C",
+        "text": "pure monopoly"
+      },
+      {
+        "letter": "D",
+        "text": "monopolistic competition"
+      }
+    ],
+    "correct_letter": "B",
+    "correct_text": "pure competition",
+    "chapter": "C10",
+    "source_type": "quiz",
+    "source": "C10 quiz",
+    "source_number": 3
+  },
+  {
+    "id": "C10Q-04",
+    "question": "| Output | Marginal Revenue | Marginal Cost |\n|---|---|---|\n| 0 | -- | -- |\n| 1 | $16 | $9 |\n| 2 | $16 | $6 |\n| 3 | $16 | $8 |\n| 4 | $16 | $10 |\n| 5 | $16 | $14 |\n\nRefer to the data in the accompanying table. If the firm's minimum average variable cost is $11, at the profit-maximizing level of output, the firm's total revenue is",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "$32."
+      },
+      {
+        "letter": "B",
+        "text": "$48."
+      },
+      {
+        "letter": "C",
+        "text": "$64."
+      },
+      {
+        "letter": "D",
+        "text": "$80."
+      }
+    ],
+    "correct_letter": "D",
+    "correct_text": "$80.",
+    "chapter": "C10",
+    "source_type": "quiz",
+    "source": "C10 quiz",
+    "source_number": 4
+  },
+  {
+    "id": "C10Q-05",
+    "question": "Refer to the accompanying diagram. This firm will earn an economic profit if product price is",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "P3."
+      },
+      {
+        "letter": "B",
+        "text": "P2."
+      },
+      {
+        "letter": "C",
+        "text": "P1."
+      },
+      {
+        "letter": "D",
+        "text": "P4."
+      }
+    ],
+    "correct_letter": "D",
+    "correct_text": "P4.",
+    "chapter": "C10",
+    "source_type": "quiz",
+    "source": "C10 quiz",
+    "source_number": 5,
+    "image": "images/C10Q-05.png"
+  },
+  {
+    "id": "C10Q-06",
+    "question": "Which of the following is *not* a valid generalization concerning the relationship between price and costs for a purely competitive seller in the short run?",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "Price must be at least equal to average total cost."
+      },
+      {
+        "letter": "B",
+        "text": "Price times quantity produced must be equal to or greater than total variable cost for some level of output or the firm will close down in the short-run."
+      },
+      {
+        "letter": "C",
+        "text": "Price may be equal to, greater than, or less than average total cost."
+      },
+      {
+        "letter": "D",
+        "text": "Price must be equal to or greater than minimum average variable cost for the firm to continue producing."
+      }
+    ],
+    "correct_letter": "A",
+    "correct_text": "Price must be at least equal to average total cost.",
+    "chapter": "C10",
+    "source_type": "quiz",
+    "source": "C10 quiz",
+    "source_number": 6
+  },
+  {
+    "id": "C10Q-07",
+    "question": "Refer to the diagram for a purely competitive producer. The firm's short-run supply curve is",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "the abcd segment and above on the MC curve."
+      },
+      {
+        "letter": "B",
+        "text": "the bcd segment and above on the MC curve."
+      },
+      {
+        "letter": "C",
+        "text": "the cd segment and above on the MC curve."
+      },
+      {
+        "letter": "D",
+        "text": "not shown."
+      }
+    ],
+    "correct_letter": "B",
+    "correct_text": "the bcd segment and above on the MC curve.",
+    "chapter": "C10",
+    "source_type": "quiz",
+    "source": "C10 quiz",
+    "source_number": 7,
+    "image": "images/C10Q-07.png"
+  },
+  {
+    "id": "C10Q-08",
+    "question": "The diagram shows the average total-cost curve for a purely competitive firm. At the long-run equilibrium level of output, this firm's marginal cost",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "is $400."
+      },
+      {
+        "letter": "B",
+        "text": "is $40."
+      },
+      {
+        "letter": "C",
+        "text": "is $10."
+      },
+      {
+        "letter": "D",
+        "text": "cannot be determined from the information provided."
+      }
+    ],
+    "correct_letter": "C",
+    "correct_text": "is $10.",
+    "chapter": "C10",
+    "source_type": "quiz",
+    "source": "C10 quiz",
+    "source_number": 8,
+    "image": "images/C10Q-08.png"
+  },
+  {
+    "id": "C10Q-09",
+    "question": "Assume a purely competitive increasing-cost industry is initially in long-run equilibrium and that an increase in consumer demand occurs. After all economic adjustments have been completed, product price will be",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "lower, but total output will be larger than originally."
+      },
+      {
+        "letter": "B",
+        "text": "higher, and total output will be larger than originally."
+      },
+      {
+        "letter": "C",
+        "text": "lower, and total output will be smaller than originally."
+      },
+      {
+        "letter": "D",
+        "text": "higher, but total output will be smaller than originally."
+      }
+    ],
+    "correct_letter": "B",
+    "correct_text": "higher, and total output will be larger than originally.",
+    "chapter": "C10",
+    "source_type": "quiz",
+    "source": "C10 quiz",
+    "source_number": 9
+  },
+  {
+    "id": "C10Q-10",
+    "question": "Line (2) in the accompanying diagram reflects the long-run supply curve for",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "a constant-cost industry."
+      },
+      {
+        "letter": "B",
+        "text": "a decreasing-cost industry."
+      },
+      {
+        "letter": "C",
+        "text": "an increasing-cost industry."
+      },
+      {
+        "letter": "D",
+        "text": "a technologically progressive industry."
+      }
+    ],
+    "correct_letter": "A",
+    "correct_text": "a constant-cost industry.",
+    "chapter": "C10",
+    "source_type": "quiz",
+    "source": "C10 quiz",
+    "source_number": 10,
+    "image": "images/C10Q-10.png"
+  },
+  {
+    "id": "C10Q-11",
+    "question": "Allocative efficiency is achieved when the production of a good occurs where",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "*P*= minimum ATC."
+      },
+      {
+        "letter": "B",
+        "text": "*P*= MC."
+      },
+      {
+        "letter": "C",
+        "text": "*P*= minimum AVC."
+      },
+      {
+        "letter": "D",
+        "text": "total revenue is equal to TFC."
+      }
+    ],
+    "correct_letter": "B",
+    "correct_text": "*P*= MC.",
+    "chapter": "C10",
+    "source_type": "quiz",
+    "source": "C10 quiz",
+    "source_number": 11
+  },
+  {
+    "id": "C10Q-12",
+    "question": "The term *productive efficiency* refers to",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "any short-run equilibrium position of a competitive firm."
+      },
+      {
+        "letter": "B",
+        "text": "the production of the product mix most desired by consumers."
+      },
+      {
+        "letter": "C",
+        "text": "the production of a good at the lowest average total cost."
+      },
+      {
+        "letter": "D",
+        "text": "fulfilling the condition *P* = MC."
+      }
+    ],
+    "correct_letter": "C",
+    "correct_text": "the production of a good at the lowest average total cost.",
+    "chapter": "C10",
+    "source_type": "quiz",
+    "source": "C10 quiz",
+    "source_number": 12
+  },
+  {
+    "id": "C10Q-13",
+    "question": "Entrepreneurs in purely competitive industries",
+    "choices": [
+      {
+        "letter": "A",
+        "text": "have no incentive to innovate because in the long-run they will earn no economic profits."
+      },
+      {
+        "letter": "B",
+        "text": "innovate to lower operating costs and generate short-run economic profits."
+      },
+      {
+        "letter": "C",
+        "text": "utilize pricing strategies to generate short-run economic profits."
+      },
+      {
+        "letter": "D",
+        "text": "rarely try to innovate because of a lack of financial resources."
+      }
+    ],
+    "correct_letter": "B",
+    "correct_text": "innovate to lower operating costs and generate short-run economic profits.",
+    "chapter": "C10",
+    "source_type": "quiz",
+    "source": "C10 quiz",
+    "source_number": 13
+  }
+]

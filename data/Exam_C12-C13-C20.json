@@ -53,10 +53,7 @@
   "chapter": "C12",
   "source_type": "exam",
   "source": "Exam C12-C13-C20",
-  "source_number": 2,
-  "ambiguous_chapters": [
-   "C13"
-  ]
+  "source_number": 2
  },
  {
   "id": "E4-03",
@@ -84,10 +81,7 @@
   "chapter": "C13",
   "source_type": "exam",
   "source": "Exam C12-C13-C20",
-  "source_number": 3,
-  "ambiguous_chapters": [
-   "C12"
-  ]
+  "source_number": 3
  },
  {
   "id": "E4-04",
@@ -115,10 +109,7 @@
   "chapter": "C13",
   "source_type": "exam",
   "source": "Exam C12-C13-C20",
-  "source_number": 4,
-  "ambiguous_chapters": [
-   "C12"
-  ]
+  "source_number": 4
  },
  {
   "id": "E4-05",
@@ -146,10 +137,7 @@
   "chapter": "C13",
   "source_type": "exam",
   "source": "Exam C12-C13-C20",
-  "source_number": 5,
-  "ambiguous_chapters": [
-   "C12"
-  ]
+  "source_number": 5
  },
  {
   "id": "E4-06",
@@ -487,10 +475,7 @@
   "chapter": "C13",
   "source_type": "exam",
   "source": "Exam C12-C13-C20",
-  "source_number": 17,
-  "ambiguous_chapters": [
-   "C12"
-  ]
+  "source_number": 17
  },
  {
   "id": "E4-18",
@@ -518,10 +503,7 @@
   "chapter": "C13",
   "source_type": "exam",
   "source": "Exam C12-C13-C20",
-  "source_number": 18,
-  "ambiguous_chapters": [
-   "C12"
-  ]
+  "source_number": 18
  },
  {
   "id": "E4-19",
@@ -549,10 +531,7 @@
   "chapter": "C13",
   "source_type": "exam",
   "source": "Exam C12-C13-C20",
-  "source_number": 19,
-  "ambiguous_chapters": [
-   "C12"
-  ]
+  "source_number": 19
  },
  {
   "id": "E4-20",
@@ -572,10 +551,7 @@
   "chapter": "C13",
   "source_type": "exam",
   "source": "Exam C12-C13-C20",
-  "source_number": 20,
-  "ambiguous_chapters": [
-   "C12"
-  ]
+  "source_number": 20
  },
  {
   "id": "E4-21",
@@ -773,10 +749,7 @@
   "chapter": "C13",
   "source_type": "exam",
   "source": "Exam C12-C13-C20",
-  "source_number": 27,
-  "ambiguous_chapters": [
-   "C12"
-  ]
+  "source_number": 27
  },
  {
   "id": "E4-28",

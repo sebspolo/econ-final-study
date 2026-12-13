@@ -1000,11 +1000,11 @@
    },
    {
     "letter": "B",
-    "text": "[formula7.mml]"
+    "text": "shift from S1 to S2."
    },
    {
     "letter": "C",
-    "text": "[formula8.mml]"
+    "text": "shift from S2 to S1."
    },
    {
     "letter": "D",
@@ -1012,7 +1012,7 @@
    }
   ],
   "correct_letter": "C",
-  "correct_text": "[formula8.mml]",
+  "correct_text": "shift from S2 to S1.",
   "chapter": "C3",
   "source_type": "exam",
   "source": "Test 1",

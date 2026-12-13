@@ -18,15 +18,42 @@ const EXAMS = [
   { n: 4, chs: ['C12', 'C13', 'C20'], test: 'Exam C12-C13-C20' }
 ];
 const LEVELS = [{ k: 'N', label: 'Nothing' }, { k: 'S', label: 'Some' }, { k: 'H', label: 'Heavy' }, { k: 'M', label: 'Max' }];
+const lvName = (k) => LEVELS.find((l) => l.k === k).label;
 const LEVEL_N = { N: 0, S: 5, H: 15 };
 const PRESET_SPLIT = { 1: 13, 2: 13, 3: 14, 4: 20 };
 const KEY_CUR = 'mfs_current', KEY_HIST = 'mfs_history';
 
 const S = {
   qs: [], byId: {}, byCh: {}, levels: {}, open: {}, shuffleQ: false, draft: [],
-  view: 'home', tab: 'home', pending: null, attempt: null, status: 'all', rv: 0, lastKey: '', mode: 'end', shuffleX: false, preset: false, examOpen: null, finishTimer: null,
+  view: 'home', tab: 'home', pending: null, attempt: null, status: 'all', rv: 0, lastKey: '', mode: 'end', lastTab: null, shuffleX: false, preset: false, examOpen: null, finishTimer: null,
   filter: new Set(), modal: null, histOpen: null
 };
+
+/* ---------- anonymous analytics (GoatCounter) ----------
+   Never throws and never blocks: if count.js is blocked or missing, nothing happens.
+   Only fixed labels are sent (page names, levels, question ids). No answers, text or ids stored for tracking. */
+function track(path, isEvent) {
+  try {
+    let tries = 0;
+    const go = () => {
+      try {
+        const gc = window.goatcounter;
+        if (gc && typeof gc.count === 'function') gc.count(isEvent ? { path: path, event: true } : { path: path });
+        else if (tries++ < 20) setTimeout(go, 500); // script still loading
+      } catch (e) { /* ignore */ }
+    };
+    go();
+  } catch (e) { /* ignore */ }
+}
+const TAB_PATH = { home: '/home', exams: '/exams-quizzes', history: '/history' };
+const MISSED_CAP = 40, MISSED_GAP_MS = 500; // stagger missed-question events so they stay under rate limits
+function trackSubmit(a) {
+  const s = attemptScore(a), p = pctOf(s.c, s.t);
+  track('complete', true);
+  track(p >= 80 ? 'score/80-100' : p >= 60 ? 'score/60-79' : 'score/0-59', true);
+  a.qids.filter((id) => a.answers[id] !== S.byId[id].correct_letter).slice(0, MISSED_CAP)
+    .forEach((id, i) => setTimeout(() => track('missed/' + id, true), (i + 1) * MISSED_GAP_MS));
+}
 
 /* ---------- helpers ---------- */
 const $ = (s) => document.querySelector(s);
@@ -350,7 +377,7 @@ function render() {
   const key = v + ':' + (v === 'test' ? S.attempt.cur : v === 'review' ? S.rv : '');
   if (key !== S.lastKey) { window.scrollTo(0, 0); S.lastKey = key; }
 }
-function goTab(t) { S.tab = t; S.view = t; render(); }
+function goTab(t) { const changed = S.tab !== t || S.lastTab !== t; S.tab = t; S.view = t; render(); if (changed) { S.lastTab = t; track(TAB_PATH[t]); } }
 
 /* ---------- actions ---------- */
 function setLevels(chs, k) { chs.forEach((ch) => { S.levels[ch] = (ch === 'C20' && k === 'H') ? 'M' : k; }); S.preset = false; regenDraft(); render(); }
@@ -358,9 +385,10 @@ function beginTest() {
   const p = S.pending;
   S.attempt = newAttempt(p.qs, p.label, p.fixed, p.mode);
   persist(); S.view = 'test'; S.preset = false; regenDraft(); render();
+  (p.events || []).forEach((ev) => track(ev, true));
 }
-function stage(qs, label, fixed) { // start straight away (asks first only if an unfinished test is saved)
-  S.pending = { qs, label, fixed, mode: S.mode }; ACT.begin();
+function stage(qs, label, fixed, events) { // start straight away (asks first only if an unfinished test is saved)
+  S.pending = { qs, label, fixed, mode: S.mode, events: events || [] }; ACT.begin();
 }
 function enterReview(a) {
   S.attempt = a; S.filter = new Set(); S.status = 'all';
@@ -371,6 +399,7 @@ function submitNow() {
   const a = S.attempt; a.done = true;
   const hist = load(KEY_HIST, []); hist.push(a); save(KEY_HIST, hist);
   localStorage.removeItem(KEY_CUR);
+  trackSubmit(a);
   enterReview(a);
 }
 function finishNow() { clearTimeout(S.finishTimer); S.finishTimer = null; submitNow(); }
@@ -405,7 +434,8 @@ const ACT = {
   shuffleX: (d, e) => { S.shuffleX = e.target.checked; },
   start: () => {
     if (!S.draft.length) return;
-    stage(orderQuestions(S.draft, S.shuffleQ), S.preset ? 'Mirror the final' : chapterList(S.draft), false);
+    const events = S.preset ? ['preset/final'] : Object.keys(S.byCh).filter((ch) => S.levels[ch] !== 'N').map((ch) => 'build/' + ch + '/' + lvName(S.levels[ch]).toLowerCase());
+    stage(orderQuestions(S.draft, S.shuffleQ), S.preset ? 'Mirror the final' : chapterList(S.draft), false, events);
   },
   preset: () => { S.preset = true; S.draft = pickQuestions(presetCounts()); render(); },
   examClick: (d) => {
@@ -413,7 +443,7 @@ const ACT = {
     S.examOpen = null;
     const qs = S.qs.filter((q) => q.source === d.src).sort((a, b) => a.source_number - b.source_number);
     // shuffle off: exactly as written (original question and answer order); on: shuffled questions and answers
-    stage(S.shuffleX ? shuffle(qs) : qs, srcLabel(d.src), !S.shuffleX);
+    stage(S.shuffleX ? shuffle(qs) : qs, srcLabel(d.src), !S.shuffleX, ['replay/' + d.src]);
   },
   setMode: (d) => { S.mode = d.v; },
   begin: () => {
@@ -502,6 +532,6 @@ async function init() {
   S.qs.forEach((q) => { S.byId[q.id] = q; (S.byCh[q.chapter] = S.byCh[q.chapter] || []).push(q); });
   Object.keys(S.byCh).forEach((ch) => { S.levels[ch] = 'N'; });
   regenDraft();
-  render();
+  goTab('home'); // first page view (auto-count is off so it is not counted twice)
 }
 init();

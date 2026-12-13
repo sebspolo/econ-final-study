@@ -57,7 +57,7 @@
  },
  {
   "id": "T1-03",
-  "question": "The table below shows how much utility Taran gets from watching his favorite teams, measured in \"utils\" (units of satisfaction). -----------------------------------------------------------------------\n\n| Team | Utils |\n|---|---|\n| Manchester United | 145 |\n| Seattle Kraken | 127 |\n| Seattle Mariners | 148 |\n| Seattle Seahawks | 142 |\n| Seattle Sounders | 131 |\n| Seattle Storm | 135 |\n\nSuppose Taran can watch only one of his favorite teams play. Assuming the time and monetary costs to watch each team are the same and he watches his favorite team, what is the opportunity cost of watching his favorite team?",
+  "question": "The table below shows how much utility Taran gets from watching his favorite teams, measured in \"utils\" (units of satisfaction).\n\n| Team | Utils |\n|---|---|\n| Manchester United | 145 |\n| Seattle Kraken | 127 |\n| Seattle Mariners | 148 |\n| Seattle Seahawks | 142 |\n| Seattle Sounders | 131 |\n| Seattle Storm | 135 |\n\nSuppose Taran can watch only one of his favorite teams play. Assuming the time and monetary costs to watch each team are the same and he watches his favorite team, what is the opportunity cost of watching his favorite team?",
   "choices": [
    {
     "letter": "A",
@@ -1134,7 +1134,7 @@
  },
  {
   "id": "T1-41",
-  "question": "Answer the question based on the given supply and demand data for wheat. ------------------------------------------------------------------------------ Bushels Demanded per Month Price per Bushel Bushels Supplied per Month ---------------------------- -------------------- ---------------------------- 45 $ 5 77 50 4 73 56 3 68 61 2 61 67 1 57 ------------------------------------------------------------------------------ Equilibrium price will be\n\n| Bushels Demanded per Month | Price per Bushel | Bushels Supplied per Month |\n|---|---|---|\n| 45 | $5 | 77 |\n| 50 | $4 | 73 |\n| 56 | $3 | 68 |\n| 61 | $2 | 61 |\n| 67 | $1 | 57 |",
+  "question": "Answer the question based on the given supply and demand data for wheat.\n\n| Bushels Demanded per Month | Price per Bushel | Bushels Supplied per Month |\n|---|---|---|\n| 45 | $5 | 77 |\n| 50 | $4 | 73 |\n| 56 | $3 | 68 |\n| 61 | $2 | 61 |\n| 67 | $1 | 57 |\n\nEquilibrium price will be",
   "choices": [
    {
     "letter": "A",

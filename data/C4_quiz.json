@@ -110,7 +110,8 @@
   "chapter": "C4",
   "source_type": "quiz",
   "source": "C4 quiz",
-  "source_number": 4
+  "source_number": 4,
+  "lock_choices": true
  },
  {
   "id": "C4Q-05",
@@ -250,7 +251,8 @@
   "chapter": "C4",
   "source_type": "quiz",
   "source": "C4 quiz",
-  "source_number": 9
+  "source_number": 9,
+  "lock_choices": true
  },
  {
   "id": "C4Q-10",

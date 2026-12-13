@@ -53,7 +53,8 @@
     "chapter": "C9",
     "source_type": "quiz",
     "source": "C9 quiz",
-    "source_number": 2
+    "source_number": 2,
+    "lock_choices": true
   },
   {
     "id": "C9Q-03",

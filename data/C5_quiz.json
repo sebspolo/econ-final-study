@@ -109,7 +109,8 @@
   "chapter": "C5",
   "source_type": "quiz",
   "source": "C5 quiz",
-  "source_number": 4
+  "source_number": 4,
+  "lock_choices": true
  },
  {
   "id": "C5Q-05",

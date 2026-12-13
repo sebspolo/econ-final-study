@@ -1,0 +1,267 @@
+[
+ {
+  "id": "C12Q-01",
+  "question": "A monopolistically competitive industry combines elements of both competition and monopoly. The monopoly element results from",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "the likelihood of collusion."
+   },
+   {
+    "letter": "B",
+    "text": "high entry barriers."
+   },
+   {
+    "letter": "C",
+    "text": "product differentiation."
+   },
+   {
+    "letter": "D",
+    "text": "mutual interdependence in decision making."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "product differentiation.",
+  "chapter": "C12",
+  "source_type": "quiz",
+  "source": "C12 quiz",
+  "source_number": 1
+ },
+ {
+  "id": "C12Q-02",
+  "question": "A significant difference between a monopolistically competitive firm and a purely competitive firm is that the",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "former has fewer barriers to entry into the industry."
+   },
+   {
+    "letter": "B",
+    "text": "latter recognizes that price must be reduced to sell more output."
+   },
+   {
+    "letter": "C",
+    "text": "latter's demand curve is perfectly elastic."
+   },
+   {
+    "letter": "D",
+    "text": "latter differentiates its product."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "latter's demand curve is perfectly elastic.",
+  "chapter": "C12",
+  "source_type": "quiz",
+  "source": "C12 quiz",
+  "source_number": 2
+ },
+ {
+  "id": "C12Q-03",
+  "question": "Refer to the hypothetical tech industry data in the table. The four-firm concentration ratio for this industry is\n\n| Firm | Market Share (%) |\n|---|---|\n| Samsung | 40 |\n| HP | 30 |\n| Sony | 20 |\n| LG | 5 |\n| Dell | 5 |",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "90 percent."
+   },
+   {
+    "letter": "B",
+    "text": "95 percent."
+   },
+   {
+    "letter": "C",
+    "text": "100 percent."
+   },
+   {
+    "letter": "D",
+    "text": "indeterminate because we don't know which four firms are included."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "95 percent.",
+  "chapter": "C12",
+  "source_type": "quiz",
+  "source": "C12 quiz",
+  "source_number": 3
+ },
+ {
+  "id": "C12Q-04",
+  "question": "The demand curve of a monopolistically competitive firm is more elastic than that of a pure monopolist.",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "True"
+   },
+   {
+    "letter": "B",
+    "text": "False"
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "True",
+  "chapter": "C12",
+  "source_type": "quiz",
+  "source": "C12 quiz",
+  "source_number": 4
+ },
+ {
+  "id": "C12Q-05",
+  "question": "The economic profits earned by monopolistically competitive sellers are zero in the long run.",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "True"
+   },
+   {
+    "letter": "B",
+    "text": "False"
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "True",
+  "chapter": "C12",
+  "source_type": "quiz",
+  "source": "C12 quiz",
+  "source_number": 5
+ },
+ {
+  "id": "C12Q-06",
+  "question": "Refer to the diagram for Red Robin, a monopolistically competitive firm in the local restaurant industry in short-run equilibrium in its sale of its signature hamburger. If Red Robin is currently producing and selling 140 burgers per day, we can conclude that the restaurant",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "is earning economic profits that could be increased by raising price and lowering output."
+   },
+   {
+    "letter": "B",
+    "text": "is earning economic profits that could be increased by lowering price and raising output."
+   },
+   {
+    "letter": "C",
+    "text": "is realizing economic losses that could be reduced by lowering price and raising output."
+   },
+   {
+    "letter": "D",
+    "text": "is realizing economic losses that could be reduced by raising price and lowering output."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "is earning economic profits that could be increased by lowering price and raising output.",
+  "chapter": "C12",
+  "source_type": "quiz",
+  "source": "C12 quiz",
+  "source_number": 6,
+  "image": "images/C12Q-06.png"
+ },
+ {
+  "id": "C12Q-07",
+  "question": "Monopolistically competitive industries are inefficient because",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "they realize diseconomies of scale."
+   },
+   {
+    "letter": "B",
+    "text": "advertising costs retard technological advance and product development."
+   },
+   {
+    "letter": "C",
+    "text": "they are overpopulated with firms whose plants are underutilized."
+   },
+   {
+    "letter": "D",
+    "text": "monopolistically competitive sellers engage in misleading advertising."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "they are overpopulated with firms whose plants are underutilized.",
+  "chapter": "C12",
+  "source_type": "quiz",
+  "source": "C12 quiz",
+  "source_number": 7
+ },
+ {
+  "id": "C12Q-08",
+  "question": "In long-run equilibrium, a monopolistically competitive producer achieves",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "neither productive efficiency nor allocative efficiency."
+   },
+   {
+    "letter": "B",
+    "text": "both productive efficiency and allocative efficiency."
+   },
+   {
+    "letter": "C",
+    "text": "productive efficiency but not allocative efficiency."
+   },
+   {
+    "letter": "D",
+    "text": "allocative efficiency but not productive efficiency."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "neither productive efficiency nor allocative efficiency.",
+  "chapter": "C12",
+  "source_type": "quiz",
+  "source": "C12 quiz",
+  "source_number": 8
+ },
+ {
+  "id": "C12Q-09",
+  "question": "The economic inefficiencies of monopolistic competition may be offset by the fact that",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "advertising expenditures shift the average cost curve upward."
+   },
+   {
+    "letter": "B",
+    "text": "available capacity is fully utilized."
+   },
+   {
+    "letter": "C",
+    "text": "resources are optimally allocated to the production of the product."
+   },
+   {
+    "letter": "D",
+    "text": "consumers have increased product variety."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "consumers have increased product variety.",
+  "chapter": "C12",
+  "source_type": "quiz",
+  "source": "C12 quiz",
+  "source_number": 9
+ },
+ {
+  "id": "C12Q-10",
+  "question": "Keely says that he's glad that his morning coffee is sold in a monopolistically competitive market rather than a purely competitive market. If this is true for most things Keely buys, it suggests that he",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "is most concerned about paying the lowest price possible."
+   },
+   {
+    "letter": "B",
+    "text": "cares most about allocative efficiency."
+   },
+   {
+    "letter": "C",
+    "text": "is willing to pay extra for product variety."
+   },
+   {
+    "letter": "D",
+    "text": "is a creature of habit who always buys the same type of a particular good."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "is willing to pay extra for product variety.",
+  "chapter": "C12",
+  "source_type": "quiz",
+  "source": "C12 quiz",
+  "source_number": 10
+ }
+]

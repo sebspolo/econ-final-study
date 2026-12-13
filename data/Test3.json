@@ -1,0 +1,1623 @@
+[
+ {
+  "id": "T3-01",
+  "question": "Which of the following is an example of an economic cost?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "wage payments to workers"
+   },
+   {
+    "letter": "B",
+    "text": "the opportunity cost of the building owned by the firm that could be rented out"
+   },
+   {
+    "letter": "C",
+    "text": "the income the entrepreneur must receive to continue to operate the business"
+   },
+   {
+    "letter": "D",
+    "text": "All of these are economic costs."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "All of these are economic costs.",
+  "chapter": "C9",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 1
+ },
+ {
+  "id": "T3-02",
+  "question": "Which of the following constitutes an implicit cost to the Johnston Manufacturing Company?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "payments of wages to its office workers"
+   },
+   {
+    "letter": "B",
+    "text": "rent paid for the use of equipment owned by the Schultz Machinery Company"
+   },
+   {
+    "letter": "C",
+    "text": "use of savings to pay operating expenses instead of generating interest income"
+   },
+   {
+    "letter": "D",
+    "text": "economic profits resulting from current production"
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "use of savings to pay operating expenses instead of generating interest income",
+  "chapter": "C9",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 2
+ },
+ {
+  "id": "T3-03",
+  "question": "Suppose BKDRL sells Bluetooth speaker lamps on Amazon, and that it incurs implicit costs of $500,000 and explicit costs of $5 million in a specific year. If BKDRL sells 100,000 units of its lamps at $50 per unit, its accounting",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "profits are $100,000 and its economic profits are $0."
+   },
+   {
+    "letter": "B",
+    "text": "losses are $500,000 and its economic losses are $0."
+   },
+   {
+    "letter": "C",
+    "text": "profits are $500,000 and its economic profits are $1,000,000."
+   },
+   {
+    "letter": "D",
+    "text": "profits are $0 and its economic losses are $500,000."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "profits are $0 and its economic losses are $500,000.",
+  "chapter": "C9",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 3
+ },
+ {
+  "id": "T3-04",
+  "question": "The following is cost information for the Creamy Crisp Donut Company.\n\nEntrepreneur's potential earnings as a salaried worker = $50,000\n\nAnnual lease on building = $22,000\n\nAnnual revenue from operations = $380,000\n\nPayments to workers = $120,000\n\nUtilities (electricity, water, disposal) costs = $8,000\n\nValue of entrepreneur's talent in the next best entrepreneurial activity = $80,000\n\nEntrepreneur's forgone interest on personal funds used to finance the business = $6,000\n\nCreamy Crisp's explicit costs are",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "$286,000."
+   },
+   {
+    "letter": "B",
+    "text": "$150,000."
+   },
+   {
+    "letter": "C",
+    "text": "$94,000."
+   },
+   {
+    "letter": "D",
+    "text": "$156,000."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "$150,000.",
+  "chapter": "C9",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 4
+ },
+ {
+  "id": "T3-05",
+  "question": "The following is cost and revenue information for Pasquale's Pizza Parlor.\n\nEntrepreneur's potential earnings as a salaried worker = $44,000\n\nAnnual lease on building = $32,000\n\nPayments to raw material suppliers = $54,000\n\nAnnual revenue from operations = $420,000\n\nPayments to workers = $184,000\n\nUtilities (electricity, water, disposal) costs = $16,000\n\nValue of entrepreneur's talent in the next best entrepreneurial activity = $64,000\n\nEntrepreneur's forgone interest on personal funds used to finance the business = $9,000\n\nPasquale's total revenues exceed its total costs, including a normal profit, by",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "$17,000."
+   },
+   {
+    "letter": "B",
+    "text": "$0."
+   },
+   {
+    "letter": "C",
+    "text": "$105,000."
+   },
+   {
+    "letter": "D",
+    "text": "$140,000."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "$17,000.",
+  "chapter": "C9",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 5
+ },
+ {
+  "id": "T3-06",
+  "question": "The basic difference between the short run and the long run is that",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "all costs are fixed in the short run, but all costs are variable in the long run."
+   },
+   {
+    "letter": "B",
+    "text": "the law of diminishing returns applies in the long run but not in the short run."
+   },
+   {
+    "letter": "C",
+    "text": "at least one resource is fixed in the short run, while all resources are variable in the long run."
+   },
+   {
+    "letter": "D",
+    "text": "economies of scale may be present in the short run but not in the long run."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "at least one resource is fixed in the short run, while all resources are variable in the long run.",
+  "chapter": "C9",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 6
+ },
+ {
+  "id": "T3-07",
+  "question": "Which of the following statements concerning the relationships between total product (TP), average product (AP), and marginal product (MP) is not correct?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "AP continues to rise so long as TP is rising."
+   },
+   {
+    "letter": "B",
+    "text": "AP reaches a maximum before TP reaches a maximum."
+   },
+   {
+    "letter": "C",
+    "text": "TP reaches a maximum when the MP of the variable input becomes zero."
+   },
+   {
+    "letter": "D",
+    "text": "MP cuts AP at the maximum AP."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "AP continues to rise so long as TP is rising.",
+  "chapter": "C9",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 7
+ },
+ {
+  "id": "T3-08",
+  "question": "Answer the question on the basis of the following output data for a firm. Assume that the amounts of all nonlabor resources are fixed.\n\n| **Number of Workers** | **Units of Output** |\n|-----------------------|---------------------|\n| 0                     | 0                   |\n| 1                     | 40                  |\n| 2                     | 90                  |\n| 3                     | 126                 |\n| 4                     | 150                 |\n| 5                     | 165                 |\n| 6                     | 180                 |\n\nDiminishing marginal returns become evident with the addition of the",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "second worker."
+   },
+   {
+    "letter": "B",
+    "text": "fifth worker."
+   },
+   {
+    "letter": "C",
+    "text": "fourth worker."
+   },
+   {
+    "letter": "D",
+    "text": "third worker."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "third worker.",
+  "chapter": "C9",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 8
+ },
+ {
+  "id": "T3-09",
+  "question": "The first, second, and third workers employed by a firm add 24, 18, and 9 units to total product, respectively. Therefore, we can conclude that",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "marginal product of the third worker is 9."
+   },
+   {
+    "letter": "B",
+    "text": "the third worker has to work with poorer-quality tools and raw materials."
+   },
+   {
+    "letter": "C",
+    "text": "the firm will not want to hire more than three workers."
+   },
+   {
+    "letter": "D",
+    "text": "the first worker puts forth more effort than the second and third workers."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "marginal product of the third worker is 9.",
+  "chapter": "C9",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 9
+ },
+ {
+  "id": "T3-10",
+  "question": "The law of diminishing returns results in",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "an eventually rising marginal product curve."
+   },
+   {
+    "letter": "B",
+    "text": "a total product curve that eventually increases at a decreasing rate."
+   },
+   {
+    "letter": "C",
+    "text": "an eventually falling marginal-cost curve."
+   },
+   {
+    "letter": "D",
+    "text": "a total product curve that rises indefinitely."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "a total product curve that eventually increases at a decreasing rate.",
+  "chapter": "C9",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 10
+ },
+ {
+  "id": "T3-11",
+  "question": "If a technological advance increases a firm's labor productivity, we would expect its",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "average total cost curve to rise."
+   },
+   {
+    "letter": "B",
+    "text": "average total cost curve to fall."
+   },
+   {
+    "letter": "C",
+    "text": "total cost curve to rise."
+   },
+   {
+    "letter": "D",
+    "text": "average total cost curve to be unaffected."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "average total cost curve to fall.",
+  "chapter": "C9",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 11
+ },
+ {
+  "id": "T3-12",
+  "question": "Which of the following is most likely to be a fixed cost?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "shipping charges"
+   },
+   {
+    "letter": "B",
+    "text": "property insurance premiums"
+   },
+   {
+    "letter": "C",
+    "text": "wages for unskilled labor"
+   },
+   {
+    "letter": "D",
+    "text": "expenditures for raw materials"
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "property insurance premiums",
+  "chapter": "C9",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 12
+ },
+ {
+  "id": "T3-13",
+  "question": "Assume that in the short run Coach Outlet is producing 100 Hadley tote bags, has average total costs of $200, and has average variable costs of $150. Coach’s total variable costs are",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "$15,000."
+   },
+   {
+    "letter": "B",
+    "text": "$20,000."
+   },
+   {
+    "letter": "C",
+    "text": "$50."
+   },
+   {
+    "letter": "D",
+    "text": "$5,000."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "$15,000.",
+  "chapter": "C9",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 13
+ },
+ {
+  "id": "T3-14",
+  "question": "Answer the question on the basis of the following cost data.\n\n| **Output** | **Total Cost** |\n|------------|----------------|\n| 0          | $ 44          |\n| 1          | 54             |\n| 2          | 62             |\n| 3          | 67             |\n| 4          | 76             |\n| 5          | 79             |\n| 6          | 94             |\n| 7          | 116            |\n\nThe average fixed cost of producing 4 units of output",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "is $44."
+   },
+   {
+    "letter": "B",
+    "text": "is $21."
+   },
+   {
+    "letter": "C",
+    "text": "cannot be determined with the information given."
+   },
+   {
+    "letter": "D",
+    "text": "is $11."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "is $11.",
+  "chapter": "C9",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 14
+ },
+ {
+  "id": "T3-15",
+  "question": "In the diagram, curves 1, 2, and 3 represent",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "average fixed cost, average variable cost, and average total cost respectively."
+   },
+   {
+    "letter": "B",
+    "text": "total variable cost, total fixed cost, and total cost respectively."
+   },
+   {
+    "letter": "C",
+    "text": "total fixed cost, total variable cost, and total cost respectively."
+   },
+   {
+    "letter": "D",
+    "text": "marginal product, average variable cost, and average total cost respectively."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "total fixed cost, total variable cost, and total cost respectively.",
+  "chapter": "C9",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 15,
+  "image": "images/T3-15.png"
+ },
+ {
+  "id": "T3-16",
+  "question": "In the short run, Sam's Dress Emporium produces 1,000 units of output. Its average variable costs are $10.00 and its average fixed costs are $2.00. The firm's total costs",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "are $12."
+   },
+   {
+    "letter": "B",
+    "text": "are $1,200."
+   },
+   {
+    "letter": "C",
+    "text": "are $8,000."
+   },
+   {
+    "letter": "D",
+    "text": "are $12,000."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "are $12,000.",
+  "chapter": "C9",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 16
+ },
+ {
+  "id": "T3-17",
+  "question": "A natural monopoly is most likely to occur when",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "minimum efficient scale is attained at a small level of output."
+   },
+   {
+    "letter": "B",
+    "text": "government prevents mergers in an industry."
+   },
+   {
+    "letter": "C",
+    "text": "diseconomies of scale are extensive."
+   },
+   {
+    "letter": "D",
+    "text": "economies of scale for a single firm extend beyond the output level the market can support."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "economies of scale for a single firm extend beyond the output level the market can support.",
+  "chapter": "C9",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 17,
+  "ambiguous_chapters": [
+   "C11"
+  ]
+ },
+ {
+  "id": "T3-18",
+  "question": "Refer to the diagram. Diseconomies of scale",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "begin at output Q1."
+   },
+   {
+    "letter": "B",
+    "text": "occur over the Q1 Q3 range of output."
+   },
+   {
+    "letter": "C",
+    "text": "begin at output Q3."
+   },
+   {
+    "letter": "D",
+    "text": "are in evidence at all output levels."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "begin at output Q3.",
+  "chapter": "C9",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 18,
+  "image": "images/T3-18.png"
+ },
+ {
+  "id": "T3-19",
+  "question": "If a firm increases all of its inputs by 10 percent and its output increases by 10 percent, then",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "it is encountering diseconomies of scale."
+   },
+   {
+    "letter": "B",
+    "text": "it is encountering economies of scale."
+   },
+   {
+    "letter": "C",
+    "text": "it is encountering constant returns to scale."
+   },
+   {
+    "letter": "D",
+    "text": "the firm's long-run ATC curve will be rising."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "it is encountering constant returns to scale.",
+  "chapter": "C9",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 19
+ },
+ {
+  "id": "T3-20",
+  "question": "Gadgets & Gizmos, Incorporated production process currently exhibits diseconomies of scale. Currently their long-run average cost is $12/unit. If Gadgets & Gizmos reduces its use of all inputs, its new long-run average total cost will be",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "less than $12/unit."
+   },
+   {
+    "letter": "B",
+    "text": "$12/unit."
+   },
+   {
+    "letter": "C",
+    "text": "greater than $12/unit."
+   },
+   {
+    "letter": "D",
+    "text": "greater or less than $12/unit."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "less than $12/unit.",
+  "chapter": "C9",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 20
+ },
+ {
+  "id": "T3-21",
+  "question": "Economists would describe the U.S. market for agricultural products as",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "an oligopoly."
+   },
+   {
+    "letter": "B",
+    "text": "purely competitive."
+   },
+   {
+    "letter": "C",
+    "text": "a pure monopoly."
+   },
+   {
+    "letter": "D",
+    "text": "monopolistically competitive."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "purely competitive.",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 21
+ },
+ {
+  "id": "T3-22",
+  "question": "Which of the following industries most closely approximates pure competition?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "agriculture"
+   },
+   {
+    "letter": "B",
+    "text": "farm implements"
+   },
+   {
+    "letter": "C",
+    "text": "clothing"
+   },
+   {
+    "letter": "D",
+    "text": "steel"
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "agriculture",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 22
+ },
+ {
+  "id": "T3-23",
+  "question": "Which of the following industries most closely approximates pure competition?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "space travel"
+   },
+   {
+    "letter": "B",
+    "text": "financial markets"
+   },
+   {
+    "letter": "C",
+    "text": "retail trade"
+   },
+   {
+    "letter": "D",
+    "text": "wireless service providers"
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "financial markets",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 23
+ },
+ {
+  "id": "T3-24",
+  "question": "Economists use the term imperfect competition to describe",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "all industries that produce standardized products."
+   },
+   {
+    "letter": "B",
+    "text": "any industry in which there is no nonprice competition."
+   },
+   {
+    "letter": "C",
+    "text": "a pure monopoly only."
+   },
+   {
+    "letter": "D",
+    "text": "those markets that are not purely competitive."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "those markets that are not purely competitive.",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 24
+ },
+ {
+  "id": "T3-25",
+  "question": "Which of the following statements applies to a purely competitive producer?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "It will not advertise its product."
+   },
+   {
+    "letter": "B",
+    "text": "In long-run equilibrium, it will earn an economic profit."
+   },
+   {
+    "letter": "C",
+    "text": "Its product will have a brand name that elicits customer loyalty."
+   },
+   {
+    "letter": "D",
+    "text": "Its product is slightly different from those of its competitors."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "It will not advertise its product.",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 25
+ },
+ {
+  "id": "T3-26",
+  "question": "Purely competitive firms cannot individually affect the market price of a product, but collectively firms can influence the market price.",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "True"
+   },
+   {
+    "letter": "B",
+    "text": "False"
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "True",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 26
+ },
+ {
+  "id": "T3-27",
+  "question": "The demand schedule or curve confronted by the individual, purely competitive firm is",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "relatively elastic, that is, the elasticity coefficient is greater than unity."
+   },
+   {
+    "letter": "B",
+    "text": "perfectly elastic."
+   },
+   {
+    "letter": "C",
+    "text": "relatively inelastic, that is, the elasticity coefficient is less than unity."
+   },
+   {
+    "letter": "D",
+    "text": "perfectly inelastic."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "perfectly elastic.",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 27
+ },
+ {
+  "id": "T3-28",
+  "question": "Marginal revenue is the",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "change in product price associated with the sale of one more unit of output."
+   },
+   {
+    "letter": "B",
+    "text": "change in average revenue associated with the sale of one more unit of output."
+   },
+   {
+    "letter": "C",
+    "text": "difference between product price and average total cost."
+   },
+   {
+    "letter": "D",
+    "text": "change in total revenue associated with the sale of one more unit of output."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "change in total revenue associated with the sale of one more unit of output.",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 28
+ },
+ {
+  "id": "T3-29",
+  "question": "Refer to the short-run data in the accompanying graph. The profit-maximizing output for this firm is",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "above 440 units."
+   },
+   {
+    "letter": "B",
+    "text": "440 units."
+   },
+   {
+    "letter": "C",
+    "text": "320 units."
+   },
+   {
+    "letter": "D",
+    "text": "100 units."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "320 units.",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 29,
+  "image": "images/T3-29.png"
+ },
+ {
+  "id": "T3-30",
+  "question": "The MR = MC rule applies",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "to firms in all types of industries."
+   },
+   {
+    "letter": "B",
+    "text": "only when the firm is a \"price taker.\""
+   },
+   {
+    "letter": "C",
+    "text": "only to monopolies."
+   },
+   {
+    "letter": "D",
+    "text": "only to purely competitive firms."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "to firms in all types of industries.",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 30
+ },
+ {
+  "id": "T3-31",
+  "question": "Suppose Karlee sells keychains in a purely competitive market. Her total variable costs are $50,000, her total fixed costs are $20,000, and her explicit costs are $40,000. If Karlee shuts down her firm in the short run,",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "her losses will be zero."
+   },
+   {
+    "letter": "B",
+    "text": "she will realize a loss equal to $50,000"
+   },
+   {
+    "letter": "C",
+    "text": "she will realize a loss equal to $20,000"
+   },
+   {
+    "letter": "D",
+    "text": "she will realize a loss equal to $40,000"
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "she will realize a loss equal to $20,000",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 31
+ },
+ {
+  "id": "T3-32",
+  "question": "In the short-run, a purely competitive seller will shut down if product price",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "equals average revenue."
+   },
+   {
+    "letter": "B",
+    "text": "is greater than MC."
+   },
+   {
+    "letter": "C",
+    "text": "is less than AVC."
+   },
+   {
+    "letter": "D",
+    "text": "is less than ATC."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "is less than AVC.",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 32
+ },
+ {
+  "id": "T3-33",
+  "question": "Assume for a competitive firm that MC = AVC at $12, MC = ATC at $20, and at its current output level, MC = $18 and MR = $25. This firm",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "currently earns economic profits and should leave its output level unchanged."
+   },
+   {
+    "letter": "B",
+    "text": "currently experiences economic losses and should increase output."
+   },
+   {
+    "letter": "C",
+    "text": "earns economic profits that it could increase by expanding output."
+   },
+   {
+    "letter": "D",
+    "text": "should shut down in the short-run."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "earns economic profits that it could increase by expanding output.",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 33
+ },
+ {
+  "id": "T3-34",
+  "question": "In the short-run, the individual competitive firm's supply curve is that segment of the",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "average variable cost curve lying below the marginal-cost curve."
+   },
+   {
+    "letter": "B",
+    "text": "marginal-cost curve lying above the average variable cost curve."
+   },
+   {
+    "letter": "C",
+    "text": "marginal revenue curve lying below the demand curve."
+   },
+   {
+    "letter": "D",
+    "text": "marginal-cost curve lying between the average total cost and average variable cost curves."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "marginal-cost curve lying above the average variable cost curve.",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 34
+ },
+ {
+  "id": "T3-35",
+  "question": "Refer to the diagram for a purely competitive producer. The lowest price at which the firm should produce (as opposed to shutting down) is",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "P1."
+   },
+   {
+    "letter": "B",
+    "text": "P2."
+   },
+   {
+    "letter": "C",
+    "text": "P3."
+   },
+   {
+    "letter": "D",
+    "text": "P4."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "P2.",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 35,
+  "image": "images/T3-35.png"
+ },
+ {
+  "id": "T3-36",
+  "question": "| **Total Product** | **Average Fixed Cost** | **Average Variable Cost** | **Average Total Cost** | **Marginal Cost** |\n|-------------------|------------------------|---------------------------|------------------------|-------------------|\n| 1                 | $ 100.00              | $ 17.00                  | $ 117.00              | $ 17             |\n| 2                 | 50.00                  | 16.00                     | 66.00                  | 15                |\n| 3                 | 33.33                  | 15.00                     | 48.33                  | 13                |\n| 4                 | 25.00                  | 14.25                     | 39.25                  | 12                |\n| 5                 | 20.00                  | 14.00                     | 34.00                  | 13                |\n| 6                 | 16.67                  | 14.00                     | 30.67                  | 14                |\n| 7                 | 14.29                  | 15.71                     | 30.00                  | 26                |\n| 8                 | 12.50                  | 17.50                     | 30.00                  | 30                |\n| 9                 | 11.11                  | 19.44                     | 30.55                  | 35                |\n| 10                | 10.00                  | 21.60                     | 31.60                  | 41                |\n| 11                | 9.09                   | 24.00                     | 33.09                  | 48                |\n| 12                | 8.33                   | 26.67                     | 35.00                  | 56                |\n\nThe accompanying table gives cost data for a firm that is selling in a purely competitive market. If there were 1,000 identical firms in this industry and total, or market, demand is as shown in the second table, equilibrium price will be\n\n| **Price** | **Quantity Demanded** |\n|-----------|-----------------------|\n| $ 50     | 3,000                 |\n| 42        | 6,000                 |\n| 36        | 9,000                 |\n| 32        | 11,000                |\n| 20        | 14,000                |\n| 13        | 19,500                |",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "$32."
+   },
+   {
+    "letter": "B",
+    "text": "$42."
+   },
+   {
+    "letter": "C",
+    "text": "$36."
+   },
+   {
+    "letter": "D",
+    "text": "$20."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "$36.",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 36
+ },
+ {
+  "id": "T3-37",
+  "question": "Which of the following statements is correct?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "Economic profits induce firms to enter an industry; losses encourage firms to leave."
+   },
+   {
+    "letter": "B",
+    "text": "Economic profits induce firms to leave an industry; profits encourage firms to leave."
+   },
+   {
+    "letter": "C",
+    "text": "Economic profits and losses have no significant impact on the growth or decline of an industry."
+   },
+   {
+    "letter": "D",
+    "text": "Normal profits will cause an industry to expand."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "Economic profits induce firms to enter an industry; losses encourage firms to leave.",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 37
+ },
+ {
+  "id": "T3-38",
+  "question": "Refer to the diagrams, which pertain to a purely competitive firm producing output q and the industry in which it operates. In the long-run we should expect",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "firms to enter the industry, market supply to rise, and product price to fall."
+   },
+   {
+    "letter": "B",
+    "text": "firms to leave the industry, market supply to rise, and product price to fall."
+   },
+   {
+    "letter": "C",
+    "text": "firms to leave the industry, market supply to fall, and product price to rise."
+   },
+   {
+    "letter": "D",
+    "text": "no change in the number of firms in this industry."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "firms to leave the industry, market supply to fall, and product price to rise.",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 38,
+  "image": "images/T3-38.png"
+ },
+ {
+  "id": "T3-39",
+  "question": "A constant-cost industry is one in which",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "a higher price per unit will not result in an increased output."
+   },
+   {
+    "letter": "B",
+    "text": "100 units can be produced for $100, then 150 can be produced for $150, 200 for $200, and so forth."
+   },
+   {
+    "letter": "C",
+    "text": "the demand curve and therefore the unit price and quantity sold seldom change."
+   },
+   {
+    "letter": "D",
+    "text": "the total cost of producing 200 or 300 units is no greater than the cost of producing 100 units."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "100 units can be produced for $100, then 150 can be produced for $150, 200 for $200, and so forth.",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 39
+ },
+ {
+  "id": "T3-40",
+  "question": "Suppose losses cause industry X to contract and, as a result, the prices of relevant inputs decline. Industry X is",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "a constant-cost industry."
+   },
+   {
+    "letter": "B",
+    "text": "a decreasing-cost industry."
+   },
+   {
+    "letter": "C",
+    "text": "an increasing-cost industry."
+   },
+   {
+    "letter": "D",
+    "text": "encountering X-inefficiency."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "an increasing-cost industry.",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 40
+ },
+ {
+  "id": "T3-41",
+  "question": "Long-run supply curves for a purely competitive industry can never be downward-sloping.",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "True"
+   },
+   {
+    "letter": "B",
+    "text": "False"
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "False",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 41
+ },
+ {
+  "id": "T3-42",
+  "question": "When a purely competitive firm is in long-run equilibrium,",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "marginal revenue exceeds marginal cost."
+   },
+   {
+    "letter": "B",
+    "text": "price equals marginal cost."
+   },
+   {
+    "letter": "C",
+    "text": "total revenue exceeds total cost."
+   },
+   {
+    "letter": "D",
+    "text": "minimum average total cost is less than the product price."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "price equals marginal cost.",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 42
+ },
+ {
+  "id": "T3-43",
+  "question": "The term allocative efficiency refers to",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "the level of output that coincides with the intersection of the MC and AVC curves."
+   },
+   {
+    "letter": "B",
+    "text": "minimization of the AFC in the production of any good."
+   },
+   {
+    "letter": "C",
+    "text": "the production of the product mix most desired by consumers."
+   },
+   {
+    "letter": "D",
+    "text": "the production of a good at the lowest average total cost."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "the production of the product mix most desired by consumers.",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 43
+ },
+ {
+  "id": "T3-44",
+  "question": "The process by which new firms and new products replace existing dominant firms and products is called",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "monopolistic competition."
+   },
+   {
+    "letter": "B",
+    "text": "mergers and acquisitions."
+   },
+   {
+    "letter": "C",
+    "text": "process innovation."
+   },
+   {
+    "letter": "D",
+    "text": "creative destruction."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "creative destruction.",
+  "chapter": "C10",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 44,
+  "ambiguous_chapters": [
+   "C11"
+  ]
+ },
+ {
+  "id": "T3-45",
+  "question": "Pure monopoly refers to",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "any market in which the demand curve for the firm is downward-sloping."
+   },
+   {
+    "letter": "B",
+    "text": "a standardized product being produced by many firms."
+   },
+   {
+    "letter": "C",
+    "text": "a single firm producing a product for which there are no close substitutes."
+   },
+   {
+    "letter": "D",
+    "text": "a large number of firms producing a differentiated product."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "a single firm producing a product for which there are no close substitutes.",
+  "chapter": "C11",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 45
+ },
+ {
+  "id": "T3-46",
+  "question": "Which of the following is not a barrier to entry?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "patents"
+   },
+   {
+    "letter": "B",
+    "text": "X-inefficiency"
+   },
+   {
+    "letter": "C",
+    "text": "economies of scale"
+   },
+   {
+    "letter": "D",
+    "text": "ownership of essential resources"
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "X-inefficiency",
+  "chapter": "C11",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 46
+ },
+ {
+  "id": "T3-47",
+  "question": "If a monopoly firm is selling its 100th unit of output for $58, its marginal revenue",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "may be either greater or less than $58."
+   },
+   {
+    "letter": "B",
+    "text": "will be greater than $58."
+   },
+   {
+    "letter": "C",
+    "text": "will also be $58."
+   },
+   {
+    "letter": "D",
+    "text": "will be less than $58."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "will be less than $58.",
+  "chapter": "C11",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 47
+ },
+ {
+  "id": "T3-48",
+  "question": "A monopolistic firm has a sales schedule such that it can sell 10 prefabricated garages per week at $10,000 each, but if it restricts its output to 9 per week it can sell these at $11,000 each. The marginal revenue of the 10th unit of sales per week is",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "−$1,000."
+   },
+   {
+    "letter": "B",
+    "text": "$9,000."
+   },
+   {
+    "letter": "C",
+    "text": "$1,000."
+   },
+   {
+    "letter": "D",
+    "text": "$10,000."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "$1,000.",
+  "chapter": "C11",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 48
+ },
+ {
+  "id": "T3-49",
+  "question": "| **Total Output** | **Price** | **Marginal Revenue** | **Average Total Cost** | **Marginal Cost** |\n|------------------|-----------|----------------------|------------------------|-------------------|\n| 1                | $ 100    | $ 100               | $ 100.00              | $ 30             |\n| 2                | 90        | 80                   | 63.00                  | 26                |\n| 3                | 80        | 60                   | 52.67                  | 32                |\n| 4                | 70        | 40                   | 49.50                  | 40                |\n| 5                | 60        | 20                   | 49.60                  | 50                |\n| 6                | 50        | 0                    | 50.00                  | 52                |\n| 7                | 40        | −20                  | 52.29                  | 66                |\n| 8                | 30        | −40                  | 55.75                  | 80                |\n| 9                | 20        | −60                  | 60.67                  | 100               |\n| 10               | 10        | −80                  | 67.60                  | 130               |\n\nRefer to the data for a nondiscriminating monopolist. This firm will maximize its profit by producing",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "3 units."
+   },
+   {
+    "letter": "B",
+    "text": "4 units."
+   },
+   {
+    "letter": "C",
+    "text": "5 units."
+   },
+   {
+    "letter": "D",
+    "text": "6 units."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "4 units.",
+  "chapter": "C11",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 49
+ },
+ {
+  "id": "T3-50",
+  "question": "If a monopolist's marginal revenue is $3.00 and its marginal cost is $4.50, it will increase its profits by",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "reducing output and raising price."
+   },
+   {
+    "letter": "B",
+    "text": "reducing both output and price."
+   },
+   {
+    "letter": "C",
+    "text": "increasing both price and output."
+   },
+   {
+    "letter": "D",
+    "text": "raising price while keeping output unchanged."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "reducing output and raising price.",
+  "chapter": "C11",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 50
+ },
+ {
+  "id": "T3-51",
+  "question": "If the industry depicted in the graph comprises only one seller, the profit-maximizing price and quantity will be",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "P3 and Q3."
+   },
+   {
+    "letter": "B",
+    "text": "P1 and Q3."
+   },
+   {
+    "letter": "C",
+    "text": "P2 and Q2."
+   },
+   {
+    "letter": "D",
+    "text": "indeterminate on the basis of the information given."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "P3 and Q3.",
+  "chapter": "C11",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 51,
+  "image": "images/T3-51.png"
+ },
+ {
+  "id": "T3-52",
+  "question": "The supply curve of a pure monopolist",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "is that portion of its marginal cost curve that lies above average variable cost."
+   },
+   {
+    "letter": "B",
+    "text": "is the same as that of a purely competitive industry."
+   },
+   {
+    "letter": "C",
+    "text": "is its average variable cost curve."
+   },
+   {
+    "letter": "D",
+    "text": "does not exist because prices are not \"given\" to a monopolist."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "does not exist because prices are not \"given\" to a monopolist.",
+  "chapter": "C11",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 52
+ },
+ {
+  "id": "T3-53",
+  "question": "Refer to the diagram for a nondiscriminating monopolist. At output Q production will be unprofitable.",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "True"
+   },
+   {
+    "letter": "B",
+    "text": "False"
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "False",
+  "chapter": "C11",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 53,
+  "image": "images/T3-53.png"
+ },
+ {
+  "id": "T3-54",
+  "question": "A single-price pure monopoly is economically inefficient",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "only because it produces beyond the point of minimum average total cost."
+   },
+   {
+    "letter": "B",
+    "text": "only because it produces short of the point of minimum average total cost."
+   },
+   {
+    "letter": "C",
+    "text": "because it produces short of minimum average total cost and price is greater than marginal cost."
+   },
+   {
+    "letter": "D",
+    "text": "because it produces beyond minimum average total cost and marginal cost is greater than price."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "because it produces short of minimum average total cost and price is greater than marginal cost.",
+  "chapter": "C11",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 54,
+  "ambiguous_chapters": [
+   "C10"
+  ]
+ },
+ {
+  "id": "T3-55",
+  "question": "Comparing a pure monopoly and a purely competitive firm with identical costs, we would find in long-run equilibrium that the pure monopolist's",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "price, output, and average total cost would all be higher."
+   },
+   {
+    "letter": "B",
+    "text": "price and average total cost would be higher, but output would be lower."
+   },
+   {
+    "letter": "C",
+    "text": "price, output, and average total cost would all be lower."
+   },
+   {
+    "letter": "D",
+    "text": "price and output would be lower, but average total cost would be higher."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "price and average total cost would be higher, but output would be lower.",
+  "chapter": "C11",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 55,
+  "ambiguous_chapters": [
+   "C10"
+  ]
+ },
+ {
+  "id": "T3-56",
+  "question": "Which of the following conditions is not required for price discrimination?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "Buyers with different elasticities must be physically separate from each other."
+   },
+   {
+    "letter": "B",
+    "text": "The good or service cannot be profitably resold by original buyers."
+   },
+   {
+    "letter": "C",
+    "text": "The seller must be able to segment the market, that is, to distinguish buyers with different elasticities of demand."
+   },
+   {
+    "letter": "D",
+    "text": "The seller must possess some degree of monopoly power."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "Buyers with different elasticities must be physically separate from each other.",
+  "chapter": "C11",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 56
+ },
+ {
+  "id": "T3-57",
+  "question": "Refer to the diagram for a pure monopolist. Suppose a regulatory commission is created to determine a legal price for the monopoly. If the commission seeks to provide the monopolist with a \"fair return,\" it will set price at",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "P1."
+   },
+   {
+    "letter": "B",
+    "text": "P3."
+   },
+   {
+    "letter": "C",
+    "text": "P2."
+   },
+   {
+    "letter": "D",
+    "text": "P4."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "P1.",
+  "chapter": "C11",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 57,
+  "image": "images/T3-57.png"
+ },
+ {
+  "id": "T3-58",
+  "question": "Refer to the diagram for a pure monopolist. If a regulatory commission seeks to achieve the socially optimal allocation of resources to this line of production, it will set a price of",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "P1."
+   },
+   {
+    "letter": "B",
+    "text": "P3."
+   },
+   {
+    "letter": "C",
+    "text": "P2."
+   },
+   {
+    "letter": "D",
+    "text": "P4."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "P2.",
+  "chapter": "C11",
+  "source_type": "exam",
+  "source": "Test 3",
+  "source_number": 58,
+  "image": "images/T3-58.png"
+ }
+]

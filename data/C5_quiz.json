@@ -1,0 +1,246 @@
+[
+ {
+  "id": "C5Q-01",
+  "question": "If many people in a community get flu shots, the whole community benefits, including those who did not get flu shots. Therefore, not enough people may decide to get the shots. This is one illustration of",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "the market allocating resources efficiently."
+   },
+   {
+    "letter": "B",
+    "text": "monopoly power due to lack of competition."
+   },
+   {
+    "letter": "C",
+    "text": "supply-side market failure."
+   },
+   {
+    "letter": "D",
+    "text": "demand-side market failure."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "demand-side market failure.",
+  "chapter": "C5",
+  "source_type": "quiz",
+  "source": "C5 quiz",
+  "source_number": 1
+ },
+ {
+  "id": "C5Q-02",
+  "question": "The two main characteristics of a public good are",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "production at constant marginal cost and rising demand."
+   },
+   {
+    "letter": "B",
+    "text": "nonexcludability and production at rising marginal cost."
+   },
+   {
+    "letter": "C",
+    "text": "nonrivalry and nonexcludability."
+   },
+   {
+    "letter": "D",
+    "text": "nonrivalry and large negative externalities."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "nonrivalry and nonexcludability.",
+  "chapter": "C5",
+  "source_type": "quiz",
+  "source": "C5 quiz",
+  "source_number": 2
+ },
+ {
+  "id": "C5Q-03",
+  "question": "A public good",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "can be profitably produced by private firms."
+   },
+   {
+    "letter": "B",
+    "text": "is characterized by rivalry and excludability."
+   },
+   {
+    "letter": "C",
+    "text": "produces no positive or negative externalities."
+   },
+   {
+    "letter": "D",
+    "text": "is available to all and cannot be denied to anyone."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "is available to all and cannot be denied to anyone.",
+  "chapter": "C5",
+  "source_type": "quiz",
+  "source": "C5 quiz",
+  "source_number": 3
+ },
+ {
+  "id": "C5Q-04",
+  "question": "In a few special cases, private firms can provide public goods",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "by profitably selling a closely related private good."
+   },
+   {
+    "letter": "B",
+    "text": "but require government subsidies to help cover the production costs."
+   },
+   {
+    "letter": "C",
+    "text": "by giving away a closely related private good."
+   },
+   {
+    "letter": "D",
+    "text": "none of the above, private companies never provide public goods."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "by profitably selling a closely related private good.",
+  "chapter": "C5",
+  "source_type": "quiz",
+  "source": "C5 quiz",
+  "source_number": 4
+ },
+ {
+  "id": "C5Q-05",
+  "question": "The opportunity cost of providing public goods",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "only includes the cost of the labor used in the production of the public goods."
+   },
+   {
+    "letter": "B",
+    "text": "is zero since the economy's resources are unlimited."
+   },
+   {
+    "letter": "C",
+    "text": "is incalculable since the government does not keep track of its spending."
+   },
+   {
+    "letter": "D",
+    "text": "includes the resources that are no longer available for the production of private goods."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "includes the resources that are no longer available for the production of private goods.",
+  "chapter": "C5",
+  "source_type": "quiz",
+  "source": "C5 quiz",
+  "source_number": 5
+ },
+ {
+  "id": "C5Q-06",
+  "question": "Government can reallocate resources away from private goods toward public goods, usually through",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "import tariffs and quotas."
+   },
+   {
+    "letter": "B",
+    "text": "the laws of supply and demand."
+   },
+   {
+    "letter": "C",
+    "text": "taxes and government spending."
+   },
+   {
+    "letter": "D",
+    "text": "positive and negative externalities."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "taxes and government spending.",
+  "chapter": "C5",
+  "source_type": "quiz",
+  "source": "C5 quiz",
+  "source_number": 6
+ },
+ {
+  "id": "C5Q-07",
+  "question": "The free-rider problem makes a good highly profitable for a private firm to provide.",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "True"
+   },
+   {
+    "letter": "B",
+    "text": "False"
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "False",
+  "chapter": "C5",
+  "source_type": "quiz",
+  "source": "C5 quiz",
+  "source_number": 7
+ },
+ {
+  "id": "C5Q-08",
+  "question": "A situation in which society may not be able to rank its preferences consistently through paired-choice majority voting refers to",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "logrolling."
+   },
+   {
+    "letter": "B",
+    "text": "the paradox of voting."
+   },
+   {
+    "letter": "C",
+    "text": "the median-voter model."
+   },
+   {
+    "letter": "D",
+    "text": "the special-interest effect."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "the paradox of voting.",
+  "chapter": "C5",
+  "source_type": "quiz",
+  "source": "C5 quiz",
+  "source_number": 8
+ },
+ {
+  "id": "C5Q-09",
+  "question": "The political technique called logrolling",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "always increases economic efficiency."
+   },
+   {
+    "letter": "B",
+    "text": "always decreases economic efficiency."
+   },
+   {
+    "letter": "C",
+    "text": "involves trading votes to secure favorable outcomes that otherwise could be rejected."
+   },
+   {
+    "letter": "D",
+    "text": "is an example of the paradox of voting."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "involves trading votes to secure favorable outcomes that otherwise could be rejected.",
+  "chapter": "C5",
+  "source_type": "quiz",
+  "source": "C5 quiz",
+  "source_number": 9
+ }
+]

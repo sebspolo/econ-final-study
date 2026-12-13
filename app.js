@@ -17,14 +17,14 @@ const EXAMS = [
   { n: 3, chs: ['C9', 'C10', 'C11'], test: 'Test 3' },
   { n: 4, chs: ['C12', 'C13', 'C20'], test: 'Exam C12-C13-C20' }
 ];
-const LEVELS = [{ k: 'N', label: 'Nothing' }, { k: 'S', label: 'Sprinkled' }, { k: 'H', label: 'Heavy' }, { k: 'M', label: 'Max' }];
+const LEVELS = [{ k: 'N', label: 'Nothing' }, { k: 'S', label: 'Some' }, { k: 'H', label: 'Heavy' }, { k: 'M', label: 'Max' }];
 const LEVEL_N = { N: 0, S: 5, H: 15 };
 const PRESET_SPLIT = { 1: 13, 2: 13, 3: 14, 4: 20 };
 const KEY_CUR = 'mfs_current', KEY_HIST = 'mfs_history';
 
 const S = {
   qs: [], byId: {}, byCh: {}, levels: {}, open: {}, shuffleQ: false, draft: [],
-  view: 'home', tab: 'home', pending: null, attempt: null, status: 'all', rv: 0, lastKey: '', mode: 'end', preset: false, examOpen: null, finishTimer: null,
+  view: 'home', tab: 'home', pending: null, attempt: null, status: 'all', rv: 0, lastKey: '', mode: 'end', shuffleX: false, preset: false, examOpen: null, finishTimer: null,
   filter: new Set(), modal: null, histOpen: null
 };
 
@@ -147,7 +147,7 @@ function chapterList(qs) {
   return [...new Set(qs.map((q) => q.chapter))].sort((a, b) => chNum(a) - chNum(b)).join(' · ');
 }
 function attemptLabel(a) { // history subtitle: only the chapters (or the preset / exam / quiz name)
-  return (a.fixed || a.label === 'Mirror the final') ? a.label : chapterList(a.qids.map((id) => S.byId[id]));
+  return (a.label === 'Mirror the final' || SOURCES.some((x) => srcLabel(x) === a.label)) ? a.label : chapterList(a.qids.map((id) => S.byId[id]));
 }
 
 /* ---------- rendering ---------- */
@@ -160,14 +160,14 @@ function chrome(body, o) {
     mid = `<div class="prog"><div class="meter"><i style="width:${ans * 100 / n}%"></i></div><span>${ans} of ${n} answered</span></div>`;
     right = '<div class="barr"><button class="btn" data-act="saveExit">Save &amp; exit</button><button class="btn primary" data-act="submit">Submit</button></div>';
   } else {
-    tabs = '<nav class="tabs">' + [['home', 'Home'], ['exams', 'Exams'], ['history', 'History']].map((t) => `<button class="tab${S.tab === t[0] ? ' on' : ''}" data-act="tab" data-v="${t[0]}">${t[1]}</button>`).join('') + '</nav>';
+    tabs = '<nav class="tabs">' + [['home', 'Home'], ['exams', 'Exams &amp; Quizzes'], ['history', 'History']].map((t) => `<button class="tab${S.tab === t[0] ? ' on' : ''}" data-act="tab" data-v="${t[0]}">${t[1]}</button>`).join('') + '</nav>';
     if (o.review) {
       const s = attemptScore(S.attempt);
       mid = `<div class="prog"><span>Reviewing · ${s.c} of ${s.t} correct</span></div>`;
       right = '<button class="btn primary" data-act="retake">Retake test</button>';
     }
   }
-  return `<header class="bar"><div class="ttl"><b>Micro Final Study</b><small>${o.test ? 'Practice test' : 'Intro Microeconomics · final review'}</small></div>${tabs}<div class="grow"></div>${mid}${right}</header>${body}`;
+  return `<header class="bar"><div class="ttl"><b>Micro Final Study</b>${o.test ? '<small>Practice test</small>' : ''}</div>${tabs}<div class="grow"></div>${mid}${right}</header>${body}`;
 }
 
 function pickerHtml(levels, cur, attrs) {
@@ -185,9 +185,9 @@ function countsByExam(qs) {
   }).join('');
 }
 function modeToggle() {
-  return `<div class="modes"><div class="label">Feedback</div>
-    <label><input type="radio" name="mode" data-act="setMode" data-v="end" ${S.mode === 'end' ? 'checked' : ''}> Show correct/incorrect at the end</label>
-    <label><input type="radio" name="mode" data-act="setMode" data-v="now" ${S.mode === 'now' ? 'checked' : ''}> Show correct/incorrect immediately <span class="note">(answers lock; the test ends when all are answered)</span></label></div>`;
+  return `<div class="modes">
+    <label><input type="radio" name="mode" data-act="setMode" data-v="end" ${S.mode === 'end' ? 'checked' : ''}> Show answers at the end</label>
+    <label><input type="radio" name="mode" data-act="setMode" data-v="now" ${S.mode === 'now' ? 'checked' : ''}> Show answers immediately</label></div>`;
 }
 function renderHome() {
   const total = S.draft.length;
@@ -204,16 +204,15 @@ function renderHome() {
   }).join('');
   const saved = load(KEY_CUR, null);
   const resume = saved && !saved.done ? `<button class="btn full" data-act="resume" style="margin-top:0">Resume test</button><div class="note" style="margin-top:6px">Unfinished test: ${Object.keys(saved.answers).length} of ${saved.qids.length} answered.</div><div class="hr"></div>` : '';
-  return chrome(`<main class="grid"><div><h1>Build a practice test</h1><p class="sub">Choose how much of each exam or chapter to include. Quizzes and exams are pooled together.</p>${examsHtml}</div>
+  return chrome(`<main class="grid"><div><h1>Build a practice test</h1><p class="sub">Choose how much of each exam or chapter to include.</p>${examsHtml}</div>
     <aside class="card side">${resume}<div class="label">${S.preset ? 'Mirror the final' : 'Selected'}</div><div class="big">${total}</div><div class="note">question${total === 1 ? '' : 's'}</div>
       <div class="counts">${countsByExam(S.draft)}</div>
       <label class="toggle"><input type="checkbox" data-act="shuffle" ${S.shuffleQ ? 'checked' : ''}> Shuffle question order</label>
-      <div class="note">Off: ordered by chapter. Answer choices are always shuffled.</div>
       ${modeToggle()}
       <button class="btn primary full" data-act="start" ${total ? '' : 'disabled'}>Start</button>
       <div class="hr"></div>
       <button class="btn full${S.preset ? ' on' : ''}" data-act="preset" style="margin-top:0">Mirror the final</button>
-      <div class="note" style="margin-top:6px">60 questions, weighted toward Exam 4 (20). Any slider cancels it.</div></aside></main>`);
+</aside></main>`);
 }
 
 function renderExams() {
@@ -229,9 +228,11 @@ function renderExams() {
   };
   const exams = EXAMS.map((e) => item(e.test, e.test, `Exam ${e.n} · ${e.chs.join(', ')} · ${cnt(e.test)} questions`, true)).join('');
   const quizzes = SOURCES.filter((s) => / quiz$/.test(s)).map((s) => { const ch = s.split(' ')[0]; return item(s, srcLabel(s), `${CH_NAMES[ch]} · ${cnt(s)} questions`, false); }).join('');
-  return chrome(`<main class="narrow"><h1>Exams</h1><p class="sub">Replay an exam or chapter quiz exactly as written: original question order and original answer order. Click one, then click again to begin.</p>
-    <div class="card" style="margin-bottom:6px;padding:16px 20px">${modeToggle()}</div>
-    <h2>Exams</h2>${exams}<h2>Chapter quizzes</h2>${quizzes}</main>`);
+  return chrome(`<main class="grid"><div><h1>Exams &amp; Quizzes</h1>
+    <h2>Exams</h2>${exams}<h2>Chapter quizzes</h2>${quizzes}</div>
+    <aside class="card side"><div class="label">Settings</div>
+      <label class="toggle"><input type="checkbox" data-act="shuffleX" ${S.shuffleX ? 'checked' : ''}> Shuffle question order</label>
+      ${modeToggle()}</aside></main>`);
 }
 
 function attemptScore(a) {
@@ -257,7 +258,7 @@ function renderHistory() {
     }
     return `<div class="hentry"><button class="item${open ? ' open' : ''}" data-act="openAttempt" data-i="${i}"><div><div class="t">Attempt ${i + 1}</div><div class="d">${esc(attemptLabel(a))}</div></div><div class="score">${s.c} / ${s.t} · ${pctOf(s.c, s.t)}% <span class="chev">${open ? '▴' : '▾'}</span></div></button>${panel}</div>`;
   }).reverse().join('');
-  return chrome(`<main class="narrow"><h1>History</h1><p class="sub">Every submitted test. Click one to expand it.</p>
+  return chrome(`<main class="narrow"><h1>History</h1>
     ${hist.length ? `${items}<button class="btn small" data-act="clearHist" style="margin-top:10px">Clear history</button>` : '<div class="card">No attempts yet. Finish a test and it shows up here.</div>'}</main>`);
 }
 
@@ -285,7 +286,7 @@ function renderTest() {
   }).join('');
   const last = i === n - 1;
   const chips = a.qids.map((id, k) => `<button class="chip${a.answers[id] ? ' ans' : ''}${k === i ? ' cur' : ''}${a.flags[id] ? ' mark' : ''}" data-act="goto" data-i="${k}" aria-label="Question ${k + 1}">${k + 1}</button>`).join('');
-  return chrome(`<main class="grid"><section class="card">
+  return chrome(`<main class="grid wide"><section class="card">
       <div class="qhead"><span class="badge">${pad2(i + 1)}</span><span class="qof">Question ${i + 1} of ${n}</span><span class="grow"></span>
         <button class="btn small flagbtn${flagged ? ' on' : ''}" data-act="flag">${flagSvg()}Mark for review</button></div>
       ${qBody(q, i + 1)}<div class="opts">${opts}</div>
@@ -319,7 +320,7 @@ function renderReview() {
   const chips = list.map((j) => { const id = a.qids[j], good = a.answers[id] === S.byId[id].correct_letter; return `<button class="chip ${good ? 'g' : 'r'}${j === k ? ' cur' : ''}${a.flags[id] ? ' mark' : ''}" data-act="rvGoto" data-i="${j}" aria-label="Question ${j + 1}">${j + 1}</button>`; }).join('');
   const hasPrev = list.some((j) => j < k), hasNext = list.some((j) => j > k);
   const filt = ['all', 'missed', 'correct'].map((v) => `<button class="${S.status === v ? 'on' : ''}" data-act="status" data-v="${v}">${v[0].toUpperCase() + v.slice(1)}</button>`).join('');
-  return chrome(`<main class="grid"><section class="card">
+  return chrome(`<main class="grid wide"><section class="card">
       <div class="qhead"><span class="badge">${pad2(k + 1)}</span><span class="qof">Question ${k + 1} of ${a.qids.length}</span><span class="grow"></span>${pill}${a.flags[q.id] ? `<span class="btn small flagbtn on" style="cursor:default">${flagSvg()}Marked</span>` : ''}</div>
       ${qBody(q, k + 1)}<div class="opts">${opts}</div>
       <div class="srcline">Question Source: ${esc(srcLabel(q.source))}, Q${q.source_number}</div>
@@ -401,6 +402,7 @@ const ACT = {
   setCh: (d) => setLevels([d.ch], d.k),
   setExam: (d) => setLevels(EXAMS.find((e) => e.n == d.ex).chs, d.k),
   shuffle: (d, e) => { S.shuffleQ = e.target.checked; },
+  shuffleX: (d, e) => { S.shuffleX = e.target.checked; },
   start: () => {
     if (!S.draft.length) return;
     stage(orderQuestions(S.draft, S.shuffleQ), S.preset ? 'Mirror the final' : chapterList(S.draft), false);
@@ -409,7 +411,9 @@ const ACT = {
   examClick: (d) => {
     if (S.examOpen !== d.src) { S.examOpen = d.src; render(); return; }
     S.examOpen = null;
-    stage(S.qs.filter((q) => q.source === d.src).sort((a, b) => a.source_number - b.source_number), srcLabel(d.src), true);
+    const qs = S.qs.filter((q) => q.source === d.src).sort((a, b) => a.source_number - b.source_number);
+    // shuffle off: exactly as written (original question and answer order); on: shuffled questions and answers
+    stage(S.shuffleX ? shuffle(qs) : qs, srcLabel(d.src), !S.shuffleX);
   },
   setMode: (d) => { S.mode = d.v; },
   begin: () => {

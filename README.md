@@ -17,6 +17,6 @@ Questions live in `data/` as JSON files, one file per source document (e.g. `dat
 | `source` | `C3 quiz`, `Test 1`, `Test 2`, `Test 3`, or `Exam C12-C13-C20` |
 | `source_number` | Question number in that source doc |
 
-Optional fields, only present when used: `image` (path), `lock_choices` (`true` when the choices refer to each other, e.g. "all of these", "none of the above", "both A and B"; the site must keep their original order instead of shuffling), `flag` (a visual could not be extracted, or the key and choices disagree).
+Optional fields, only present when used: `image` (path), `lock_choices` (`true` when the choices refer to each other, e.g. "all of these", "none of the above", "both A and B"; the site must keep their original order instead of shuffling), `dup_group` (string; marks questions that are duplicates of each other. A generated practice test may include at most one question per group, the exam copy preferred. Replaying an exam or quiz ignores it), `flag` (a visual could not be extracted, or the key and choices disagree).
 
 **How it is used.** The exam group is not stored; it is derived from `chapter` (C1-C3 = exam 1, C4-C6 = exam 2, C9-C11 = exam 3, C12/C13/C20 = exam 4). Chapter sliders and exam-style practice tests both work from the chapter tag, and any question, quiz or exam, can be pulled in. To replay an exact exam, filter by `source` and sort by `source_number`.

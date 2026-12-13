@@ -1191,7 +1191,8 @@
   "chapter": "C10",
   "source_type": "exam",
   "source": "Test 3",
-  "source_number": 43
+  "source_number": 43,
+  "dup_group": "D3"
  },
  {
   "id": "T3-44",
@@ -1416,7 +1417,8 @@
   "source_type": "exam",
   "source": "Test 3",
   "source_number": 51,
-  "image": "images/T3-51.png"
+  "image": "images/T3-51.png",
+  "dup_group": "D2"
  },
  {
   "id": "T3-52",
@@ -1578,7 +1580,8 @@
   "source_type": "exam",
   "source": "Test 3",
   "source_number": 57,
-  "image": "images/T3-57.png"
+  "image": "images/T3-57.png",
+  "dup_group": "D1"
  },
  {
   "id": "T3-58",

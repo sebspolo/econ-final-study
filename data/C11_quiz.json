@@ -139,7 +139,8 @@
     "source_type": "quiz",
     "source": "C11 quiz",
     "source_number": 5,
-    "image": "images/C11Q-05.png"
+    "image": "images/C11Q-05.png",
+    "dup_group": "D2"
   },
   {
     "id": "C11Q-06",
@@ -272,7 +273,8 @@
     "source_type": "quiz",
     "source": "C11 quiz",
     "source_number": 10,
-    "image": "images/C11Q-10.png"
+    "image": "images/C11Q-10.png",
+    "dup_group": "D1"
   },
   {
     "id": "C11Q-11",

@@ -222,7 +222,8 @@
   "chapter": "C3",
   "source_type": "quiz",
   "source": "C3 quiz",
-  "source_number": 8
+  "source_number": 8,
+  "dup_group": "D3"
  },
  {
   "id": "C3Q-09",

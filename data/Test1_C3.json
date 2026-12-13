@@ -23,14 +23,9 @@
   "correct_letter": "C",
   "correct_text": "the horizontal sum of individual demand curves.",
   "chapter": "C3",
-  "exam": "Test 1",
   "source_type": "exam",
-  "source_file": "ECO1001 Study Guide Test 1_AK.docx",
-  "source_question_number": 32,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": ""
+  "source": "Test 1",
+  "source_number": 32
  },
  {
   "id": "T1-33",
@@ -56,14 +51,9 @@
   "correct_letter": "A",
   "correct_text": "price.",
   "chapter": "C3",
-  "exam": "Test 1",
   "source_type": "exam",
-  "source_file": "ECO1001 Study Guide Test 1_AK.docx",
-  "source_question_number": 33,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": ""
+  "source": "Test 1",
+  "source_number": 33
  },
  {
   "id": "T1-34",
@@ -89,14 +79,9 @@
   "correct_letter": "C",
   "correct_text": "consumers will substitute other products for the one whose price has risen.",
   "chapter": "C3",
-  "exam": "Test 1",
   "source_type": "exam",
-  "source_file": "ECO1001 Study Guide Test 1_AK.docx",
-  "source_question_number": 34,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": ""
+  "source": "Test 1",
+  "source_number": 34
  },
  {
   "id": "T1-35",
@@ -122,14 +107,9 @@
   "correct_letter": "B",
   "correct_text": "beer and marijuana are complementary goods.",
   "chapter": "C3",
-  "exam": "Test 1",
   "source_type": "exam",
-  "source_file": "ECO1001 Study Guide Test 1_AK.docx",
-  "source_question_number": 35,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": ""
+  "source": "Test 1",
+  "source_number": 35
  },
  {
   "id": "T1-36",
@@ -155,14 +135,10 @@
   "correct_letter": "C",
   "correct_text": "[formula8.mml]",
   "chapter": "C3",
-  "exam": "Test 1",
   "source_type": "exam",
-  "source_file": "ECO1001 Study Guide Test 1_AK.docx",
-  "source_question_number": 36,
-  "image": "images/T1-36.png",
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": "Choices B and C were images of text (shift from S1 to S2 / shift from S2 to S1); transcribed. Key is C (decrease in supply = S2 to S1)."
+  "source": "Test 1",
+  "source_number": 36,
+  "image": "images/T1-36.png"
  },
  {
   "id": "T1-37",
@@ -188,14 +164,10 @@
   "correct_letter": "A",
   "correct_text": "P = 4 + 0.3Q.",
   "chapter": "C3",
-  "exam": "Test 1",
   "source_type": "exam",
-  "source_file": "ECO1001 Study Guide Test 1_AK.docx",
-  "source_question_number": 37,
-  "image": "images/T1-37.png",
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": ""
+  "source": "Test 1",
+  "source_number": 37,
+  "image": "images/T1-37.png"
  },
  {
   "id": "T1-38",
@@ -221,14 +193,9 @@
   "correct_letter": "D",
   "correct_text": "some firms leaving an industry.",
   "chapter": "C3",
-  "exam": "Test 1",
   "source_type": "exam",
-  "source_file": "ECO1001 Study Guide Test 1_AK.docx",
-  "source_question_number": 38,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": ""
+  "source": "Test 1",
+  "source_number": 38
  },
  {
   "id": "T1-39",
@@ -254,14 +221,9 @@
   "correct_letter": "B",
   "correct_text": "rise, the supply of bread to decrease, and the demand for potatoes to increase.",
   "chapter": "C3",
-  "exam": "Test 1",
   "source_type": "exam",
-  "source_file": "ECO1001 Study Guide Test 1_AK.docx",
-  "source_question_number": 39,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": ""
+  "source": "Test 1",
+  "source_number": 39
  },
  {
   "id": "T1-40",
@@ -287,14 +249,9 @@
   "correct_letter": "A",
   "correct_text": "market-clearing price.",
   "chapter": "C3",
-  "exam": "Test 1",
   "source_type": "exam",
-  "source_file": "ECO1001 Study Guide Test 1_AK.docx",
-  "source_question_number": 40,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": ""
+  "source": "Test 1",
+  "source_number": 40
  },
  {
   "id": "T1-41",
@@ -320,14 +277,9 @@
   "correct_letter": "C",
   "correct_text": "$2.",
   "chapter": "C3",
-  "exam": "Test 1",
   "source_type": "exam",
-  "source_file": "ECO1001 Study Guide Test 1_AK.docx",
-  "source_question_number": 41,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": "Table is included in question text as markdown."
+  "source": "Test 1",
+  "source_number": 41
  },
  {
   "id": "T1-42",
@@ -353,14 +305,10 @@
   "correct_letter": "A",
   "correct_text": "$1.00 and 200.",
   "chapter": "C3",
-  "exam": "Test 1",
   "source_type": "exam",
-  "source_file": "ECO1001 Study Guide Test 1_AK.docx",
-  "source_question_number": 42,
-  "image": "images/T1-42.png",
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": "Image of supply/demand graph (equilibrium at $1.00, 200)."
+  "source": "Test 1",
+  "source_number": 42,
+  "image": "images/T1-42.png"
  },
  {
   "id": "T1-43",
@@ -386,14 +334,9 @@
   "correct_letter": "B",
   "correct_text": "20.",
   "chapter": "C3",
-  "exam": "Test 1",
   "source_type": "exam",
-  "source_file": "ECO1001 Study Guide Test 1_AK.docx",
-  "source_question_number": 43,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": ""
+  "source": "Test 1",
+  "source_number": 43
  },
  {
   "id": "T1-44",
@@ -419,14 +362,9 @@
   "correct_letter": "C",
   "correct_text": "in terms of a stable demand curve and increasing supply.",
   "chapter": "C3",
-  "exam": "Test 1",
   "source_type": "exam",
-  "source_file": "ECO1001 Study Guide Test 1_AK.docx",
-  "source_question_number": 44,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": ""
+  "source": "Test 1",
+  "source_number": 44
  },
  {
   "id": "T1-45",
@@ -452,14 +390,10 @@
   "correct_letter": "B",
   "correct_text": "supply has decreased and equilibrium quantity has decreased.",
   "chapter": "C3",
-  "exam": "Test 1",
   "source_type": "exam",
-  "source_file": "ECO1001 Study Guide Test 1_AK.docx",
-  "source_question_number": 45,
-  "image": "images/T1-45.png",
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": "Image shows D0,D1,S0,S1 curves."
+  "source": "Test 1",
+  "source_number": 45,
+  "image": "images/T1-45.png"
  },
  {
   "id": "T1-46",
@@ -485,14 +419,9 @@
   "correct_letter": "C",
   "correct_text": "quantity must decline, but equilibrium price may rise, fall, or remain unchanged.",
   "chapter": "C3",
-  "exam": "Test 1",
   "source_type": "exam",
-  "source_file": "ECO1001 Study Guide Test 1_AK.docx",
-  "source_question_number": 46,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": ""
+  "source": "Test 1",
+  "source_number": 46
  },
  {
   "id": "T1-47",
@@ -518,14 +447,9 @@
   "correct_letter": "C",
   "correct_text": "decrease D, decrease P, and decrease Q.",
   "chapter": "C3",
-  "exam": "Test 1",
   "source_type": "exam",
-  "source_file": "ECO1001 Study Guide Test 1_AK.docx",
-  "source_question_number": 47,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": "Original stem has a shared preamble (determine effects on D/S, P, Q); shortened."
+  "source": "Test 1",
+  "source_number": 47
  },
  {
   "id": "T1-48",
@@ -551,14 +475,9 @@
   "correct_letter": "B",
   "correct_text": "$4.",
   "chapter": "C3",
-  "exam": "Test 1",
   "source_type": "exam",
-  "source_file": "ECO1001 Study Guide Test 1_AK.docx",
-  "source_question_number": 48,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": ""
+  "source": "Test 1",
+  "source_number": 48
  },
  {
   "id": "T1-49",
@@ -584,14 +503,9 @@
   "correct_letter": "B",
   "correct_text": "an improvement in production technology.",
   "chapter": "C3",
-  "exam": "Test 1",
   "source_type": "exam",
-  "source_file": "ECO1001 Study Guide Test 1_AK.docx",
-  "source_question_number": 49,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": "Table is included in question text as markdown (it is real text in the source docx, not an image)."
+  "source": "Test 1",
+  "source_number": 49
  },
  {
   "id": "T1-50",
@@ -609,13 +523,8 @@
   "correct_letter": "B",
   "correct_text": "False",
   "chapter": "C3",
-  "exam": "Test 1",
   "source_type": "exam",
-  "source_file": "ECO1001 Study Guide Test 1_AK.docx",
-  "source_question_number": 50,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": "True/false: A=True, B=False. Answer key says FALSE."
+  "source": "Test 1",
+  "source_number": 50
  }
 ]

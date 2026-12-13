@@ -23,14 +23,9 @@
   "correct_letter": "A",
   "correct_text": "assume many buyers and many sellers of a standardized product.",
   "chapter": "C3",
-  "exam": "quiz",
   "source_type": "quiz",
-  "source_file": "ECO1001 In-Class Work C3_AK.docx",
-  "source_question_number": 1,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": ""
+  "source": "C3 quiz",
+  "source_number": 1
  },
  {
   "id": "C3Q-02",
@@ -56,14 +51,9 @@
   "correct_letter": "A",
   "correct_text": "price and quantity demanded are inversely related.",
   "chapter": "C3",
-  "exam": "quiz",
   "source_type": "quiz",
-  "source_file": "ECO1001 In-Class Work C3_AK.docx",
-  "source_question_number": 2,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": ""
+  "source": "C3 quiz",
+  "source_number": 2
  },
  {
   "id": "C3Q-03",
@@ -89,14 +79,9 @@
   "correct_letter": "D",
   "correct_text": "a schedule of various combinations of market prices and quantities demanded.",
   "chapter": "C3",
-  "exam": "quiz",
   "source_type": "quiz",
-  "source_file": "ECO1001 In-Class Work C3_AK.docx",
-  "source_question_number": 3,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": ""
+  "source": "C3 quiz",
+  "source_number": 3
  },
  {
   "id": "C3Q-04",
@@ -122,14 +107,10 @@
   "correct_letter": "C",
   "correct_text": "is P = 35 − .5Q.",
   "chapter": "C3",
-  "exam": "quiz",
   "source_type": "quiz",
-  "source_file": "ECO1001 In-Class Work C3_AK.docx",
-  "source_question_number": 4,
-  "image": "images/C3Q-04.png",
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": "Image is a graph of a linear demand curve (vertical intercept 35, horizontal intercept 70)."
+  "source": "C3 quiz",
+  "source_number": 4,
+  "image": "images/C3Q-04.png"
  },
  {
   "id": "C3Q-05",
@@ -155,14 +136,9 @@
   "correct_letter": "A",
   "correct_text": "producers will offer more of a product at high prices than at low prices.",
   "chapter": "C3",
-  "exam": "quiz",
   "source_type": "quiz",
-  "source_file": "ECO1001 In-Class Work C3_AK.docx",
-  "source_question_number": 5,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": ""
+  "source": "C3 quiz",
+  "source_number": 5
  },
  {
   "id": "C3Q-06",
@@ -188,14 +164,9 @@
   "correct_letter": "C",
   "correct_text": "why the supply curve is upward sloping.",
   "chapter": "C3",
-  "exam": "quiz",
   "source_type": "quiz",
-  "source_file": "ECO1001 In-Class Work C3_AK.docx",
-  "source_question_number": 6,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": ""
+  "source": "C3 quiz",
+  "source_number": 6
  },
  {
   "id": "C3Q-07",
@@ -221,14 +192,9 @@
   "correct_letter": "B",
   "correct_text": "$9 and 60 units.",
   "chapter": "C3",
-  "exam": "quiz",
   "source_type": "quiz",
-  "source_file": "ECO1001 In-Class Work C3_AK.docx",
-  "source_question_number": 7,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": "Table is included in question text as markdown."
+  "source": "C3 quiz",
+  "source_number": 7
  },
  {
   "id": "C3Q-08",
@@ -254,14 +220,9 @@
   "correct_letter": "B",
   "correct_text": "the production of the product mix most wanted by society.",
   "chapter": "C3",
-  "exam": "quiz",
   "source_type": "quiz",
-  "source_file": "ECO1001 In-Class Work C3_AK.docx",
-  "source_question_number": 8,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": "Allocative efficiency is also a C1 topic; kept as C3 because it comes from the C3 quiz."
+  "source": "C3 quiz",
+  "source_number": 8
  },
  {
   "id": "C3Q-09",
@@ -279,14 +240,9 @@
   "correct_letter": "A",
   "correct_text": "True",
   "chapter": "C3",
-  "exam": "quiz",
   "source_type": "quiz",
-  "source_file": "ECO1001 In-Class Work C3_AK.docx",
-  "source_question_number": 9,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": "True/false: A=True, B=False. Answer key says TRUE."
+  "source": "C3 quiz",
+  "source_number": 9
  },
  {
   "id": "C3Q-10",
@@ -312,14 +268,9 @@
   "correct_letter": "B",
   "correct_text": "If supply increases and demand decreases, equilibrium price will fall.",
   "chapter": "C3",
-  "exam": "quiz",
   "source_type": "quiz",
-  "source_file": "ECO1001 In-Class Work C3_AK.docx",
-  "source_question_number": 10,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": ""
+  "source": "C3 quiz",
+  "source_number": 10
  },
  {
   "id": "C3Q-11",
@@ -345,14 +296,9 @@
   "correct_letter": "A",
   "correct_text": "maximum price set by government and designed to help consumers",
   "chapter": "C3",
-  "exam": "quiz",
   "source_type": "quiz",
-  "source_file": "ECO1001 In-Class Work C3_AK.docx",
-  "source_question_number": 11,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": ""
+  "source": "C3 quiz",
+  "source_number": 11
  },
  {
   "id": "C3Q-12",
@@ -378,13 +324,8 @@
   "correct_letter": "B",
   "correct_text": "keeps the market for rides in equilibrium by constantly adjusting fares to supply and demand conditions.",
   "chapter": "C3",
-  "exam": "quiz",
   "source_type": "quiz",
-  "source_file": "ECO1001 In-Class Work C3_AK.docx",
-  "source_question_number": 12,
-  "image": null,
-  "needs_image": false,
-  "ambiguous_chapters": [],
-  "notes": ""
+  "source": "C3 quiz",
+  "source_number": 12
  }
 ]

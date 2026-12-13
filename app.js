@@ -24,8 +24,8 @@ const KEY_CUR = 'mfs_current', KEY_HIST = 'mfs_history';
 
 const S = {
   qs: [], byId: {}, byCh: {}, levels: {}, open: {}, shuffleQ: false, draft: [],
-  view: 'home', tab: 'home', pending: null, attempt: null, mapOpen: false,
-  filter: new Set(), review: null, modal: null, histOpen: null
+  view: 'home', tab: 'home', pending: null, attempt: null, status: 'all', rv: 0, lastKey: '',
+  filter: new Set(), modal: null, histOpen: null
 };
 
 /* ---------- helpers ---------- */
@@ -43,7 +43,7 @@ function levelsFor(ch) { return ch === 'C20' ? LEVELS.filter((l) => l.k !== 'H')
 function chCount(ch, k) { const n = S.byCh[ch].length; return k === 'M' ? n : Math.min(LEVEL_N[k], n); }
 function srcLabel(src) { return src.replace(/ quiz$/, ' Quiz'); }
 function examOf(ch) { return EXAMS.find((e) => e.chs.includes(ch)); }
-function flagSvg() { return '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.5v13h1.5V9.5h8l-2-3.5 2-3.5H4.5V1.5z"/></svg>'; }
+function flagSvg() { return '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 1.5v13M3.5 2.5h9l-2 3 2 3h-9"/></svg>'; }
 
 /* question text: paragraphs plus markdown tables */
 function fmt(text) {
@@ -53,7 +53,7 @@ function fmt(text) {
   const flushT = () => {
     if (!tbl.length) return;
     const rows = tbl.filter((r) => !sep.test(r.trim())).map((r) => r.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map((c) => c.trim()));
-    out += '<table>' + rows.map((r, i) => '<tr>' + r.map((c) => (i === 0 ? '<th>' : '<td>') + esc(c) + (i === 0 ? '</th>' : '</td>')).join('') + '</tr>').join('') + '</table>';
+    out += '<div class="tw"><table>' + rows.map((r, i) => '<tr>' + r.map((c) => (i === 0 ? '<th>' : '<td>') + esc(c) + (i === 0 ? '</th>' : '</td>')).join('') + '</tr>').join('') + '</table></div>';
     tbl = [];
   };
   for (const line of text.split('\n')) {
@@ -156,16 +156,28 @@ function settingsSummary() {
 }
 
 /* ---------- rendering ---------- */
-function chrome(inner, opts) {
-  opts = opts || {};
-  const tabs = [['home', 'Home'], ['exams', 'Exams'], ['history', 'History']];
-  const tabHtml = opts.noTabs ? '' : '<nav class="tabs">' + tabs.map((t) => `<button class="tab${S.tab === t[0] ? ' on' : ''}" data-act="tab" data-v="${t[0]}">${t[1]}</button>`).join('') + '</nav>';
-  return `<header class="top"><div class="brand">Micro Final Study</div>${tabHtml}<div class="spacer"></div>${opts.right || ''}</header>${inner}`;
+const pad2 = (n) => String(n).padStart(2, '0');
+function chrome(body, o) {
+  o = o || {};
+  let mid = '', right = '', tabs = '';
+  if (o.test) {
+    const a = S.attempt, n = a.qids.length, ans = a.qids.filter((id) => a.answers[id]).length;
+    mid = `<div class="prog"><div class="meter"><i style="width:${ans * 100 / n}%"></i></div><span>${ans} of ${n} answered</span></div>`;
+    right = '<div class="barr"><button class="btn" data-act="saveExit">Save &amp; exit</button><button class="btn primary" data-act="submit">Submit</button></div>';
+  } else {
+    tabs = '<nav class="tabs">' + [['home', 'Home'], ['exams', 'Exams'], ['history', 'History']].map((t) => `<button class="tab${S.tab === t[0] ? ' on' : ''}" data-act="tab" data-v="${t[0]}">${t[1]}</button>`).join('') + '</nav>';
+    if (o.review) {
+      const s = attemptScore(S.attempt);
+      mid = `<div class="prog"><span>Reviewing · ${s.c} of ${s.t} correct</span></div>`;
+      right = '<button class="btn primary" data-act="retake">Retake test</button>';
+    }
+  }
+  return `<header class="bar"><div class="ttl"><b>Micro Final Study</b><small>${o.test ? 'Practice test' : 'Intro Microeconomics · final review'}</small></div>${tabs}<div class="grow"></div>${mid}${right}</header>${body}`;
 }
 
-function pickerHtml(levels, cur, attrs, mixed) {
+function pickerHtml(levels, cur, attrs) {
   const idx = levels.findIndex((l) => l.k === cur);
-  return `<div class="pick${mixed ? ' mixed' : ''}">` + levels.map((l, i) =>
+  return '<div class="pick">' + levels.map((l, i) =>
     `<button class="stop${l.k === cur ? ' on' : (idx >= 0 && i < idx ? ' fill' : '')}" ${attrs} data-k="${l.k}"><i></i>${l.label}</button>`).join('') + '</div>';
 }
 
@@ -175,24 +187,23 @@ function renderHome() {
     const L = examLevel(e), n = e.chs.reduce((s, ch) => s + chCount(ch, S.levels[ch]), 0);
     const open = S.open[e.n];
     const chRows = open ? '<div class="chapters">' + e.chs.map((ch) =>
-      `<div class="ch-row"><span></span><div class="ch-name"><b>${ch}</b> ${esc(CH_NAMES[ch])}</div>${pickerHtml(levelsFor(ch), S.levels[ch], `data-act="setCh" data-ch="${ch}"`)}<div class="ex-count">${chCount(ch, S.levels[ch])} of ${S.byCh[ch].length}</div></div>`).join('') + '</div>' : '';
-    return `<div class="card exam"><div class="exam-head">
+      `<div class="row3"><span></span><div class="ch-name"><b>${ch}</b> ${esc(CH_NAMES[ch])}</div>${pickerHtml(levelsFor(ch), S.levels[ch], `data-act="setCh" data-ch="${ch}"`)}<div class="ex-count">${chCount(ch, S.levels[ch])} of ${S.byCh[ch].length}</div></div>`).join('') + '</div>' : '';
+    return `<div class="card exam"><div class="row3">
       <button class="arrow${open ? ' open' : ''}" data-act="toggleOpen" data-ex="${e.n}" title="Show chapters">▶</button>
       <div class="ex-title">Exam ${e.n}<small>${e.chs.join(', ')}${L ? '' : ' · Mixed'}</small></div>
-      ${pickerHtml(LEVELS, L, `data-act="setExam" data-ex="${e.n}"`, !L)}
+      ${pickerHtml(LEVELS, L, `data-act="setExam" data-ex="${e.n}"`)}
       <div class="ex-count">${n} question${n === 1 ? '' : 's'}</div></div>${chRows}</div>`;
   }).join('');
   const saved = load(KEY_CUR, null);
-  const resume = saved && !saved.done ? `<button class="btn alt" data-act="resume">Resume test</button><div class="note" style="margin-top:6px">You have an unfinished test (${Object.keys(saved.answers).length} of ${saved.qids.length} answered).</div><div class="hr"></div>` : '';
-  return chrome(`<main><h1>Build a practice test</h1><p class="sub">Choose how much of each exam or chapter to include. Quizzes and exams are pooled together.</p>
-    <div class="home"><div>${examsHtml}</div>
-    <aside class="card side">${resume}<div class="total">${total}</div><div class="tl">question${total === 1 ? '' : 's'} selected</div>
+  const resume = saved && !saved.done ? `<button class="btn primary full" data-act="resume" style="margin-top:0">Resume test</button><div class="note" style="margin-top:6px">Unfinished test: ${Object.keys(saved.answers).length} of ${saved.qids.length} answered.</div><div class="hr"></div>` : '';
+  return chrome(`<main class="grid"><div><h1>Build a practice test</h1><p class="sub">Choose how much of each exam or chapter to include. Quizzes and exams are pooled together.</p>${examsHtml}</div>
+    <aside class="card side">${resume}<div class="label">Selected</div><div class="big">${total}</div><div class="note">question${total === 1 ? '' : 's'}</div>
       <label class="toggle"><input type="checkbox" data-act="shuffle" ${S.shuffleQ ? 'checked' : ''}> Shuffle question order</label>
       <div class="note">Off: ordered by chapter. Answer choices are always shuffled.</div>
-      <button class="btn" data-act="start" ${total ? '' : 'disabled'}>Start</button>
+      <button class="btn primary full" data-act="start" ${total ? '' : 'disabled'}>Start</button>
       <div class="hr"></div>
-      <button class="btn alt" data-act="preset">Mirror the final</button>
-      <div class="note" style="margin-top:6px">60 questions, weighted toward Exam 4 (20 questions).</div></aside></div></main>`);
+      <button class="btn full" data-act="preset" style="margin-top:0">Mirror the final</button>
+      <div class="note" style="margin-top:6px">60 questions, weighted toward Exam 4 (20 questions).</div></aside></main>`);
 }
 
 function renderExams() {
@@ -200,8 +211,8 @@ function renderExams() {
   const cnt = (src) => S.qs.filter((q) => q.source === src).length;
   const exams = EXAMS.map((e) => item(e.test, e.test, `Exam ${e.n} · ${e.chs.join(', ')} · ${cnt(e.test)} questions`)).join('');
   const quizzes = SOURCES.filter((s) => / quiz$/.test(s)).map((s) => { const ch = s.split(' ')[0]; return item(s, srcLabel(s), `${CH_NAMES[ch]} · ${cnt(s)} questions`); }).join('');
-  return chrome(`<main><h1>Exams</h1><p class="sub">Replay an exam or chapter quiz exactly as written: original question order and original answer order.</p>
-    <div class="list"><h2>Exams</h2>${exams}<h2>Chapter quizzes</h2>${quizzes}</div></main>`);
+  return chrome(`<main class="narrow"><h1>Exams</h1><p class="sub">Replay an exam or chapter quiz exactly as written: original question order and original answer order.</p>
+    <h2>Exams</h2>${exams}<h2>Chapter quizzes</h2>${quizzes}</main>`);
 }
 
 function attemptScore(a) {
@@ -223,12 +234,12 @@ function renderHistory() {
     if (open) {
       const boxes = a.qids.map((id, k) => `<span class="hb ${a.answers[id] === S.byId[id].correct_letter ? 'g' : 'r'}">${k + 1}</span>`).join('');
       const nf = a.qids.filter((id) => a.flags[id]).length;
-      panel = `<div class="hpanel"><div class="hboxes">${boxes}</div><div class="hsum">${s.c} / ${s.t} correct · ${pctOf(s.c, s.t)}% · ${s.t} questions · ${esc(a.label)} · ${nf} flagged</div><button class="btn small" data-act="seeDetails" data-i="${i}">See details</button></div>`;
+      panel = `<div class="hpanel"><div class="hboxes">${boxes}</div><div class="hsum">${s.c} / ${s.t} correct · ${pctOf(s.c, s.t)}% · ${s.t} questions · ${esc(a.label)} · ${nf} marked for review</div><button class="btn primary small" data-act="seeDetails" data-i="${i}">See details</button></div>`;
     }
     return `<div class="hentry"><button class="item${open ? ' open' : ''}" data-act="openAttempt" data-i="${i}"><div><div class="t">Attempt ${i + 1}</div><div class="d">${esc(a.label)}</div></div><div class="score">${s.c} / ${s.t} · ${pctOf(s.c, s.t)}% <span class="chev">${open ? '▴' : '▾'}</span></div></button>${panel}</div>`;
   }).reverse().join('');
-  return chrome(`<main><h1>History</h1><p class="sub">Every submitted test. Click one to see its results again.</p>
-    ${hist.length ? `<div class="list">${items}</div><button class="btn alt small" data-act="clearHist" style="margin-top:10px">Clear history</button>` : '<div class="card">No attempts yet. Finish a test and it shows up here.</div>'}</main>`);
+  return chrome(`<main class="narrow"><h1>History</h1><p class="sub">Every submitted test. Click one to expand it.</p>
+    ${hist.length ? `${items}<button class="btn small" data-act="clearHist" style="margin-top:10px">Clear history</button>` : '<div class="card">No attempts yet. Finish a test and it shows up here.</div>'}</main>`);
 }
 
 function countsTable(qs) {
@@ -237,92 +248,89 @@ function countsTable(qs) {
 }
 function renderConfirm() {
   const p = S.pending;
-  return chrome(`<main><div class="card confirm"><h1>Ready to begin?</h1><p class="sub">${esc(p.label)}</p>
+  return chrome(`<main class="narrow"><div class="card confirm"><h1>Ready to begin?</h1><p class="sub">${esc(p.label)}</p>
     <p><b>${p.qs.length}</b> questions${p.fixed ? ', in their original order with the original answer order.' : '.'}</p>${countsTable(p.qs)}
-    <div class="modes"><b>Feedback</b>
+    <div class="modes"><div class="label">Feedback</div>
       <label><input type="radio" name="mode" data-act="setMode" data-v="end" ${p.mode === 'end' ? 'checked' : ''}> Show correct/incorrect at the end <span class="note">(answers can be changed; moves to the next question when you pick one)</span></label>
       <label><input type="radio" name="mode" data-act="setMode" data-v="now" ${p.mode === 'now' ? 'checked' : ''}> Show correct/incorrect immediately <span class="note">(answers lock once picked)</span></label></div>
-    <div class="row"><button class="btn" data-act="begin">Begin</button><button class="btn alt" data-act="confirmBack">Back</button></div></div></main>`);
+    <div class="row"><button class="btn primary" data-act="begin">Begin</button><button class="btn" data-act="confirmBack">Back</button></div></div></main>`);
 }
 
-/* test screen */
+/* shared question card pieces */
 function choicesInOrder(a, q) {
   const map = {}; q.choices.forEach((c) => { map[c.letter] = c; });
   return a.order[q.id].map((l) => map[l]);
 }
-function qLeft(q, num) {
-  return `<div class="qhead"><span class="qnum">${num}</span>__FLAG__</div><div class="qtext">${fmt(q.question)}${q.image ? `<img class="qimg" src="${esc(q.image)}" alt="Diagram for question ${num}">` : ''}</div>`;
+function qBody(q, num) {
+  return `<div class="qtext">${fmt(q.question)}</div>${q.image ? `<div class="plate"><img src="${esc(q.image)}" alt="Diagram for question ${num}"></div>` : ''}`;
 }
-function renderTest() {
-  const a = S.attempt, i = a.cur, q = S.byId[a.qids[i]], n = a.qids.length;
-  const flagged = !!a.flags[q.id], st = a.struck[q.id] || {};
-  const flagBtn = `<button class="flagbtn${flagged ? ' on' : ''}" data-act="flag">${flagSvg()}${flagged ? 'Flagged' : 'Flag for review'}</button>`;
-  const choices = choicesInOrder(a, q).map((c, k) => {
-    const pos = String.fromCharCode(65 + k), mine = a.answers[q.id], fb = a.mode === 'now' && mine;
-    if (fb) {
-      const isC = c.letter === q.correct_letter, isM = c.letter === mine;
-      const tag = isC ? `<span class="tag g">${isM ? 'Your answer · Correct' : 'Correct answer'}</span>` : (isM ? '<span class="tag r">Your answer</span>' : '');
-      return `<div class="choice locked${isC ? ' right' : (isM ? ' wrong' : '')}"><span class="letter">${pos}</span><span class="ctext">${esc(c.text)}</span>${tag}</div>`;
-    }
-    return `<div class="choice${mine === c.letter ? ' sel' : ''}${st[c.letter] ? ' struck' : ''}" data-act="select" data-l="${c.letter}"><span class="letter">${pos}</span><span class="ctext">${esc(c.text)}</span><button class="xbtn${st[c.letter] ? ' on' : ''}" data-act="strike" data-l="${c.letter}" title="Cross out this choice"><span>${pos}</span></button></div>`;
-  }).join('');
-  const last = i === n - 1;
-  let map = '';
-  if (S.mapOpen) {
-    map = `<div class="mappop"><h3>Questions</h3><div class="legend"><span><i class="dot a"></i>Answered</span><span><i class="dot"></i>Unanswered</span><span style="color:#b45309">${flagSvg().replace('<svg', '<svg width="14" height="14"')} Flagged</span></div><div class="cells">` +
-      a.qids.map((id, k) => `<button class="cell${a.answers[id] ? ' ans' : ''}${k === i ? ' cur' : ''}" data-act="goto" data-i="${k}">${k + 1}${a.flags[id] ? flagSvg().replace('<svg', '<svg class="fl"') : ''}</button>`).join('') +
-      `</div><div class="row" style="justify-content:center"><button class="btn small" data-act="submit">Submit test</button></div></div>`;
-  }
-  return chrome(`<div class="testwrap"><div class="qgrid">
-      <div class="qleft">${qLeft(q, i + 1).replace('__FLAG__', '<span></span>')}</div>
-      <div class="qright"><div class="qhead"><span>Choose the best answer</span>${flagBtn}</div>${choices}</div></div></div>
-    ${map}<div class="bottom"><button class="mapbtn" data-act="map">Question ${i + 1} of ${n} ▴</button>
-    <div class="nav"><button class="btn alt" data-act="prev" ${i === 0 ? 'disabled' : ''}>Back</button>${last ? '<button class="btn" data-act="submit">Submit</button>' : '<button class="btn" data-act="next">Next</button>'}</div></div>`,
-    { noTabs: true, right: '<button class="ghost" data-act="saveExit">Save &amp; exit</button>' });
+function feedbackChoice(c, q, pos, mine) {
+  const isC = c.letter === q.correct_letter, isM = c.letter === mine;
+  const tag = isC ? `<span class="tag g">${isM ? 'Your answer · Correct answer' : 'Correct answer'}</span>` : (isM ? '<span class="tag r">Your answer</span>' : '');
+  return `<div class="choice locked${isC ? ' right' : (isM ? ' wrong' : '')}"><span class="letter">${pos}</span><span class="ctext">${esc(c.text)}</span>${tag}</div>`;
 }
 
-/* results */
-function renderResults() {
-  const a = S.attempt, s = attemptScore(a);
+function renderTest() {
+  const a = S.attempt, i = a.cur, q = S.byId[a.qids[i]], n = a.qids.length;
+  const flagged = !!a.flags[q.id], st = a.struck[q.id] || {}, mine = a.answers[q.id];
+  const opts = choicesInOrder(a, q).map((c, k) => {
+    const pos = String.fromCharCode(65 + k);
+    if (a.mode === 'now' && mine) return feedbackChoice(c, q, pos, mine);
+    return `<div class="choice${mine === c.letter ? ' sel' : ''}${st[c.letter] ? ' struck' : ''}" data-act="select" data-l="${c.letter}"><span class="letter">${pos}</span><span class="ctext">${esc(c.text)}</span><button class="xbtn${st[c.letter] ? ' on' : ''}" data-act="strike" data-l="${c.letter}" title="Cross out this choice" aria-label="Cross out choice ${pos}"><span>${pos}</span></button></div>`;
+  }).join('');
+  const last = i === n - 1;
+  const chips = a.qids.map((id, k) => `<button class="chip${a.answers[id] ? ' ans' : ''}${k === i ? ' cur' : ''}${a.flags[id] ? ' mark' : ''}" data-act="goto" data-i="${k}" aria-label="Question ${k + 1}">${k + 1}</button>`).join('');
+  return chrome(`<main class="grid"><section class="card">
+      <div class="qhead"><span class="badge">${pad2(i + 1)}</span><span class="qof">Question ${i + 1} of ${n}</span><span class="grow"></span>
+        <button class="btn small flagbtn${flagged ? ' on' : ''}" data-act="flag">${flagSvg()}Mark for review</button></div>
+      ${qBody(q, i + 1)}<div class="opts">${opts}</div>
+      <div class="qnav"><button class="btn" data-act="prev" ${i === 0 ? 'disabled' : ''}>← Back</button><span class="hint">← → move · A–D answer · Enter next</span>
+        ${last ? '<button class="btn primary" data-act="submit">Review &amp; submit</button>' : '<button class="btn" data-act="next">Next →</button>'}</div></section>
+    <aside class="card side"><div class="label">Questions</div><div class="chips">${chips}</div>
+      <div class="legend"><span><i class="sw"></i>Unanswered</span><span><i class="sw a"></i>Answered</span><span><i class="sw m"></i>Marked</span><span><i class="sw c"></i>Current</span></div>
+      <button class="btn primary full" data-act="submit">Submit</button></aside></main>`, { test: true });
+}
+
+/* results / review (one screen) */
+function rvList() {
+  const a = S.attempt;
+  return a.qids.map((id, k) => k).filter((k) => {
+    const q = S.byId[a.qids[k]], ok = a.answers[q.id] === q.correct_letter;
+    if (S.filter.size && !S.filter.has(q.chapter)) return false;
+    return S.status === 'all' || (S.status === 'missed' ? !ok : ok);
+  });
+}
+function renderReview() {
+  const a = S.attempt, s = attemptScore(a), list = rvList(), k = S.rv, q = S.byId[a.qids[k]];
+  const mine = a.answers[q.id], ok = mine === q.correct_letter;
+  const pill = ok ? '<span class="pill g">Correct</span>' : `<span class="pill r">${mine ? 'Incorrect' : 'Not answered'}</span>`;
+  const opts = choicesInOrder(a, q).map((c, j) => feedbackChoice(c, q, String.fromCharCode(65 + j), mine)).join('');
+  const blank = a.qids.filter((id) => !a.answers[id]).length;
   const chs = Object.keys(s.by).sort((x, y) => chNum(x) - chNum(y));
   const bars = chs.map((ch) => {
     const b = s.by[ch], p = pctOf(b.c, b.t), cls = p >= 80 ? 'g' : p >= 60 ? 'y' : 'r';
-    return `<button class="bar${S.filter.has(ch) ? ' sel' : ''}" data-act="barFilter" data-ch="${ch}"><div class="bt"><span><b>${ch}</b> ${esc(CH_NAMES[ch])}</span><span>${b.c}/${b.t}</span></div><div class="track"><div class="fill ${cls}" style="width:${p}%"></div></div></button>`;
+    return `<button class="cbar${S.filter.has(ch) ? ' sel' : ''}" data-act="barFilter" data-ch="${ch}" title="${esc(CH_NAMES[ch])}"><div class="bt"><span><b>${ch}</b> ${esc(CH_NAMES[ch].length > 24 ? CH_NAMES[ch].slice(0, 22) + '…' : CH_NAMES[ch])}</span><span>${b.c}/${b.t}</span></div><div class="track"><div class="fill ${cls}" style="width:${p}%"></div></div></button>`;
   }).join('');
-  const rows = [];
-  a.qids.forEach((id, k) => {
-    const q = S.byId[id];
-    if (S.filter.size && !S.filter.has(q.chapter)) return;
-    const ok = a.answers[id] === q.correct_letter;
-    rows.push(`<button class="qrow" data-act="openReview" data-k="${k}"><span class="n">${k + 1}</span><span class="mark ${ok ? 'ok' : 'no'}">${ok ? '✓' : '✗'}</span><span class="s">${esc(snippet(q))}</span>${a.flags[id] ? flagSvg() : ''}</button>`);
-  });
-  return chrome(`<main><div class="card score-head"><div class="big">${s.c} / ${s.t}</div><div class="pct">${pctOf(s.c, s.t)}% · ${esc(a.label)}</div>
-      <div class="row" style="justify-content:center"><button class="btn" data-act="retake">Retake Test</button></div></div>
-    <div class="bars">${bars}</div>${S.filter.size ? '<button class="btn alt small showall" data-act="showAll">Show all</button>' : ''}
-    <div class="qlist">${rows.join('')}</div></main>`);
-}
-function renderReview() {
-  const a = S.attempt, r = S.review, k = r.list[r.pos], q = S.byId[a.qids[k]];
-  const mine = a.answers[q.id];
-  const choices = choicesInOrder(a, q).map((c, j) => {
-    const pos = String.fromCharCode(65 + j), isC = c.letter === q.correct_letter, isM = c.letter === mine;
-    const cls = isC ? ' right' : (isM ? ' wrong' : '');
-    const tag = isC ? `<span class="tag g">${isM ? 'Your answer · Correct' : 'Correct answer'}</span>` : (isM ? '<span class="tag r">Your answer</span>' : '');
-    return `<div class="choice${cls}"><span class="letter">${pos}</span><span class="ctext">${esc(c.text)}</span>${tag}</div>`;
-  }).join('');
-  const note = mine ? (mine === q.correct_letter ? 'You answered this correctly.' : 'You answered this incorrectly.') : 'You did not answer this question.';
-  const flagged = a.flags[q.id] ? `<span class="flagbtn on" style="cursor:default">${flagSvg()}Flagged</span>` : '';
-  return chrome(`<div class="testwrap rv"><div class="qgrid"><div class="qleft">${qLeft(q, k + 1).replace('__FLAG__', flagged)}</div>
-    <div class="qright"><div class="qhead"><span>${esc(note)}</span></div>${choices}
-    <div class="srcline">Question Source: ${esc(srcLabel(q.source))}, Q${q.source_number}</div></div></div></div>
-    <div class="bottom"><button class="mapbtn" data-act="backResults">Back to results</button><div class="nav">
-    <span class="note" style="align-self:center">${r.pos + 1} of ${r.list.length}</span>
-    <button class="btn alt" data-act="rvPrev" ${r.pos === 0 ? 'disabled' : ''}>Back</button><button class="btn" data-act="rvNext" ${r.pos === r.list.length - 1 ? 'disabled' : ''}>Next</button></div></div>`);
+  const chips = list.map((j) => { const id = a.qids[j], good = a.answers[id] === S.byId[id].correct_letter; return `<button class="chip ${good ? 'g' : 'r'}${j === k ? ' cur' : ''}${a.flags[id] ? ' mark' : ''}" data-act="rvGoto" data-i="${j}" aria-label="Question ${j + 1}">${j + 1}</button>`; }).join('');
+  const hasPrev = list.some((j) => j < k), hasNext = list.some((j) => j > k);
+  const filt = ['all', 'missed', 'correct'].map((v) => `<button class="${S.status === v ? 'on' : ''}" data-act="status" data-v="${v}">${v[0].toUpperCase() + v.slice(1)}</button>`).join('');
+  return chrome(`<main class="grid"><section class="card">
+      <div class="qhead"><span class="badge">${pad2(k + 1)}</span><span class="qof">Question ${k + 1} of ${a.qids.length}</span><span class="grow"></span>${pill}${a.flags[q.id] ? `<span class="btn small flagbtn on" style="cursor:default">${flagSvg()}Marked</span>` : ''}</div>
+      ${qBody(q, k + 1)}<div class="opts">${opts}</div>
+      <div class="srcline">Question Source: ${esc(srcLabel(q.source))}, Q${q.source_number}</div>
+      <div class="qnav"><button class="btn" data-act="rvPrev" ${hasPrev ? '' : 'disabled'}>← Back</button><span class="hint">← → move between questions</span><button class="btn" data-act="rvNext" ${hasNext ? '' : 'disabled'}>Next →</button></div></section>
+    <aside class="card side"><div class="label">${esc(a.label)}</div><div class="score"><div class="big">${pctOf(s.c, s.t)}%</div><span>${s.c} / ${s.t}</span></div>
+      <div class="note">${s.t - s.c} missed (${blank} left blank)</div>
+      <div class="filters">${filt}</div>
+      <div class="label" style="margin:14px 0 8px">By chapter</div>${bars}
+      ${(S.filter.size || S.status !== 'all') ? '<button class="btn small full" data-act="showAll">Show all</button>' : ''}
+      <div class="label" style="margin-top:16px">Questions</div><div class="chips">${chips || '<span class="note">No questions match.</span>'}</div></aside></main>`, { review: true });
 }
 
 function renderModal() {
   const m = S.modal;
-  $('#modal-root').innerHTML = m ? `<div class="overlay"><div class="modal"><h3>${esc(m.title)}</h3><p>${esc(m.msg)}</p><div class="row">${m.buttons.map((b, i) => `<button class="btn${b.alt ? ' alt' : ''}" data-act="modalBtn" data-i="${i}">${esc(b.label)}</button>`).join('')}</div></div></div>` : '';
+  $('#modal-root').innerHTML = m ? `<div class="overlay" data-act="modalBackdrop"><div class="modal" role="dialog" aria-modal="true"><h3>${esc(m.title)}</h3><p>${esc(m.msg)}</p><div class="row">${m.buttons.map((b, i) => `<button class="btn${b.alt ? '' : ' primary'}" data-act="modalBtn" data-i="${i}">${esc(b.label)}</button>`).join('')}</div></div></div>` : '';
+  if (m) { const b = $('#modal-root .btn'); if (b) b.focus(); }
 }
 function modal(title, msg, buttons) { S.modal = { title, msg, buttons }; renderModal(); }
 function closeModal() { S.modal = null; renderModal(); }
@@ -330,30 +338,48 @@ function closeModal() { S.modal = null; renderModal(); }
 function render() {
   const v = S.view;
   const html = v === 'home' ? renderHome() : v === 'exams' ? renderExams() : v === 'history' ? renderHistory()
-    : v === 'confirm' ? renderConfirm() : v === 'test' ? renderTest() : v === 'results' ? renderResults() : renderReview();
+    : v === 'confirm' ? renderConfirm() : v === 'test' ? renderTest() : renderReview();
   $('#app').innerHTML = html;
   renderModal();
-  if (v === 'test' || v === 'review') window.scrollTo(0, 0);
+  const key = v + ':' + (v === 'test' ? S.attempt.cur : v === 'review' ? S.rv : '');
+  if (key !== S.lastKey) { window.scrollTo(0, 0); S.lastKey = key; }
 }
-function goTab(t) { S.tab = t; S.view = t; S.mapOpen = false; render(); }
+function goTab(t) { S.tab = t; S.view = t; render(); }
 
 /* ---------- actions ---------- */
 function setLevels(chs, k) { chs.forEach((ch) => { S.levels[ch] = (ch === 'C20' && k === 'H') ? 'M' : k; }); regenDraft(); render(); }
 function beginTest() {
   const p = S.pending;
   S.attempt = newAttempt(p.qs, p.label, p.fixed, p.mode);
-  persist(); S.view = 'test'; S.mapOpen = false; S.draft && regenDraft(); render();
+  persist(); S.view = 'test'; regenDraft(); render();
 }
 function stage(qs, label, fixed) {
   S.pending = { qs, label, fixed, mode: 'end' }; S.view = 'confirm'; render();
+}
+function enterReview(a) {
+  S.attempt = a; S.filter = new Set(); S.status = 'all';
+  const miss = a.qids.findIndex((id) => a.answers[id] !== S.byId[id].correct_letter);
+  S.rv = miss >= 0 ? miss : 0; S.view = 'review'; render();
 }
 function submitNow() {
   const a = S.attempt; a.done = true;
   const hist = load(KEY_HIST, []); hist.push(a); save(KEY_HIST, hist);
   localStorage.removeItem(KEY_CUR);
-  S.filter = new Set(); S.mapOpen = false; S.view = 'results'; render();
+  enterReview(a);
 }
-function unanswered() { return S.attempt.qids.filter((id) => !S.attempt.answers[id]).length; }
+function rvStep(dir) {
+  const list = rvList();
+  const t = dir > 0 ? list.find((j) => j > S.rv) : list.slice().reverse().find((j) => j < S.rv);
+  if (t !== undefined) { S.rv = t; render(); }
+}
+function fixRv() { const l = rvList(); if (l.length && !l.includes(S.rv)) S.rv = l[0]; }
+function chooseLetter(l) {
+  const a = S.attempt, id = a.qids[a.cur];
+  if (a.mode === 'now') { if (a.answers[id]) return; a.answers[id] = l; }
+  else if (a.answers[id] === l) delete a.answers[id]; // click again to clear
+  else { a.answers[id] = l; if (a.cur < a.qids.length - 1) a.cur++; } // auto-advance in at-end mode
+  persist(); render();
+}
 
 const ACT = {
   tab: (d) => goTab(d.v),
@@ -361,71 +387,51 @@ const ACT = {
   setCh: (d) => setLevels([d.ch], d.k),
   setExam: (d) => setLevels(EXAMS.find((e) => e.n == d.ex).chs, d.k),
   shuffle: (d, e) => { S.shuffleQ = e.target.checked; },
-  start: () => {
-    if (!S.draft.length) return;
-    stage(orderQuestions(S.draft, S.shuffleQ), settingsSummary(), false);
-  },
-  preset: () => {
-    const qs = orderQuestions(pickQuestions(presetCounts()), S.shuffleQ);
-    stage(qs, 'Mirror the final', false);
-  },
-  examStart: (d) => {
-    const qs = S.qs.filter((q) => q.source === d.src).sort((a, b) => a.source_number - b.source_number);
-    stage(qs, srcLabel(d.src), true);
-  },
+  start: () => { if (S.draft.length) stage(orderQuestions(S.draft, S.shuffleQ), settingsSummary(), false); },
+  preset: () => stage(orderQuestions(pickQuestions(presetCounts()), S.shuffleQ), 'Mirror the final', false),
+  examStart: (d) => stage(S.qs.filter((q) => q.source === d.src).sort((a, b) => a.source_number - b.source_number), srcLabel(d.src), true),
   confirmBack: () => { S.view = S.tab === 'exams' ? 'exams' : 'home'; render(); },
+  setMode: (d) => { S.pending.mode = d.v; },
   begin: () => {
     if (load(KEY_CUR, null)) {
       modal('Discard unfinished test?', 'You have an unfinished test saved. Starting a new one will discard it.',
-        [{ label: 'Discard and start', fn: () => { closeModal(); beginTest(); } }, { label: 'Keep it', alt: true, fn: closeModal }]);
+        [{ label: 'Keep it', alt: true, fn: closeModal }, { label: 'Discard and start', fn: () => { closeModal(); beginTest(); } }]);
     } else beginTest();
   },
   resume: () => { S.attempt = load(KEY_CUR, null); if (S.attempt) { S.view = 'test'; render(); } },
-  select: (d) => {
-    const a = S.attempt, id = a.qids[a.cur];
-    if (a.mode === 'now' && a.answers[id]) return; // locked
-    a.answers[id] = d.l;
-    if (a.mode !== 'now' && a.cur < a.qids.length - 1) a.cur++; // auto-advance (at-end mode only)
-    persist(); render();
-  },
-  setMode: (d) => { S.pending.mode = d.v; },
+  select: (d) => chooseLetter(d.l),
   strike: (d, e) => {
     e.stopPropagation();
     const id = S.attempt.qids[S.attempt.cur], st = S.attempt.struck[id] = S.attempt.struck[id] || {};
     st[d.l] = !st[d.l]; persist(); render();
   },
   flag: () => { const id = S.attempt.qids[S.attempt.cur]; S.attempt.flags[id] = !S.attempt.flags[id]; persist(); render(); },
-  next: () => { S.attempt.cur++; S.mapOpen = false; persist(); render(); },
-  prev: () => { S.attempt.cur--; S.mapOpen = false; persist(); render(); },
-  goto: (d) => { S.attempt.cur = +d.i; S.mapOpen = false; persist(); render(); },
-  map: () => { S.mapOpen = !S.mapOpen; render(); },
-  saveExit: () => { persist(); S.mapOpen = false; goTab('home'); },
+  next: () => { S.attempt.cur++; persist(); render(); },
+  prev: () => { S.attempt.cur--; persist(); render(); },
+  goto: (d) => { S.attempt.cur = +d.i; persist(); render(); },
+  saveExit: () => { persist(); goTab('home'); },
   submit: () => {
-    const u = unanswered();
-    if (u) modal('Submit test?', `You have ${u} unanswered question${u === 1 ? '' : 's'}, submit anyway?`,
-      [{ label: 'Submit', fn: () => { closeModal(); submitNow(); } }, { label: 'Keep working', alt: true, fn: closeModal }]);
-    else submitNow();
+    const a = S.attempt, n = a.qids.length, ans = a.qids.filter((id) => a.answers[id]).length, marked = a.qids.filter((id) => a.flags[id]).length;
+    modal('Submit your test?', `You've answered ${ans} of ${n}. ${n - ans} blank (counted wrong) and ${marked} still marked for review. You can't change answers after submitting.`,
+      [{ label: 'Keep working', alt: true, fn: closeModal }, { label: 'Submit', fn: () => { closeModal(); submitNow(); } }]);
   },
-  barFilter: (d) => { S.filter.has(d.ch) ? S.filter.delete(d.ch) : S.filter.add(d.ch); render(); },
-  showAll: () => { S.filter.clear(); render(); },
-  openReview: (d) => {
-    const a = S.attempt;
-    const list = a.qids.map((id, k) => k).filter((k) => !S.filter.size || S.filter.has(S.byId[a.qids[k]].chapter));
-    S.review = { list, pos: list.indexOf(+d.k) }; S.view = 'review'; render();
-  },
-  rvPrev: () => { S.review.pos--; render(); },
-  rvNext: () => { S.review.pos++; render(); },
-  backResults: () => { S.view = 'results'; render(); },
+  barFilter: (d) => { S.filter.has(d.ch) ? S.filter.delete(d.ch) : S.filter.add(d.ch); fixRv(); render(); },
+  status: (d) => { S.status = d.v; fixRv(); render(); },
+  showAll: () => { S.filter.clear(); S.status = 'all'; render(); },
+  rvGoto: (d) => { S.rv = +d.i; render(); },
+  rvPrev: () => rvStep(-1),
+  rvNext: () => rvStep(1),
   retake: () => {
     const a = S.attempt;
     S.pending = { qs: a.qids.map((id) => S.byId[id]), label: a.label, fixed: a.fixed, mode: a.mode || 'end' };
     ACT.begin();
   },
   openAttempt: (d) => { S.histOpen = S.histOpen === +d.i ? null : +d.i; render(); },
-  seeDetails: (d) => { S.attempt = load(KEY_HIST, [])[+d.i]; S.filter = new Set(); S.view = 'results'; render(); },
+  seeDetails: (d) => enterReview(load(KEY_HIST, [])[+d.i]),
   clearHist: () => modal('Clear history?', 'This deletes every saved attempt. It cannot be undone.',
-    [{ label: 'Clear history', fn: () => { localStorage.removeItem(KEY_HIST); S.histOpen = null; closeModal(); render(); } }, { label: 'Cancel', alt: true, fn: closeModal }]),
-  modalBtn: (d) => S.modal.buttons[+d.i].fn()
+    [{ label: 'Cancel', alt: true, fn: closeModal }, { label: 'Clear history', fn: () => { localStorage.removeItem(KEY_HIST); S.histOpen = null; closeModal(); render(); } }]),
+  modalBtn: (d) => S.modal.buttons[+d.i].fn(),
+  modalBackdrop: (d, e) => { if (e.target.classList.contains('overlay')) closeModal(); }
 };
 
 document.addEventListener('click', (e) => {
@@ -435,18 +441,24 @@ document.addEventListener('click', (e) => {
 });
 
 document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && S.modal) { closeModal(); return; }
   if (S.modal || e.ctrlKey || e.metaKey || e.altKey) return;
   const k = e.key;
   if (S.view === 'test') {
     const a = S.attempt, last = a.qids.length - 1;
     if (k === 'ArrowLeft' && a.cur > 0) ACT.prev();
     else if ((k === 'ArrowRight' || k === 'Enter') && a.cur < last) ACT.next();
-    else return;
+    else if (k.length === 1 && /[a-z]/i.test(k)) {
+      const q = S.byId[a.qids[a.cur]], cs = choicesInOrder(a, q), u = k.toUpperCase();
+      let c = null;
+      if ((u === 'T' || u === 'F') && cs.length === 2 && cs.every((x) => /^(true|false)/i.test(x.text.trim()))) c = cs.find((x) => x.text.trim().toUpperCase().startsWith(u));
+      else if (u.charCodeAt(0) - 65 < cs.length) c = cs[u.charCodeAt(0) - 65];
+      if (!c) return;
+      chooseLetter(c.letter);
+    } else return;
     e.preventDefault();
   } else if (S.view === 'review') {
-    if (k === 'ArrowLeft' && S.review.pos > 0) ACT.rvPrev();
-    else if (k === 'ArrowRight' && S.review.pos < S.review.list.length - 1) ACT.rvNext();
-    else return;
+    if (k === 'ArrowLeft') rvStep(-1); else if (k === 'ArrowRight') rvStep(1); else return;
     e.preventDefault();
   }
 });

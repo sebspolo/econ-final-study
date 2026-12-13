@@ -1,0 +1,1121 @@
+[
+ {
+  "id": "E4-01",
+  "question": "Monopolistic competition means",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "a market situation where competition is based entirely on product differentiation and advertising."
+   },
+   {
+    "letter": "B",
+    "text": "a large number of firms producing a standardized or homogeneous product."
+   },
+   {
+    "letter": "C",
+    "text": "many firms producing differentiated products."
+   },
+   {
+    "letter": "D",
+    "text": "a few firms producing a standardized or homogeneous product."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "many firms producing differentiated products.",
+  "chapter": "C12",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 1
+ },
+ {
+  "id": "E4-02",
+  "question": "In which of the following market models do demand and marginal revenue diverge?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "pure monopoly, oligopoly, and monopolistic competition"
+   },
+   {
+    "letter": "B",
+    "text": "pure monopoly, oligopoly, and pure competition"
+   },
+   {
+    "letter": "C",
+    "text": "pure monopoly only"
+   },
+   {
+    "letter": "D",
+    "text": "oligopoly only"
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "pure monopoly, oligopoly, and monopolistic competition",
+  "chapter": "C12",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 2,
+  "ambiguous_chapters": [
+   "C13"
+  ]
+ },
+ {
+  "id": "E4-03",
+  "question": "Concentration ratios measure the",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "geographic location of the largest corporations in each industry."
+   },
+   {
+    "letter": "B",
+    "text": "degree to which product price exceeds marginal cost in various industries."
+   },
+   {
+    "letter": "C",
+    "text": "percentage of total industry sales accounted for by the largest firms in the industry."
+   },
+   {
+    "letter": "D",
+    "text": "number of firms in an industry."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "percentage of total industry sales accounted for by the largest firms in the industry.",
+  "chapter": "C13",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 3,
+  "ambiguous_chapters": [
+   "C12"
+  ]
+ },
+ {
+  "id": "E4-04",
+  "question": "The Herfindahl index for a pure monopolist is",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "100."
+   },
+   {
+    "letter": "B",
+    "text": "10,000."
+   },
+   {
+    "letter": "C",
+    "text": "100,000."
+   },
+   {
+    "letter": "D",
+    "text": "10."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "10,000.",
+  "chapter": "C13",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 4,
+  "ambiguous_chapters": [
+   "C12"
+  ]
+ },
+ {
+  "id": "E4-05",
+  "question": "Refer to the hypothetical shoe industry data in the table. The Herfindahl index for the industry is\n\n| Firm | Market Share (%) |\n|---|---|\n| Nike | 20 |\n| Adidas | 20 |\n| Puma | 20 |\n| New Balance | 20 |\n| Saucony | 10 |\n| Brooks | 10 |",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "1,600."
+   },
+   {
+    "letter": "B",
+    "text": "18,000."
+   },
+   {
+    "letter": "C",
+    "text": "1,800."
+   },
+   {
+    "letter": "D",
+    "text": "80."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "1,800.",
+  "chapter": "C13",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 5,
+  "ambiguous_chapters": [
+   "C12"
+  ]
+ },
+ {
+  "id": "E4-06",
+  "question": "The monopolistically competitive seller's demand curve will become more elastic the",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "more significant the barriers to entering the industry."
+   },
+   {
+    "letter": "B",
+    "text": "greater the degree of product differentiation."
+   },
+   {
+    "letter": "C",
+    "text": "larger the number of competitors."
+   },
+   {
+    "letter": "D",
+    "text": "smaller the number of competitors."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "larger the number of competitors.",
+  "chapter": "C12",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 6
+ },
+ {
+  "id": "E4-07",
+  "question": "The larger the number of firms and the smaller the degree of product differentiation, the",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "greater the divergence between the demand and the marginal-revenue curves of the monopolistically competitive firm."
+   },
+   {
+    "letter": "B",
+    "text": "larger will be the monopolistically competitive firm's fixed costs."
+   },
+   {
+    "letter": "C",
+    "text": "less elastic is the monopolistically competitive firm's demand curve."
+   },
+   {
+    "letter": "D",
+    "text": "more elastic is the monopolistically competitive firm's demand curve."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "more elastic is the monopolistically competitive firm's demand curve.",
+  "chapter": "C12",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 7
+ },
+ {
+  "id": "E4-08",
+  "question": "For a monopolistically competitive firm in long-run equilibrium,",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "price will equal marginal cost."
+   },
+   {
+    "letter": "B",
+    "text": "price will equal average total cost."
+   },
+   {
+    "letter": "C",
+    "text": "marginal revenue will exceed marginal cost."
+   },
+   {
+    "letter": "D",
+    "text": "price will equal the minimum average total cost."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "price will equal average total cost.",
+  "chapter": "C12",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 8
+ },
+ {
+  "id": "E4-09",
+  "question": "Refer to the diagram for a monopolistically competitive producer. The firm is",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "minimizing losses in the long run."
+   },
+   {
+    "letter": "B",
+    "text": "minimizing losses in the short run."
+   },
+   {
+    "letter": "C",
+    "text": "realizing a normal profit in the long run."
+   },
+   {
+    "letter": "D",
+    "text": "about to leave the industry."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "realizing a normal profit in the long run.",
+  "chapter": "C12",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 9,
+  "image": "images/E4-09.png"
+ },
+ {
+  "id": "E4-10",
+  "question": "In long-run equilibrium, monopolistic competition entails",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "an efficient allocation of resources."
+   },
+   {
+    "letter": "B",
+    "text": "an overallocation of resources due to inadequate capacity."
+   },
+   {
+    "letter": "C",
+    "text": "an underallocation of resources due to excess capacity."
+   },
+   {
+    "letter": "D",
+    "text": "production at the minimum attainable average total cost."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "an underallocation of resources due to excess capacity.",
+  "chapter": "C12",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 10
+ },
+ {
+  "id": "E4-11",
+  "question": "Refer to the diagram for a monopolistically competitive producer. This firm is experiencing",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "a shortage of production capacity."
+   },
+   {
+    "letter": "B",
+    "text": "excess capacity of CD."
+   },
+   {
+    "letter": "C",
+    "text": "excess capacity of DE."
+   },
+   {
+    "letter": "D",
+    "text": "diseconomies of scale."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "excess capacity of DE.",
+  "chapter": "C12",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 11,
+  "image": "images/E4-11.png"
+ },
+ {
+  "id": "E4-12",
+  "question": "Dequam likes product variety, while Natasha is most concerned about paying the lowest price possible for a good. This suggests that",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "Dequam cares more about allocative efficiency, while Natasha cares more about productive efficiency."
+   },
+   {
+    "letter": "B",
+    "text": "Dequam cares more about productive efficiency, while Natasha cares more about allocative efficiency."
+   },
+   {
+    "letter": "C",
+    "text": "Dequam prefers monopolistically competitive industries, while Natasha prefers purely competitive industries."
+   },
+   {
+    "letter": "D",
+    "text": "Dequam prefers purely competitive industries, while Natasha prefers monopolistically competitive industries."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "Dequam prefers monopolistically competitive industries, while Natasha prefers purely competitive industries.",
+  "chapter": "C12",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 12
+ },
+ {
+  "id": "E4-13",
+  "question": "A significant benefit of monopolistic competition compared with pure competition is",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "less likelihood of X-inefficiency."
+   },
+   {
+    "letter": "B",
+    "text": "improved resource allocation."
+   },
+   {
+    "letter": "C",
+    "text": "greater product variety."
+   },
+   {
+    "letter": "D",
+    "text": "stronger incentives to achieve economies of scale."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "greater product variety.",
+  "chapter": "C12",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 13
+ },
+ {
+  "id": "E4-14",
+  "question": "Use your basic knowledge and your understanding of market structures to answer this question. Which of the following companies most closely approximates a differentiated oligopolist in a highly concentrated industry?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "Subway Sandwiches"
+   },
+   {
+    "letter": "B",
+    "text": "Pittsburgh Plate Glass"
+   },
+   {
+    "letter": "C",
+    "text": "Ford Motor Company"
+   },
+   {
+    "letter": "D",
+    "text": "Kaiser Aluminum"
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "Ford Motor Company",
+  "chapter": "C13",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 14
+ },
+ {
+  "id": "E4-15",
+  "question": "Use your basic knowledge and your understanding of market structures to answer this question. Which of the following companies most closely approximates a homogeneous oligopolist in a highly concentrated industry?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "Kellogg’s Cereals"
+   },
+   {
+    "letter": "B",
+    "text": "Pittsburgh Plate Glass"
+   },
+   {
+    "letter": "C",
+    "text": "Ford Motor Company"
+   },
+   {
+    "letter": "D",
+    "text": "Starbucks Coffee"
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "Pittsburgh Plate Glass",
+  "chapter": "C13",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 15
+ },
+ {
+  "id": "E4-16",
+  "question": "The mutual interdependence that characterizes oligopoly arises because",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "the products of various firms are homogeneous."
+   },
+   {
+    "letter": "B",
+    "text": "the products of various firms are differentiated."
+   },
+   {
+    "letter": "C",
+    "text": "each firm in an oligopoly depends on its own pricing strategy and that of its rivals."
+   },
+   {
+    "letter": "D",
+    "text": "the demand curves of firms are kinked at the prevailing price."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "each firm in an oligopoly depends on its own pricing strategy and that of its rivals.",
+  "chapter": "C13",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 16
+ },
+ {
+  "id": "E4-17",
+  "question": "The industry characterized by these data is\n\n| Firm | Market Share (%) |\n|---|---|\n| A | 40 |\n| B | 20 |\n| C | 10 |\n| D | 10 |\n| E | 10 |\n| F | 10 |",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "a purely competitive industry."
+   },
+   {
+    "letter": "B",
+    "text": "a monopolistically competitive industry."
+   },
+   {
+    "letter": "C",
+    "text": "an oligopoly."
+   },
+   {
+    "letter": "D",
+    "text": "a pure monopoly."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "an oligopoly.",
+  "chapter": "C13",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 17,
+  "ambiguous_chapters": [
+   "C12"
+  ]
+ },
+ {
+  "id": "E4-18",
+  "question": "The four-firm concentration ratio for the industry described in this table is\n\n| Firm | Market Share (%) |\n|---|---|\n| A | 20 |\n| B | 20 |\n| C | 20 |\n| D | 20 |\n| E | 10 |\n| F | 10 |",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "100 percent."
+   },
+   {
+    "letter": "B",
+    "text": "indeterminate since we don’t know which four firms are included."
+   },
+   {
+    "letter": "C",
+    "text": "80 percent."
+   },
+   {
+    "letter": "D",
+    "text": "20 percent."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "80 percent.",
+  "chapter": "C13",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 18,
+  "ambiguous_chapters": [
+   "C12"
+  ]
+ },
+ {
+  "id": "E4-19",
+  "question": "The Herfindahl index for the industry described in this table is\n\n| Firm | Market Share (%) |\n|---|---|\n| A | 20 |\n| B | 20 |\n| C | 20 |\n| D | 20 |\n| E | 10 |\n| F | 10 |",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "80."
+   },
+   {
+    "letter": "B",
+    "text": "1,800."
+   },
+   {
+    "letter": "C",
+    "text": "greater than it would be if there were only four firms in the industry."
+   },
+   {
+    "letter": "D",
+    "text": "1,600."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "1,800.",
+  "chapter": "C13",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 19,
+  "ambiguous_chapters": [
+   "C12"
+  ]
+ },
+ {
+  "id": "E4-20",
+  "question": "Two industries that have the same four-firm concentration ratio can have significantly different Herfindahl indexes.",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "true"
+   },
+   {
+    "letter": "B",
+    "text": "false"
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "true",
+  "chapter": "C13",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 20,
+  "ambiguous_chapters": [
+   "C12"
+  ]
+ },
+ {
+  "id": "E4-21",
+  "question": "The study of how people (or firms) behave in strategic situations is called",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "cost-benefit analysis."
+   },
+   {
+    "letter": "B",
+    "text": "recursive analysis."
+   },
+   {
+    "letter": "C",
+    "text": "normative economics."
+   },
+   {
+    "letter": "D",
+    "text": "game theory."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "game theory.",
+  "chapter": "C13",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 21
+ },
+ {
+  "id": "E4-22",
+  "question": "Game theory is best suited to analyze the pricing behavior of",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "pure monopolists."
+   },
+   {
+    "letter": "B",
+    "text": "pure competitors."
+   },
+   {
+    "letter": "C",
+    "text": "monopolistic competitors."
+   },
+   {
+    "letter": "D",
+    "text": "oligopolists."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "oligopolists.",
+  "chapter": "C13",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 22
+ },
+ {
+  "id": "E4-23",
+  "question": "Refer to the diagram, where the numerical data show profits in millions of dollars. Beta’s profits are shown in the northeast corner and Alpha’s profits in the southwest corner of each cell. If both firms follow a low-price policy,",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "Alpha will realize a $10 million profit and Beta a $30 million profit."
+   },
+   {
+    "letter": "B",
+    "text": "each will realize a $20 million profit."
+   },
+   {
+    "letter": "C",
+    "text": "Beta will realize a $10 million profit and Alpha a $30 million profit."
+   },
+   {
+    "letter": "D",
+    "text": "each will realize a $15 million profit."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "each will realize a $15 million profit.",
+  "chapter": "C13",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 23,
+  "image": "images/E4-23.png"
+ },
+ {
+  "id": "E4-24",
+  "question": "Assume that the market for smart watches is oligopolistic. Suppose Garmin assumes its rivals—Suunto, Coros, and Apple—will ignore a price increase but match a price cut. In this case Garmin perceives its",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "demand curve as being of unit elasticity throughout."
+   },
+   {
+    "letter": "B",
+    "text": "supply curve as kinked, being steeper below the going price than above."
+   },
+   {
+    "letter": "C",
+    "text": "demand curve as kinked, being steeper below the going price than above."
+   },
+   {
+    "letter": "D",
+    "text": "demand curve as kinked, being steeper above the going price than below."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "demand curve as kinked, being steeper below the going price than above.",
+  "chapter": "C13",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 24
+ },
+ {
+  "id": "E4-25",
+  "question": "If Samsung is an oligopolist faced with a marginal revenue curve that has a gap in it, we may assume that",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "it is colluding with its rivals to maximize joint profits."
+   },
+   {
+    "letter": "B",
+    "text": "its demand curve is kinked."
+   },
+   {
+    "letter": "C",
+    "text": "it is selling a standardized product."
+   },
+   {
+    "letter": "D",
+    "text": "it is selling a differentiated product."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "its demand curve is kinked.",
+  "chapter": "C13",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 25
+ },
+ {
+  "id": "E4-26",
+  "question": "Refer to the diagram for a noncollusive oligopolist. Suppose that the firm is initially in equilibrium at point E, where the equilibrium price and quantity are P and Q. If the firm’s rivals will ignore any price increase but match any price reduction, then the firm’s demand curve will be (reading from left to right)",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "D1ED2."
+   },
+   {
+    "letter": "B",
+    "text": "D2ED1."
+   },
+   {
+    "letter": "C",
+    "text": "D1ED1."
+   },
+   {
+    "letter": "D",
+    "text": "D2ED2."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "D2ED1.",
+  "chapter": "C13",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 26,
+  "image": "images/E4-26.png"
+ },
+ {
+  "id": "E4-27",
+  "question": "Suppose that a particular industry has a four-firm concentration ratio of 85 and a Herfindahl index of 3,000. Most likely, this industry would achieve",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "both productive efficiency and allocative efficiency."
+   },
+   {
+    "letter": "B",
+    "text": "allocative efficiency but not productive efficiency."
+   },
+   {
+    "letter": "C",
+    "text": "neither productive efficiency nor allocative efficiency."
+   },
+   {
+    "letter": "D",
+    "text": "productive efficiency but not allocative efficiency."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "neither productive efficiency nor allocative efficiency.",
+  "chapter": "C13",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 27,
+  "ambiguous_chapters": [
+   "C12"
+  ]
+ },
+ {
+  "id": "E4-28",
+  "question": "The conclusion that oligopoly is inefficient relative to the competitive ideal must be qualified because",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "industry price leaders often select a price equal to marginal cost."
+   },
+   {
+    "letter": "B",
+    "text": "over time oligopolistic industries may promote more rapid product development and greater improvement of production techniques than if they were purely competitive."
+   },
+   {
+    "letter": "C",
+    "text": "increased output due to persuasive advertising may perfectly offset the restriction of output caused by monopoly power."
+   },
+   {
+    "letter": "D",
+    "text": "many oligopolists sell their products in monopolistically competitive or even purely competitive industries."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "over time oligopolistic industries may promote more rapid product development and greater improvement of production techniques than if they were purely competitive.",
+  "chapter": "C13",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 28
+ },
+ {
+  "id": "E4-29",
+  "question": "OPEC provides an example of",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "an unwritten, informal understanding."
+   },
+   {
+    "letter": "B",
+    "text": "noncollusive oligopoly."
+   },
+   {
+    "letter": "C",
+    "text": "an international cartel."
+   },
+   {
+    "letter": "D",
+    "text": "a monopolistically competitive industry."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "an international cartel.",
+  "chapter": "C13",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 29
+ },
+ {
+  "id": "E4-30",
+  "question": "The likelihood of a cartel being successful is greater when",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "firms are producing a differentiated, rather than a homogeneous, product."
+   },
+   {
+    "letter": "B",
+    "text": "cost and demand curves of various participants are very similar."
+   },
+   {
+    "letter": "C",
+    "text": "the number of firms involved is relatively large."
+   },
+   {
+    "letter": "D",
+    "text": "the economy is in the recession phase of the business cycle."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "cost and demand curves of various participants are very similar.",
+  "chapter": "C13",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 30
+ },
+ {
+  "id": "E4-31",
+  "question": "Three major means of collusion by oligopolists are",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "cartels, informal understandings, and price leadership."
+   },
+   {
+    "letter": "B",
+    "text": "market sharing, mutual interdependence, and product differentiation."
+   },
+   {
+    "letter": "C",
+    "text": "cartels, kinked-demand pricing, and product differentiation."
+   },
+   {
+    "letter": "D",
+    "text": "informal understandings, P = MC pricing, and mutual interdependence."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "cartels, informal understandings, and price leadership.",
+  "chapter": "C13",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 31
+ },
+ {
+  "id": "E4-32",
+  "question": "The incidence of a tax pertains to",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "the degree to which it alters the distribution of income."
+   },
+   {
+    "letter": "B",
+    "text": "how easy it is to evade the tax."
+   },
+   {
+    "letter": "C",
+    "text": "who actually bears the burden of a tax."
+   },
+   {
+    "letter": "D",
+    "text": "the progressiveness or regressiveness of tax rates."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "who actually bears the burden of a tax.",
+  "chapter": "C20",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 32
+ },
+ {
+  "id": "E4-33",
+  "question": "Suppose the Environmental Protection Agency imposes an excise tax on polluting firms. In which of the following situations would we expect the additional costs to be borne most heavily by consumers?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "Demand is highly elastic and supply is highly inelastic."
+   },
+   {
+    "letter": "B",
+    "text": "Demand and supply are both highly elastic."
+   },
+   {
+    "letter": "C",
+    "text": "Demand and supply are both highly inelastic."
+   },
+   {
+    "letter": "D",
+    "text": "Demand is highly inelastic and supply is highly elastic."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "Demand is highly inelastic and supply is highly elastic.",
+  "chapter": "C20",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 33
+ },
+ {
+  "id": "E4-34",
+  "question": "Matias sells cell phone cases, the demand for which is perfectly elastic and the supply is upsloping. If the government imposes a $1 excise tax on each cell phone case,",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "Matias will not raise his price at all."
+   },
+   {
+    "letter": "B",
+    "text": "Matias will raise his price by less than $1."
+   },
+   {
+    "letter": "C",
+    "text": "Matias will raise his price by more than $1."
+   },
+   {
+    "letter": "D",
+    "text": "Matias will raise his price by $1."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "Matias will not raise his price at all.",
+  "chapter": "C20",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 34
+ },
+ {
+  "id": "E4-35",
+  "question": "In which of the given market situations will the largest portion of an excise tax of a specified amount per unit of output be borne by producers?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "4"
+   },
+   {
+    "letter": "B",
+    "text": "3"
+   },
+   {
+    "letter": "C",
+    "text": "1"
+   },
+   {
+    "letter": "D",
+    "text": "2"
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "3",
+  "chapter": "C20",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 35,
+  "image": "images/E4-35.png"
+ },
+ {
+  "id": "E4-36",
+  "question": "In the figure, S is the before-tax supply curve and St is the supply curve after an excise tax is imposed. The total tax collection from this excise tax will be area",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "ABCE + ECF."
+   },
+   {
+    "letter": "B",
+    "text": "ABCE."
+   },
+   {
+    "letter": "C",
+    "text": "ECF."
+   },
+   {
+    "letter": "D",
+    "text": "0BCG."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "ABCE.",
+  "chapter": "C20",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 36,
+  "image": "images/E4-36.png"
+ },
+ {
+  "id": "E4-37",
+  "question": "In the figure, S is the before-tax supply curve and St is the supply curve after an excise tax is imposed. The efficiency loss of this tax will be area",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "ABCE."
+   },
+   {
+    "letter": "B",
+    "text": "ABCE + ECF."
+   },
+   {
+    "letter": "C",
+    "text": "0AEG."
+   },
+   {
+    "letter": "D",
+    "text": "ECF."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "ECF.",
+  "chapter": "C20",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 37,
+  "image": "images/E4-37.png"
+ },
+ {
+  "id": "E4-38",
+  "question": "In the figure, S is the before-tax supply curve and St is the supply curve after an excise tax is imposed. The burden of this tax is borne",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "equally by consumers and producers."
+   },
+   {
+    "letter": "B",
+    "text": "more heavily by consumers."
+   },
+   {
+    "letter": "C",
+    "text": "more heavily by producers."
+   },
+   {
+    "letter": "D",
+    "text": "only by consumers."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "more heavily by consumers.",
+  "chapter": "C20",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 38,
+  "image": "images/E4-38.png"
+ },
+ {
+  "id": "E4-39",
+  "question": "The efficiency loss of a tax is the idea that",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "in addition to taking income from the citizenry, taxes also increase the rate of inflation."
+   },
+   {
+    "letter": "B",
+    "text": "taxes cause a decline in output for which marginal benefit exceeds marginal cost."
+   },
+   {
+    "letter": "C",
+    "text": "taxes diminish incentives to work."
+   },
+   {
+    "letter": "D",
+    "text": "government spends dollars less efficiently than do households and businesses."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "taxes cause a decline in output for which marginal benefit exceeds marginal cost.",
+  "chapter": "C20",
+  "source_type": "exam",
+  "source": "Exam C12-C13-C20",
+  "source_number": 39
+ }
+]

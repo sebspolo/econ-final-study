@@ -1,0 +1,1474 @@
+[
+ {
+  "id": "T2-01",
+  "question": "Market failure is said to occur whenever",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "competitive markets do not allocate resources in the most economically desirable way."
+   },
+   {
+    "letter": "B",
+    "text": "prices rise."
+   },
+   {
+    "letter": "C",
+    "text": "some consumers who want a good do not obtain it because the price is higher than they are willing to pay."
+   },
+   {
+    "letter": "D",
+    "text": "government intervenes in the functioning of competitive markets."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "competitive markets do not allocate resources in the most economically desirable way.",
+  "chapter": "C4",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 1
+ },
+ {
+  "id": "T2-02",
+  "question": "What two conditions must hold for a competitive market to produce efficient outcomes?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "Demand curves must reflect all costs of production, and supply curves must reflect consumers' full willingness to pay."
+   },
+   {
+    "letter": "B",
+    "text": "Supply curves must reflect all costs of production, and demand curves must reflect consumers' full willingness to pay."
+   },
+   {
+    "letter": "C",
+    "text": "Firms must minimize production costs, and consumers must minimize total expenditures."
+   },
+   {
+    "letter": "D",
+    "text": "Firms must maximize profits, and consumers must all pay prices equal to their maximum willingness to pay."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "Supply curves must reflect all costs of production, and demand curves must reflect consumers' full willingness to pay.",
+  "chapter": "C4",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 2
+ },
+ {
+  "id": "T2-03",
+  "question": "Consumer surplus",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "is the difference between the maximum prices consumers are willing to pay for a product and the lower equilibrium price."
+   },
+   {
+    "letter": "B",
+    "text": "is the difference between the maximum prices consumers are willing to pay for a product and the minimum prices producers are willing to accept."
+   },
+   {
+    "letter": "C",
+    "text": "is the difference between the minimum prices producers are willing to accept for a product and the higher equilibrium price."
+   },
+   {
+    "letter": "D",
+    "text": "rises as equilibrium price rises."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "is the difference between the maximum prices consumers are willing to pay for a product and the lower equilibrium price.",
+  "chapter": "C4",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 3
+ },
+ {
+  "id": "T2-04",
+  "question": "Producer surplus is the difference between",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "the maximum prices consumers are willing to pay for a product and the lower equilibrium price."
+   },
+   {
+    "letter": "B",
+    "text": "the quantity supplied and quantity demanded at an above equilibrium price."
+   },
+   {
+    "letter": "C",
+    "text": "the minimum prices producers are willing to accept for a product and the higher equilibrium price."
+   },
+   {
+    "letter": "D",
+    "text": "the maximum prices consumers are willing to pay for a product and the minimum prices producers are willing to accept."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "the minimum prices producers are willing to accept for a product and the higher equilibrium price.",
+  "chapter": "C4",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 4
+ },
+ {
+  "id": "T2-05",
+  "question": "Amelia is a jeweler who is always on the lookout for precious and semiprecious stones. She finds a nice ruby and buys it for $330, but she was willing to pay $340. The minimum acceptable price to the seller, Henry, was $140. Amelia experiences",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "a consumer surplus of $10, and Henry experiences a producer surplus of $190."
+   },
+   {
+    "letter": "B",
+    "text": "a producer surplus of $200, and Henry experiences a consumer surplus of $10."
+   },
+   {
+    "letter": "C",
+    "text": "a consumer surplus of $670, and Henry experiences a producer surplus of $200."
+   },
+   {
+    "letter": "D",
+    "text": "a producer surplus of $10, and Henry experiences a consumer surplus of $190."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "a consumer surplus of $10, and Henry experiences a producer surplus of $190.",
+  "chapter": "C4",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 5
+ },
+ {
+  "id": "T2-06",
+  "question": "Other things equal, a decrease in the market price caused by a change in supply will",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "increase consumer surplus."
+   },
+   {
+    "letter": "B",
+    "text": "decrease consumer surplus."
+   },
+   {
+    "letter": "C",
+    "text": "increase producer surplus while leaving consumer surplus unchanged."
+   },
+   {
+    "letter": "D",
+    "text": "decrease producer surplus while leaving consumer surplus unchanged."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "increase consumer surplus.",
+  "chapter": "C4",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 6
+ },
+ {
+  "id": "T2-07",
+  "question": "Deadweight losses",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "are a result of overproduction where MB exceeds MC."
+   },
+   {
+    "letter": "B",
+    "text": "are a result of underproduction where MC exceeds MB."
+   },
+   {
+    "letter": "C",
+    "text": "occur as a result of producing an item for which the maximum willingness to pay is equal to the minimum acceptable price."
+   },
+   {
+    "letter": "D",
+    "text": "occur as a result of either overproduction or underproduction."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "occur as a result of either overproduction or underproduction.",
+  "chapter": "C4",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 7
+ },
+ {
+  "id": "T2-08",
+  "question": "Deadweight losses are fundamentally different from efficiency losses.",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "True"
+   },
+   {
+    "letter": "B",
+    "text": "False"
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "False",
+  "chapter": "C4",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 8
+ },
+ {
+  "id": "T2-09",
+  "question": "An efficiency loss (or deadweight loss)",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "is measured as the combined loss of consumer surplus and producer surplus from over- or underproducing."
+   },
+   {
+    "letter": "B",
+    "text": "results from producing a unit of output for which the maximum willingness to pay exceeds the minimum acceptable price."
+   },
+   {
+    "letter": "C",
+    "text": "can result from underproduction, but not from overproduction."
+   },
+   {
+    "letter": "D",
+    "text": "can result from overproduction, but not from underproduction."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "is measured as the combined loss of consumer surplus and producer surplus from over- or underproducing.",
+  "chapter": "C4",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 9
+ },
+ {
+  "id": "T2-10",
+  "question": "(#EconomicsForYou) The principle that private negotiation can resolve potential externalities without resorting to government intervention is known as the Coase theorem.",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "True"
+   },
+   {
+    "letter": "B",
+    "text": "False"
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "True",
+  "chapter": "C4",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 10
+ },
+ {
+  "id": "T2-11",
+  "question": "Suppose that society decides that it wants cleaner air and water because of new information about the adverse health effects of pollution.",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "The marginal benefit curve for pollution abatement will shift rightward and the optimal level of pollution control would increase."
+   },
+   {
+    "letter": "B",
+    "text": "The marginal benefit curve for pollution abatement will shift leftward and the optimal level of pollution control would decrease."
+   },
+   {
+    "letter": "C",
+    "text": "The marginal benefit curve for pollution abatement will not shift because it is fixed."
+   },
+   {
+    "letter": "D",
+    "text": "The marginal cost curve for pollution abatement will shift to the left, decreasing the optimal level of pollution control."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "The marginal benefit curve for pollution abatement will shift rightward and the optimal level of pollution control would increase.",
+  "chapter": "C4",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 11
+ },
+ {
+  "id": "T2-12",
+  "question": "Refer to the graph. From society's perspective, if MB₁ and MC₂ are relevant,",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "Q₂ represents too little pollution abatement."
+   },
+   {
+    "letter": "B",
+    "text": "Q₁ represents too much pollution abatement."
+   },
+   {
+    "letter": "C",
+    "text": "Q₂ represents an optimal amount of pollution abatement."
+   },
+   {
+    "letter": "D",
+    "text": "Q₄ represents too little pollution abatement."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "Q₂ represents too little pollution abatement.",
+  "chapter": "C4",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 12,
+  "image": "images/T2-12.png"
+ },
+ {
+  "id": "T2-13",
+  "question": "The MC curves in the graph slope upward because of the law of",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "demand."
+   },
+   {
+    "letter": "B",
+    "text": "conservation of matter and energy."
+   },
+   {
+    "letter": "C",
+    "text": "diminishing marginal utility."
+   },
+   {
+    "letter": "D",
+    "text": "increasing opportunity costs."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "increasing opportunity costs.",
+  "chapter": "C4",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 13,
+  "image": "images/T2-13.png"
+ },
+ {
+  "id": "T2-14",
+  "question": "As it applies to insurance, the moral hazard problem is the tendency for",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "those most likely to collect on insurance to buy it."
+   },
+   {
+    "letter": "B",
+    "text": "those who buy insurance to take less precautions in avoiding the insured risk."
+   },
+   {
+    "letter": "C",
+    "text": "sellers to price discriminate."
+   },
+   {
+    "letter": "D",
+    "text": "sellers to restrict output and charge high prices."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "those who buy insurance to take less precautions in avoiding the insured risk.",
+  "chapter": "C4",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 14
+ },
+ {
+  "id": "T2-15",
+  "question": "As it applies to insurance, the adverse selection problem is the tendency for",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "those most likely to collect on insurance to buy it."
+   },
+   {
+    "letter": "B",
+    "text": "those who buy insurance to take less precautions in avoiding the insured risk."
+   },
+   {
+    "letter": "C",
+    "text": "sellers to price discriminate."
+   },
+   {
+    "letter": "D",
+    "text": "sellers to restrict output and charge high prices."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "those most likely to collect on insurance to buy it.",
+  "chapter": "C4",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 15
+ },
+ {
+  "id": "T2-16",
+  "question": "In response to a financial crisis, the government begins to bail out banks deemed \"too big to fail.\" Critics of this action argue that this will create the prospect of future bailouts and encourage banks to be fiscally irresponsible in the future. This illustrates",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "the adverse selection problem."
+   },
+   {
+    "letter": "B",
+    "text": "the moral hazard problem."
+   },
+   {
+    "letter": "C",
+    "text": "the principal-agent problem."
+   },
+   {
+    "letter": "D",
+    "text": "logrolling."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "the moral hazard problem.",
+  "chapter": "C4",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 16
+ },
+ {
+  "id": "T2-17",
+  "question": "When insurance companies check your driving record before issuing you a policy, it is an attempt to overcome the problem associated with private information.",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "True"
+   },
+   {
+    "letter": "B",
+    "text": "False"
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "True",
+  "chapter": "C4",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 17
+ },
+ {
+  "id": "T2-18",
+  "question": "A strategy to overcome the adverse selection problem that occurs in the auto insurance markets and make sure the insurance pool will include both the low-risk customers as well as the high-risk customers, is to",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "require every licensed driver to purchase automobile insurance."
+   },
+   {
+    "letter": "B",
+    "text": "charge higher rates to low-risk drivers."
+   },
+   {
+    "letter": "C",
+    "text": "charge lower rates to high-risk drivers."
+   },
+   {
+    "letter": "D",
+    "text": "only offer insurance policies to people who do not drive fast."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "require every licensed driver to purchase automobile insurance.",
+  "chapter": "C4",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 18
+ },
+ {
+  "id": "T2-19",
+  "question": "Owners of defective used cars have more information about the condition of their vehicles than potential buyers of those used cars. This is an example of",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "the moral hazard problem."
+   },
+   {
+    "letter": "B",
+    "text": "a spillover cost."
+   },
+   {
+    "letter": "C",
+    "text": "a positive externality."
+   },
+   {
+    "letter": "D",
+    "text": "asymmetric information."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "asymmetric information.",
+  "chapter": "C4",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 19
+ },
+ {
+  "id": "T2-20",
+  "question": "Which of the following is an example of private information?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "Dr. Dan claims to be a veterinarian, but he has never attended college and is actually afraid of cats."
+   },
+   {
+    "letter": "B",
+    "text": "After going to barber school and passing the state licensing requirements, Bob opens his own barber shop."
+   },
+   {
+    "letter": "C",
+    "text": "Ayesha works as a waitress while going to college and tells everyone that she is the best waitress in town."
+   },
+   {
+    "letter": "D",
+    "text": "Trung has a lawn mowing service and tells his customers that he earns enough money during the summer to pay his college expenses during the fall and winter."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "Dr. Dan claims to be a veterinarian, but he has never attended college and is actually afraid of cats.",
+  "chapter": "C4",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 20
+ },
+ {
+  "id": "T2-21",
+  "question": "Government may intervene in markets affected by asymmetric information by",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "taking steps to equalize the information available to market participants."
+   },
+   {
+    "letter": "B",
+    "text": "supplying the product whose market has been affected by asymmetric information."
+   },
+   {
+    "letter": "C",
+    "text": "both taking steps to equalize the information available to market participants and supplying the product whose market has been affected by asymmetric information."
+   },
+   {
+    "letter": "D",
+    "text": "neither taking steps to equalize the information available to market participants nor supplying the product whose market has been affected by asymmetric information."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "both taking steps to equalize the information available to market participants and supplying the product whose market has been affected by asymmetric information.",
+  "chapter": "C4",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 21
+ },
+ {
+  "id": "T2-22",
+  "question": "Demand-side market failures occur when",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "demand curves underreport how much consumers are willing to pay for a good or service."
+   },
+   {
+    "letter": "B",
+    "text": "demand curves don't reflect the full cost of producing a good or service."
+   },
+   {
+    "letter": "C",
+    "text": "government imposes a tax on a good or service."
+   },
+   {
+    "letter": "D",
+    "text": "a good or service is not produced because no one wants it."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "demand curves underreport how much consumers are willing to pay for a good or service.",
+  "chapter": "C4",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 22,
+  "ambiguous_chapters": [
+   "C5"
+  ]
+ },
+ {
+  "id": "T2-23",
+  "question": "When producers do not produce the efficient amount of a product because they are unable to charge consumers what they need to do so, then there exists a",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "demand-side market failure."
+   },
+   {
+    "letter": "B",
+    "text": "supply-side market failure."
+   },
+   {
+    "letter": "C",
+    "text": "competitive market."
+   },
+   {
+    "letter": "D",
+    "text": "monopolistic market."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "demand-side market failure.",
+  "chapter": "C4",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 23,
+  "ambiguous_chapters": [
+   "C5"
+  ]
+ },
+ {
+  "id": "T2-24",
+  "question": "Nonrivalry and nonexcludability are the main characteristics of",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "consumption goods."
+   },
+   {
+    "letter": "B",
+    "text": "capital goods."
+   },
+   {
+    "letter": "C",
+    "text": "private goods."
+   },
+   {
+    "letter": "D",
+    "text": "public goods."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "public goods.",
+  "chapter": "C5",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 24
+ },
+ {
+  "id": "T2-25",
+  "question": "Which of the following is an example of a public good?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "a weather warning system"
+   },
+   {
+    "letter": "B",
+    "text": "a television"
+   },
+   {
+    "letter": "C",
+    "text": "a sofa"
+   },
+   {
+    "letter": "D",
+    "text": "a bottle of soda"
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "a weather warning system",
+  "chapter": "C5",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 25
+ },
+ {
+  "id": "T2-26",
+  "question": "The market system does not produce public goods because",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "there is no need or demand for such goods."
+   },
+   {
+    "letter": "B",
+    "text": "private firms cannot stop consumers who are unwilling to pay for such goods from benefiting from them."
+   },
+   {
+    "letter": "C",
+    "text": "public enterprises can produce such goods at lower cost than can private enterprises."
+   },
+   {
+    "letter": "D",
+    "text": "their production seriously distorts the distribution of income."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "private firms cannot stop consumers who are unwilling to pay for such goods from benefiting from them.",
+  "chapter": "C5",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 26
+ },
+ {
+  "id": "T2-27",
+  "question": "Nonexcludability describes a condition where",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "one person's consumption of a good does not prevent consumption of the good by others."
+   },
+   {
+    "letter": "B",
+    "text": "there is no effective way to keep people from using a good once it comes into being."
+   },
+   {
+    "letter": "C",
+    "text": "sellers can withhold the benefits of a good from those unwilling to pay for it."
+   },
+   {
+    "letter": "D",
+    "text": "there is no potential for free-riding behavior."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "there is no effective way to keep people from using a good once it comes into being.",
+  "chapter": "C5",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 27
+ },
+ {
+  "id": "T2-28",
+  "question": "Which of the following statements is *not* true?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "Some public goods are paid for by private philanthropy."
+   },
+   {
+    "letter": "B",
+    "text": "Private provision of public goods is usually unprofitable."
+   },
+   {
+    "letter": "C",
+    "text": "The free-rider problem results from the characteristics of nonrivalry and nonexcludability."
+   },
+   {
+    "letter": "D",
+    "text": "Public goods are only provided by government."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "Public goods are only provided by government.",
+  "chapter": "C5",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 28
+ },
+ {
+  "id": "T2-29",
+  "question": "Libraries and museums are quasi-public goods because",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "government also provides them to avoid an underallocation of resources to this type of good."
+   },
+   {
+    "letter": "B",
+    "text": "exclusion from such goods is not possible."
+   },
+   {
+    "letter": "C",
+    "text": "the private market system will not produce them."
+   },
+   {
+    "letter": "D",
+    "text": "they have large negative externalities."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "government also provides them to avoid an underallocation of resources to this type of good.",
+  "chapter": "C5",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 29
+ },
+ {
+  "id": "T2-30",
+  "question": "At the optimal quantity of a public good,",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "marginal benefit exceeds marginal cost by the greatest amount."
+   },
+   {
+    "letter": "B",
+    "text": "total benefit equals total cost."
+   },
+   {
+    "letter": "C",
+    "text": "marginal benefit equals marginal cost."
+   },
+   {
+    "letter": "D",
+    "text": "marginal benefit is zero."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "marginal benefit equals marginal cost.",
+  "chapter": "C5",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 30
+ },
+ {
+  "id": "T2-31",
+  "question": "Answer the question based on the following information for a public good. P_a and P_b are the prices that individuals A and B are willing to pay for the last unit of a public good, rather than do without it. These people are the only two members of society.\n\n| Q | P_a | P_b |\n|---|---|---|\n| 1 | $3 | $5 |\n| 2 | 2 | 4 |\n| 3 | 1 | 3 |\n| 4 | 0 | 2 |\n| 5 | 0 | 1 |\n\nThe collective willingness of this society to pay for the second unit of this public good is",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "$2."
+   },
+   {
+    "letter": "B",
+    "text": "$4."
+   },
+   {
+    "letter": "C",
+    "text": "$6."
+   },
+   {
+    "letter": "D",
+    "text": "$8."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "$6.",
+  "chapter": "C5",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 31,
+  "flag": "Column headers of the table are missing in the source docx (equation objects did not export). Headers P_a and P_b were taken from the question text; the numbers are as in the source."
+ },
+ {
+  "id": "T2-32",
+  "question": "Esteban, Mariko, and Greta are the only three people in a community. Esteban is willing to pay $20 for the fifth unit of a public good; Mariko, $15; and Greta, $25. Government should produce the fifth unit of the public good if the marginal cost is less than or equal to",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "$25."
+   },
+   {
+    "letter": "B",
+    "text": "$15."
+   },
+   {
+    "letter": "C",
+    "text": "$60."
+   },
+   {
+    "letter": "D",
+    "text": "$20."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "$60.",
+  "chapter": "C5",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 32
+ },
+ {
+  "id": "T2-33",
+  "question": "Refer to the graphs which show demand curves reflecting the prices Alvin and Elmer are willing to pay for a public good, rather than do without it. The collective willingness to pay for the first unit of this public good is",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "$18."
+   },
+   {
+    "letter": "B",
+    "text": "$14."
+   },
+   {
+    "letter": "C",
+    "text": "$10."
+   },
+   {
+    "letter": "D",
+    "text": "$6."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "$18.",
+  "chapter": "C5",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 33,
+  "image": "images/T2-33.png"
+ },
+ {
+  "id": "T2-34",
+  "question": "The following data are for a series of increasingly extensive flood-control projects.\n\n| Plan | Total Cost per Year | Total Benefit per Year |\n|---|---|---|\n| Plan A = Levees | $10,000 | $16,000 |\n| Plan B = Small Reservoir | 24,000 | 36,000 |\n| Plan C = Medium Reservoir | 44,000 | 52,000 |\n| Plan D = Large Reservoir | 72,000 | 64,000 |\n\nFor Plan D marginal costs and marginal benefits are",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "$72,000 and $64,000, respectively."
+   },
+   {
+    "letter": "B",
+    "text": "$28,000 and $12,000, respectively."
+   },
+   {
+    "letter": "C",
+    "text": "$24,000 and $18,000, respectively."
+   },
+   {
+    "letter": "D",
+    "text": "$16,000 and $28,000, respectively."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "$28,000 and $12,000, respectively.",
+  "chapter": "C5",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 34
+ },
+ {
+  "id": "T2-35",
+  "question": "Refer to the provided supply and demand graph for a public good. If Q1 units of the public good are produced, then",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "users are willing to pay more for the public good than it costs to produce it."
+   },
+   {
+    "letter": "B",
+    "text": "users are willing to pay less for the public good than it costs to produce it."
+   },
+   {
+    "letter": "C",
+    "text": "there is an overallocation of resources toward producing this public good."
+   },
+   {
+    "letter": "D",
+    "text": "allocative efficiency is achieved in the market."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "users are willing to pay more for the public good than it costs to produce it.",
+  "chapter": "C5",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 35,
+  "image": "images/T2-35.png"
+ },
+ {
+  "id": "T2-36",
+  "question": "A government is considering undertaking a construction project of an increasing scale (ranging from 1, 2, 3, to 4). The estimated marginal costs and marginal benefits of each successive scale of the project are given in the table below.\n\n| Project | Marginal Cost (in millions) | Marginal Benefit (in millions) |\n|---|---|---|\n| 1 | $8 | $11 |\n| 2 | 11 | 13 |\n| 3 | 18 | 17 |\n| 4 | 28 | 23 |\n\nWhat is the net benefit of the scale-2 project?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "$2 million"
+   },
+   {
+    "letter": "B",
+    "text": "$3 million"
+   },
+   {
+    "letter": "C",
+    "text": "$4 million"
+   },
+   {
+    "letter": "D",
+    "text": "$5 million"
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "$5 million",
+  "chapter": "C5",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 36
+ },
+ {
+  "id": "T2-37",
+  "question": "\"Vote for my special local project and I will vote for yours.\" This political technique",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "illustrates the paradox of voting."
+   },
+   {
+    "letter": "B",
+    "text": "is called \"logrolling.\""
+   },
+   {
+    "letter": "C",
+    "text": "illustrates the median voter model."
+   },
+   {
+    "letter": "D",
+    "text": "undermines the benefits-received principle."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "is called \"logrolling.\"",
+  "chapter": "C5",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 37
+ },
+ {
+  "id": "T2-38",
+  "question": "The field of economics that analyzes government decision making, politics, and elections is called",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "public finance."
+   },
+   {
+    "letter": "B",
+    "text": "public choice theory."
+   },
+   {
+    "letter": "C",
+    "text": "collective economics."
+   },
+   {
+    "letter": "D",
+    "text": "political economy."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "public choice theory.",
+  "chapter": "C5",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 38
+ },
+ {
+  "id": "T2-39",
+  "question": "Because majority voting fails to incorporate the strength of the preferences of individual voters, it",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "creates negative externalities."
+   },
+   {
+    "letter": "B",
+    "text": "can, under some circumstances, produce economically inefficient outcomes."
+   },
+   {
+    "letter": "C",
+    "text": "leads to market failure."
+   },
+   {
+    "letter": "D",
+    "text": "leads to politics dominated by special-interest groups."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "can, under some circumstances, produce economically inefficient outcomes.",
+  "chapter": "C5",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 39
+ },
+ {
+  "id": "T2-40",
+  "question": "Answer the question on the basis of this table showing the marginal benefit that a particular public project will provide to each of the three members of a community. No vote trading is allowed.\n\n| Voter | Marginal Benefit |\n|---|---|\n| Xavier | $500 |\n| Yoho | $200 |\n| Zest | $2,000 |\n\nIf the tax cost of this proposed project is $600 per person, a majority vote will",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "defeat this project and resources will be underallocated to it."
+   },
+   {
+    "letter": "B",
+    "text": "defeat this project and resources will be allocated efficiently."
+   },
+   {
+    "letter": "C",
+    "text": "pass this project and resources will be overallocated to it."
+   },
+   {
+    "letter": "D",
+    "text": "defeat this project and resources will be overallocated to it."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "defeat this project and resources will be underallocated to it.",
+  "chapter": "C5",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 40
+ },
+ {
+  "id": "T2-41",
+  "question": "According to the paradox of voting,",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "public goods that cost more than the total benefits they confer may get produced under majority voting."
+   },
+   {
+    "letter": "B",
+    "text": "trading of votes may either add to or subtract from economic efficiency."
+   },
+   {
+    "letter": "C",
+    "text": "the median voter decides what public goods all voters should have."
+   },
+   {
+    "letter": "D",
+    "text": "majority voting fails, under some circumstances, to make consistent choices that reflect the community's underlying preferences."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "majority voting fails, under some circumstances, to make consistent choices that reflect the community's underlying preferences.",
+  "chapter": "C5",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 41
+ },
+ {
+  "id": "T2-42",
+  "question": "The basic formula for the price elasticity of demand coefficient is",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "absolute decline in quantity demanded ÷ absolute increase in price."
+   },
+   {
+    "letter": "B",
+    "text": "percentage change in quantity demanded ÷ percentage change in price."
+   },
+   {
+    "letter": "C",
+    "text": "absolute decline in price ÷ absolute increase in quantity demanded."
+   },
+   {
+    "letter": "D",
+    "text": "percentage change in price ÷ percentage change in quantity demanded."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "percentage change in quantity demanded ÷ percentage change in price.",
+  "chapter": "C6",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 42
+ },
+ {
+  "id": "T2-43",
+  "question": "If the price elasticity of demand for a product is 2.5, then a price cut from $2.00 to $1.80 will",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "increase the quantity demanded by about 2.5 percent."
+   },
+   {
+    "letter": "B",
+    "text": "decrease the quantity demanded by about 2.5 percent."
+   },
+   {
+    "letter": "C",
+    "text": "increase the quantity demanded by about 25 percent."
+   },
+   {
+    "letter": "D",
+    "text": "increase the quantity demanded by about 250 percent."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "increase the quantity demanded by about 25 percent.",
+  "chapter": "C6",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 43
+ },
+ {
+  "id": "T2-44",
+  "question": "Suppose that as the price of Y falls from $12 to $10, the quantity of Y demanded increases from 500 to 600. Then the absolute value of the price elasticity (using the midpoint formula) is approximately",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "0.83."
+   },
+   {
+    "letter": "B",
+    "text": "1."
+   },
+   {
+    "letter": "C",
+    "text": "50."
+   },
+   {
+    "letter": "D",
+    "text": "1.2."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "1.",
+  "chapter": "C6",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 44
+ },
+ {
+  "id": "T2-45",
+  "question": "If the demand for Monster Energy drinks at 7-Eleven is inelastic, a 4 percent decrease in the price of Monster Energy will",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "decrease the quantity of Monster Energy demanded by more than 4 percent."
+   },
+   {
+    "letter": "B",
+    "text": "decrease the quantity of Monster Energy demanded by less than 4 percent."
+   },
+   {
+    "letter": "C",
+    "text": "increase the quantity of Monster Energy demanded by more than 4 percent."
+   },
+   {
+    "letter": "D",
+    "text": "increase the quantity of Monster Energy demanded by less than 4 percent."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "increase the quantity of Monster Energy demanded by less than 4 percent.",
+  "chapter": "C6",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 45
+ },
+ {
+  "id": "T2-46",
+  "question": "Suppose the price elasticity coefficients of demand are 1.43, 0.67, 1.11, and 0.29 for products game controllers, ramen noodles, espresso drinks, and shampoo, respectively. A 1 percent decrease in price will increase total revenue in the cases of",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "game controllers and espresso drinks."
+   },
+   {
+    "letter": "B",
+    "text": "espresso drinks and shampoo."
+   },
+   {
+    "letter": "C",
+    "text": "ramen noodles and shampoo."
+   },
+   {
+    "letter": "D",
+    "text": "ramen noodles and game controllers."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "game controllers and espresso drinks.",
+  "chapter": "C6",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 46
+ },
+ {
+  "id": "T2-47",
+  "question": "Suppose the total-revenue curve is derived from a particular linear demand curve. That demand curve must be",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "elastic for price declines that increase quantity demanded from 1 unit to 4 units."
+   },
+   {
+    "letter": "B",
+    "text": "elastic for price declines that increase quantity demanded from 5 units to 8 units."
+   },
+   {
+    "letter": "C",
+    "text": "unit elastic for price increases that reduce quantity demanded from 5 units to 6 units."
+   },
+   {
+    "letter": "D",
+    "text": "inelastic for price increases that reduce quantity demanded from 4 units to 2 units."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "elastic for price declines that increase quantity demanded from 1 unit to 4 units.",
+  "chapter": "C6",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 47,
+  "image": "images/T2-47.png"
+ },
+ {
+  "id": "T2-48",
+  "question": "| Price per Ticket | Quantity Demanded |\n|---|---|\n| $13 | 1,000 |\n| 11 | 2,000 |\n| 9 | 3,000 |\n| 7 | 4,000 |\n| 5 | 5,000 |\n| 3 | 6,000 |\n\nRefer to the information and assume the stadium capacity is 5,000. If the Mudhens' management wanted a full house for the game, it would",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "set price so as to maximize its total revenue."
+   },
+   {
+    "letter": "B",
+    "text": "encourage scalpers to sell their tickets for more than $7."
+   },
+   {
+    "letter": "C",
+    "text": "set ticket prices at $5."
+   },
+   {
+    "letter": "D",
+    "text": "set ticket prices at $9."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "set ticket prices at $5.",
+  "chapter": "C6",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 48
+ },
+ {
+  "id": "T2-49",
+  "question": "Suppose the supply of Product X is perfectly inelastic. If there is an increase in the demand for this product, equilibrium price",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "will decrease, but equilibrium quantity will increase."
+   },
+   {
+    "letter": "B",
+    "text": "and quantity will both decrease."
+   },
+   {
+    "letter": "C",
+    "text": "will increase, but equilibrium quantity will decline."
+   },
+   {
+    "letter": "D",
+    "text": "will increase, but equilibrium quantity will be unchanged."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "will increase, but equilibrium quantity will be unchanged.",
+  "chapter": "C6",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 49
+ },
+ {
+  "id": "T2-50",
+  "question": "The supply of Apple iPhone 16s is inelastic (but not perfectly inelastic) if the price of iPhone 16s rises by",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "5 percent and quantity supplied rises by 7 percent."
+   },
+   {
+    "letter": "B",
+    "text": "8 percent and quantity supplied rises by 8 percent."
+   },
+   {
+    "letter": "C",
+    "text": "10 percent and quantity supplied remains the same."
+   },
+   {
+    "letter": "D",
+    "text": "7 percent and quantity supplied rises by 5 percent."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "7 percent and quantity supplied rises by 5 percent.",
+  "chapter": "C6",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 50
+ },
+ {
+  "id": "T2-51",
+  "question": "The larger the positive cross elasticity coefficient of demand between products X and Y, the",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "stronger their complementariness."
+   },
+   {
+    "letter": "B",
+    "text": "greater their substitutability."
+   },
+   {
+    "letter": "C",
+    "text": "smaller the price elasticity of demand for both products."
+   },
+   {
+    "letter": "D",
+    "text": "less sensitive purchases of each are to increases in income."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "greater their substitutability.",
+  "chapter": "C6",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 51
+ },
+ {
+  "id": "T2-52",
+  "question": "Suppose that for Jaleel, the coefficient of cross elasticity of demand between sushi and pizza is −0.5, and for Keiko, the cross elasticity is +1.2. Based on this information we can conclude that",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "sushi and pizza are complements for Jaleel and substitutes for Keiko."
+   },
+   {
+    "letter": "B",
+    "text": "sushi and pizza are substitutes for Jaleel and complements for Keiko."
+   },
+   {
+    "letter": "C",
+    "text": "sushi and pizza are complements for both Jaleel and Keiko."
+   },
+   {
+    "letter": "D",
+    "text": "sushi and pizza are substitutes for both Jaleel and Keiko."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "sushi and pizza are complements for Jaleel and substitutes for Keiko.",
+  "chapter": "C6",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 52
+ },
+ {
+  "id": "T2-53",
+  "question": "Suppose that for Abraham, the income elasticity of demand for movie tickets is +0.75, and for Sarah, the income elasticity is -1. Based on this information we can conclude that",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "movie tickets are an inferior good for Abraham and a normal good for Sarah."
+   },
+   {
+    "letter": "B",
+    "text": "movie tickets are inferior goods for both Abraham and Sarah."
+   },
+   {
+    "letter": "C",
+    "text": "movie tickets are a normal good for Abraham and an inferior good for Sarah."
+   },
+   {
+    "letter": "D",
+    "text": "movie tickets are normal goods for both Abraham and Sarah."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "movie tickets are a normal good for Abraham and an inferior good for Sarah.",
+  "chapter": "C6",
+  "source_type": "exam",
+  "source": "Test 2",
+  "source_number": 53
+ }
+]

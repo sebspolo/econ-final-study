@@ -334,7 +334,7 @@ function submitNow() {
   const a = S.attempt; a.done = true;
   const hist = load(KEY_HIST, []); hist.push(a); save(KEY_HIST, hist);
   localStorage.removeItem(KEY_CUR);
-  S.filter = new Set(); S.mapOpen = false; S.view = 'results'; S.tab = 'history'; render();
+  S.filter = new Set(); S.mapOpen = false; S.view = 'results'; render();
 }
 function unanswered() { return S.attempt.qids.filter((id) => !S.attempt.answers[id]).length; }
 

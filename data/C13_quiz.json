@@ -1,0 +1,284 @@
+[
+ {
+  "id": "C13Q-01",
+  "question": "In which of these continuums of degrees of competition (lowest to highest) is oligopoly properly placed?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "pure monopoly, monopolistic competition, oligopoly, pure competition"
+   },
+   {
+    "letter": "B",
+    "text": "oligopoly, pure competition, monopolistic competition, pure monopoly"
+   },
+   {
+    "letter": "C",
+    "text": "monopolistic competition, pure competition, pure monopoly, oligopoly"
+   },
+   {
+    "letter": "D",
+    "text": "pure monopoly, oligopoly, monopolistic competition, pure competition"
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "pure monopoly, oligopoly, monopolistic competition, pure competition",
+  "chapter": "C13",
+  "source_type": "quiz",
+  "source": "C13 quiz",
+  "source_number": 1
+ },
+ {
+  "id": "C13Q-02",
+  "question": "In an oligopolistic market,",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "one firm is always dominant."
+   },
+   {
+    "letter": "B",
+    "text": "products may be standardized or differentiated."
+   },
+   {
+    "letter": "C",
+    "text": "the four largest firms account for 20 percent or less of total sales."
+   },
+   {
+    "letter": "D",
+    "text": "the industry is monopolistically competitive."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "products may be standardized or differentiated.",
+  "chapter": "C13",
+  "source_type": "quiz",
+  "source": "C13 quiz",
+  "source_number": 2
+ },
+ {
+  "id": "C13Q-03",
+  "question": "Game theory",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "is the analysis of how people (or firms) behave in strategic situations."
+   },
+   {
+    "letter": "B",
+    "text": "is best suited for analyzing purely competitive markets."
+   },
+   {
+    "letter": "C",
+    "text": "reveals that mergers between rival firms are self-defeating."
+   },
+   {
+    "letter": "D",
+    "text": "reveals that price-fixing among firms reduces profits."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "is the analysis of how people (or firms) behave in strategic situations.",
+  "chapter": "C13",
+  "source_type": "quiz",
+  "source": "C13 quiz",
+  "source_number": 3
+ },
+ {
+  "id": "C13Q-04",
+  "question": "Game theory can be used to demonstrate that oligopolists",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "rarely consider the potential reactions of rivals."
+   },
+   {
+    "letter": "B",
+    "text": "experience economies of scale."
+   },
+   {
+    "letter": "C",
+    "text": "can increase their profits through collusion."
+   },
+   {
+    "letter": "D",
+    "text": "may be either homogeneous or differentiated."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "can increase their profits through collusion.",
+  "chapter": "C13",
+  "source_type": "quiz",
+  "source": "C13 quiz",
+  "source_number": 4
+ },
+ {
+  "id": "C13Q-05",
+  "question": "Refer to the diagram, where the numerical data show profits in millions of dollars. Beta's profits are shown in the northeast corner and Alpha's profits in the southwest corner of each cell. If Alpha and Beta agree to a high-price policy through collusion, the temptation to cheat on that agreement is demonstrated by the fact that",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "Beta can increase its profit by lowering its price."
+   },
+   {
+    "letter": "B",
+    "text": "Beta can increase its profit by increasing its price still further."
+   },
+   {
+    "letter": "C",
+    "text": "both Alpha and Beta can earn even more profits if both agree to a low-price policy."
+   },
+   {
+    "letter": "D",
+    "text": "Alpha can increase its profit by reducing its production costs."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "Beta can increase its profit by lowering its price.",
+  "chapter": "C13",
+  "source_type": "quiz",
+  "source": "C13 quiz",
+  "source_number": 5,
+  "image": "images/C13Q-05.png"
+ },
+ {
+  "id": "C13Q-06",
+  "question": "If an oligopoly is faced with a kinked-demand curve that is relatively elastic above and relatively inelastic below the going price, then it will",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "increase total revenue by increasing price but lower total revenue by decreasing price."
+   },
+   {
+    "letter": "B",
+    "text": "decrease total revenue by either increasing or decreasing price."
+   },
+   {
+    "letter": "C",
+    "text": "increase total revenue by either increasing or decreasing price."
+   },
+   {
+    "letter": "D",
+    "text": "increase total revenue by decreasing price but lower total revenue by increasing price."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "decrease total revenue by either increasing or decreasing price.",
+  "chapter": "C13",
+  "source_type": "quiz",
+  "source": "C13 quiz",
+  "source_number": 6
+ },
+ {
+  "id": "C13Q-07",
+  "question": "Refer to the diagram for a noncollusive oligopolist. Suppose that the firm is initially in equilibrium at point E, where the equilibrium price and quantity are P and Q. Which of the following statements is correct?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "Demand curve D1 assumes that rivals will match any price change initiated by this oligopolist."
+   },
+   {
+    "letter": "B",
+    "text": "Demand curves D1 and D2 both assume that rivals will ignore any price change initiated by this oligopolist."
+   },
+   {
+    "letter": "C",
+    "text": "Demand curves D1 and D2 both assume that rivals will match any price change initiated by this oligopolist."
+   },
+   {
+    "letter": "D",
+    "text": "Demand curve D2 assumes that rivals will match any price change initiated by this oligopolist."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "Demand curve D1 assumes that rivals will match any price change initiated by this oligopolist.",
+  "chapter": "C13",
+  "source_type": "quiz",
+  "source": "C13 quiz",
+  "source_number": 7,
+  "image": "images/C13Q-07.png"
+ },
+ {
+  "id": "C13Q-08",
+  "question": "Advertising can enhance economic efficiency when it",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "increases brand loyalty."
+   },
+   {
+    "letter": "B",
+    "text": "raises entry barriers."
+   },
+   {
+    "letter": "C",
+    "text": "increases consumer awareness of substitute products."
+   },
+   {
+    "letter": "D",
+    "text": "boosts average total cost."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "increases consumer awareness of substitute products.",
+  "chapter": "C13",
+  "source_type": "quiz",
+  "source": "C13 quiz",
+  "source_number": 8
+ },
+ {
+  "id": "C13Q-09",
+  "question": "We would expect a cartel to achieve",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "both allocative efficiency and productive efficiency."
+   },
+   {
+    "letter": "B",
+    "text": "allocative efficiency but not productive efficiency."
+   },
+   {
+    "letter": "C",
+    "text": "productive efficiency but not allocative efficiency."
+   },
+   {
+    "letter": "D",
+    "text": "neither allocative efficiency nor productive efficiency."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "neither allocative efficiency nor productive efficiency.",
+  "chapter": "C13",
+  "source_type": "quiz",
+  "source": "C13 quiz",
+  "source_number": 9
+ },
+ {
+  "id": "C13Q-10",
+  "question": "Historically, the airline industry has been characterized by a few firms serving each market location and price leadership in the setting of fares. We would expect that",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "price would equal marginal cost."
+   },
+   {
+    "letter": "B",
+    "text": "price would equal average total cost."
+   },
+   {
+    "letter": "C",
+    "text": "price would exceed both marginal cost and average total cost."
+   },
+   {
+    "letter": "D",
+    "text": "marginal revenue would exceed marginal cost."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "price would exceed both marginal cost and average total cost.",
+  "chapter": "C13",
+  "source_type": "quiz",
+  "source": "C13 quiz",
+  "source_number": 10
+ }
+]

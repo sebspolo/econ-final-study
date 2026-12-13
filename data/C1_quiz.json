@@ -1,0 +1,332 @@
+[
+ {
+  "id": "C1Q-01",
+  "question": "In economics, the pleasure, happiness, or satisfaction received from a product is called",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "marginal cost."
+   },
+   {
+    "letter": "B",
+    "text": "rational outcome."
+   },
+   {
+    "letter": "C",
+    "text": "status fulfillment."
+   },
+   {
+    "letter": "D",
+    "text": "utility."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "utility.",
+  "chapter": "C1",
+  "source_type": "quiz",
+  "source": "C1 quiz",
+  "source_number": 1
+ },
+ {
+  "id": "C1Q-02",
+  "question": "When economists refer to opportunity cost, they are referring to",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "a situation where what we have exceeds what we want."
+   },
+   {
+    "letter": "B",
+    "text": "only the nonmonetary costs of doing something."
+   },
+   {
+    "letter": "C",
+    "text": "the extra cost from producing an additional unit."
+   },
+   {
+    "letter": "D",
+    "text": "what must be sacrificed to obtain something else."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "what must be sacrificed to obtain something else.",
+  "chapter": "C1",
+  "source_type": "quiz",
+  "source": "C1 quiz",
+  "source_number": 2
+ },
+ {
+  "id": "C1Q-03",
+  "question": "Which of the following is a correct statement?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "Economic concepts or laws that are valid during recessions are necessarily valid during prosperity."
+   },
+   {
+    "letter": "B",
+    "text": "Although they are generalizations, economic laws are useful because they allow us to predict and therefore influence or adjust to events."
+   },
+   {
+    "letter": "C",
+    "text": "Economists use the scientific method. Therefore, economic laws are as quantitatively precise as the laws of physics or chemistry."
+   },
+   {
+    "letter": "D",
+    "text": "Because economics is primarily concerned with questions of \"ought,\" it is a branch of applied ethics and not scientific."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "Although they are generalizations, economic laws are useful because they allow us to predict and therefore influence or adjust to events.",
+  "chapter": "C1",
+  "source_type": "quiz",
+  "source": "C1 quiz",
+  "source_number": 3
+ },
+ {
+  "id": "C1Q-04",
+  "question": "The basic purpose of the other-things-equal assumption is to",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "allow one to reason about the relationship between variables X and Y without the intrusion of variable Z."
+   },
+   {
+    "letter": "B",
+    "text": "allow one to focus upon micro variables by ignoring macro variables."
+   },
+   {
+    "letter": "C",
+    "text": "allow one to focus upon macro variables by ignoring micro variables."
+   },
+   {
+    "letter": "D",
+    "text": "determine whether X causes Y or vice versa."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "allow one to reason about the relationship between variables X and Y without the intrusion of variable Z.",
+  "chapter": "C1",
+  "source_type": "quiz",
+  "source": "C1 quiz",
+  "source_number": 4
+ },
+ {
+  "id": "C1Q-05",
+  "question": "Which of the following statements is true?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "Microeconomics focuses on specific decision making units of the economy; macroeconomics examines the economy as a whole."
+   },
+   {
+    "letter": "B",
+    "text": "Macroeconomics focuses on specific decision making units of the economy; microeconomics examines the economy as a whole."
+   },
+   {
+    "letter": "C",
+    "text": "Every topic in economics is either a microeconomic or a macroeconomic issue; a topic cannot be both."
+   },
+   {
+    "letter": "D",
+    "text": "Topics in microeconomics have public policy implications; topics in macroeconomics do not."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "Microeconomics focuses on specific decision making units of the economy; macroeconomics examines the economy as a whole.",
+  "chapter": "C1",
+  "source_type": "quiz",
+  "source": "C1 quiz",
+  "source_number": 5
+ },
+ {
+  "id": "C1Q-06",
+  "question": "Ben says that \"an increase in the tax on beer will raise its price.\" Holly argues that \"taxes should be increased on beer because college students drink too much.\" We can conclude that",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "Ben's statement is normative, but Holly's is positive."
+   },
+   {
+    "letter": "B",
+    "text": "Holly's statement is normative, but Ben's is positive."
+   },
+   {
+    "letter": "C",
+    "text": "both statements are normative."
+   },
+   {
+    "letter": "D",
+    "text": "both statements are positive."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "Holly's statement is normative, but Ben's is positive.",
+  "chapter": "C1",
+  "source_type": "quiz",
+  "source": "C1 quiz",
+  "source_number": 6
+ },
+ {
+  "id": "C1Q-07",
+  "question": "The economizing problem is one of deciding how to make the best use of",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "virtually unlimited resources to satisfy virtually unlimited wants."
+   },
+   {
+    "letter": "B",
+    "text": "limited resources to satisfy virtually unlimited wants."
+   },
+   {
+    "letter": "C",
+    "text": "unlimited resources to satisfy limited wants."
+   },
+   {
+    "letter": "D",
+    "text": "limited resources to satisfy limited wants."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "limited resources to satisfy virtually unlimited wants.",
+  "chapter": "C1",
+  "source_type": "quiz",
+  "source": "C1 quiz",
+  "source_number": 7
+ },
+ {
+  "id": "C1Q-08",
+  "question": "Refer to the budget line shown in the diagram. If Jabari's budget (income) for cakes (C) and donuts (D) is $40,",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "the prices of cakes and donuts cannot be determined."
+   },
+   {
+    "letter": "B",
+    "text": "the price of cakes is $5 and the price of donuts is $10."
+   },
+   {
+    "letter": "C",
+    "text": "the price of cakes is $8 and the price of donuts is $4."
+   },
+   {
+    "letter": "D",
+    "text": "Jabari can obtain a combination of 5 units of both cakes and donuts."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "the price of cakes is $8 and the price of donuts is $4.",
+  "chapter": "C1",
+  "source_type": "quiz",
+  "source": "C1 quiz",
+  "source_number": 8,
+  "image": "images/C1Q-08.png"
+ },
+ {
+  "id": "C1Q-09",
+  "question": "Economic resources are also called",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "free gifts of nature."
+   },
+   {
+    "letter": "B",
+    "text": "consumption goods."
+   },
+   {
+    "letter": "C",
+    "text": "units of money capital."
+   },
+   {
+    "letter": "D",
+    "text": "factors of production."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "factors of production.",
+  "chapter": "C1",
+  "source_type": "quiz",
+  "source": "C1 quiz",
+  "source_number": 9
+ },
+ {
+  "id": "C1Q-10",
+  "question": "Which of the following will not produce an outward shift of the production possibilities curve?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "upgrading the quality of a nation's human resources"
+   },
+   {
+    "letter": "B",
+    "text": "reducing unemployment"
+   },
+   {
+    "letter": "C",
+    "text": "increasing the quantity of a society's labor force"
+   },
+   {
+    "letter": "D",
+    "text": "improving a society's technological knowledge"
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "reducing unemployment",
+  "chapter": "C1",
+  "source_type": "quiz",
+  "source": "C1 quiz",
+  "source_number": 10
+ },
+ {
+  "id": "C1Q-11",
+  "question": "Refer to the diagram. Technological advance in producing both capital goods and consumer goods is shown by the shift of the production possibilities curve from AB to",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "CD."
+   },
+   {
+    "letter": "B",
+    "text": "EB."
+   },
+   {
+    "letter": "C",
+    "text": "AF."
+   },
+   {
+    "letter": "D",
+    "text": "GH."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "CD.",
+  "chapter": "C1",
+  "source_type": "quiz",
+  "source": "C1 quiz",
+  "source_number": 11,
+  "image": "images/C1Q-11.png"
+ },
+ {
+  "id": "C1Q-12",
+  "question": "An economy will always operate at some point on its production possibilities curve.",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "true"
+   },
+   {
+    "letter": "B",
+    "text": "false"
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "false",
+  "chapter": "C1",
+  "source_type": "quiz",
+  "source": "C1 quiz",
+  "source_number": 12
+ }
+]

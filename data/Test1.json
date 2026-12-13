@@ -1,0 +1,1409 @@
+[
+ {
+  "id": "T1-01",
+  "question": "Which of the following is most accurate about economists' view of purposeful behavior?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "People are inherently greedy with no regard for the well-being of others."
+   },
+   {
+    "letter": "B",
+    "text": "Purposeful behavior makes people immune from faulty logic."
+   },
+   {
+    "letter": "C",
+    "text": "Pursuing self-interest sometimes includes making personal sacrifices for others."
+   },
+   {
+    "letter": "D",
+    "text": "While people undertake actions with a purpose, they rarely give much thought to the costs of their actions."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "Pursuing self-interest sometimes includes making personal sacrifices for others.",
+  "chapter": "C1",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 1
+ },
+ {
+  "id": "T1-02",
+  "question": "Ming is presented with four meal choices, of which she gets to choose one. Her order of preference is sushi, pizza, schnitzel, and curry. Assuming Ming chooses the sushi, what is the opportunity cost of her decision?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "pizza"
+   },
+   {
+    "letter": "B",
+    "text": "schnitzel"
+   },
+   {
+    "letter": "C",
+    "text": "curry"
+   },
+   {
+    "letter": "D",
+    "text": "all three alternatives to the sushi"
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "pizza",
+  "chapter": "C1",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 2
+ },
+ {
+  "id": "T1-03",
+  "question": "The table below shows how much utility Taran gets from watching his favorite teams, measured in \"utils\" (units of satisfaction). -----------------------------------------------------------------------\n\n| Team | Utils |\n|---|---|\n| Manchester United | 145 |\n| Seattle Kraken | 127 |\n| Seattle Mariners | 148 |\n| Seattle Seahawks | 142 |\n| Seattle Sounders | 131 |\n| Seattle Storm | 135 |\n\nSuppose Taran can watch only one of his favorite teams play. Assuming the time and monetary costs to watch each team are the same and he watches his favorite team, what is the opportunity cost of watching his favorite team?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "watching Manchester United"
+   },
+   {
+    "letter": "B",
+    "text": "watching the Seattle Sounders"
+   },
+   {
+    "letter": "C",
+    "text": "watching the Seattle Storm"
+   },
+   {
+    "letter": "D",
+    "text": "watching the Seattle Mariners"
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "watching Manchester United",
+  "chapter": "C1",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 3
+ },
+ {
+  "id": "T1-04",
+  "question": "As people get older, they sometimes create \"bucket lists\"—lists of activities they want to complete before they die (\"kick the bucket\") or are otherwise no longer able. How does the economic perspective help us understand why people are more likely to create bucket lists when they are older, rather than when they are younger?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "Younger people don't face opportunity costs."
+   },
+   {
+    "letter": "B",
+    "text": "Bucket list activities are always expensive, and older people tend to have higher incomes and more accumulated wealth."
+   },
+   {
+    "letter": "C",
+    "text": "Older people view time as more scarce and create these lists to help them maximize the utility from their choices."
+   },
+   {
+    "letter": "D",
+    "text": "Older people are more economically rational, better at weighing marginal benefits and marginal costs."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "Older people view time as more scarce and create these lists to help them maximize the utility from their choices.",
+  "chapter": "C1",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 4
+ },
+ {
+  "id": "T1-05",
+  "question": "The scientific method is",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "not applicable to economics because economics deals with human beings."
+   },
+   {
+    "letter": "B",
+    "text": "also known as the economic perspective."
+   },
+   {
+    "letter": "C",
+    "text": "employed to form hypotheses out of existing laws and theories."
+   },
+   {
+    "letter": "D",
+    "text": "used by economists and other social scientists, as well as by physical scientists and life scientists, to formulate and test hypotheses."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "used by economists and other social scientists, as well as by physical scientists and life scientists, to formulate and test hypotheses.",
+  "chapter": "C1",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 5
+ },
+ {
+  "id": "T1-06",
+  "question": "Suppose an economist says that \"other things equal, the lower the price of bananas, the greater the quantity of bananas purchased.\" This statement indicates that",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "the quantity of bananas purchased determines the price of bananas."
+   },
+   {
+    "letter": "B",
+    "text": "all factors other than the price of bananas (for example, consumer tastes and incomes) are assumed to be constant."
+   },
+   {
+    "letter": "C",
+    "text": "everyone will buy more bananas when the price falls."
+   },
+   {
+    "letter": "D",
+    "text": "one cannot generalize about the relationship between the price of bananas and the quantity purchased."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "all factors other than the price of bananas (for example, consumer tastes and incomes) are assumed to be constant.",
+  "chapter": "C1",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 6,
+  "ambiguous_chapters": [
+   "C3"
+  ]
+ },
+ {
+  "id": "T1-07",
+  "question": "Which of the following statements pertains most directly to macroeconomics?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "Because the minimum wage was raised, Mrs. Olsen decided to enter the labor force."
+   },
+   {
+    "letter": "B",
+    "text": "A decline in the price of soybeans caused farmer Wanek to plant more wheat."
+   },
+   {
+    "letter": "C",
+    "text": "National income grew by 2.7 percent last year."
+   },
+   {
+    "letter": "D",
+    "text": "The Pumpkin Center State Bank increased its interest rate on consumer loans by one percentage point."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "National income grew by 2.7 percent last year.",
+  "chapter": "C1",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 7
+ },
+ {
+  "id": "T1-08",
+  "question": "\"Economics is concerned with how individuals, institutions, and society make optimal choices under conditions of scarcity.\" This statement is",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "positive but incorrect."
+   },
+   {
+    "letter": "B",
+    "text": "positive and correct."
+   },
+   {
+    "letter": "C",
+    "text": "normative but incorrect."
+   },
+   {
+    "letter": "D",
+    "text": "normative and correct."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "positive and correct.",
+  "chapter": "C1",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 8
+ },
+ {
+  "id": "T1-09",
+  "question": "Scarcity",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "persists only because countries have failed to achieve continuous full employment."
+   },
+   {
+    "letter": "B",
+    "text": "persists because economic wants exceed available resources."
+   },
+   {
+    "letter": "C",
+    "text": "has been solved in all industrialized nations."
+   },
+   {
+    "letter": "D",
+    "text": "has been eliminated in affluent societies such as the United States and Canada."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "persists because economic wants exceed available resources.",
+  "chapter": "C1",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 9
+ },
+ {
+  "id": "T1-10",
+  "question": "The alternative combinations of two goods that a consumer can purchase with a specific income is shown by",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "a production-possibilities curve."
+   },
+   {
+    "letter": "B",
+    "text": "a demand curve."
+   },
+   {
+    "letter": "C",
+    "text": "a consumer expenditure line."
+   },
+   {
+    "letter": "D",
+    "text": "a budget line."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "a budget line.",
+  "chapter": "C1",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 10,
+  "ambiguous_chapters": [
+   "C3"
+  ]
+ },
+ {
+  "id": "T1-11",
+  "question": "Pietro regularly buys miso soup (M) and noodles (N). The shift of Pietro’s budget line from ab to cd in the figure could have been caused by which of the following?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "proportional increases in the prices of both miso soup and noodles"
+   },
+   {
+    "letter": "B",
+    "text": "decreases in the prices of miso soup and noodles by unequal proportions"
+   },
+   {
+    "letter": "C",
+    "text": "a decrease in Pietro’s income"
+   },
+   {
+    "letter": "D",
+    "text": "an increase in Pietro’s income"
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "an increase in Pietro’s income",
+  "chapter": "C1",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 11,
+  "image": "images/T1-11.png",
+  "ambiguous_chapters": [
+   "C3"
+  ]
+ },
+ {
+  "id": "T1-12",
+  "question": "Which of the following is a capital resource?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "a computer programmer"
+   },
+   {
+    "letter": "B",
+    "text": "a corporate bond issued by a computer manufacturer"
+   },
+   {
+    "letter": "C",
+    "text": "silicon (sand) used to make computer chips"
+   },
+   {
+    "letter": "D",
+    "text": "AI software used by a firm"
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "AI software used by a firm",
+  "chapter": "C1",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 12
+ },
+ {
+  "id": "T1-13",
+  "question": "The main function of the entrepreneur is to",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "make routine pricing decisions."
+   },
+   {
+    "letter": "B",
+    "text": "innovate."
+   },
+   {
+    "letter": "C",
+    "text": "purchase capital."
+   },
+   {
+    "letter": "D",
+    "text": "create market demand."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "innovate.",
+  "chapter": "C1",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 13
+ },
+ {
+  "id": "T1-14",
+  "question": "Which of the following would produce an outward shift of the production possibilities curve?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "increased government spending"
+   },
+   {
+    "letter": "B",
+    "text": "reducing unemployment"
+   },
+   {
+    "letter": "C",
+    "text": "better matching of worker skills to available jobs"
+   },
+   {
+    "letter": "D",
+    "text": "innovations that create new product designs"
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "innovations that create new product designs",
+  "chapter": "C1",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 14
+ },
+ {
+  "id": "T1-15",
+  "question": "If the production possibilities curve is a straight line,",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "the two goods will sell at the same market prices."
+   },
+   {
+    "letter": "B",
+    "text": "economic resources are perfectly substitutable between the production of the two goods."
+   },
+   {
+    "letter": "C",
+    "text": "the two goods are equally important to consumers."
+   },
+   {
+    "letter": "D",
+    "text": "equal quantities of the two goods will be produced at each possible point on the curve."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "economic resources are perfectly substitutable between the production of the two goods.",
+  "chapter": "C1",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 15
+ },
+ {
+  "id": "T1-16",
+  "question": "The point on the production possibilities curve that is most desirable can be found by",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "estimating the marginal costs of both products in real or physical terms."
+   },
+   {
+    "letter": "B",
+    "text": "comparing marginal benefits and marginal costs."
+   },
+   {
+    "letter": "C",
+    "text": "determining where least-cost production occurs."
+   },
+   {
+    "letter": "D",
+    "text": "calculating where economic growth will be greatest."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "comparing marginal benefits and marginal costs.",
+  "chapter": "C1",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 16
+ },
+ {
+  "id": "T1-17",
+  "question": "Refer to the diagram. Technological advance that improves the ability to produce capital goods but not consumer goods is shown by the shift of the production possibilities curve from AB to",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "CD."
+   },
+   {
+    "letter": "B",
+    "text": "BE."
+   },
+   {
+    "letter": "C",
+    "text": "AF."
+   },
+   {
+    "letter": "D",
+    "text": "GH."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "BE.",
+  "chapter": "C1",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 17,
+  "image": "images/T1-17.png"
+ },
+ {
+  "id": "T1-18",
+  "question": "Refer to the diagram. The concept of opportunity cost is best represented by the",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "move from A on PP1 to E on PP2."
+   },
+   {
+    "letter": "B",
+    "text": "move from B on PP1 to A on PP1."
+   },
+   {
+    "letter": "C",
+    "text": "move from D inside PP1 to A on PP1."
+   },
+   {
+    "letter": "D",
+    "text": "shift of the production possibilities curve from PP1 to PP2."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "move from B on PP1 to A on PP1.",
+  "chapter": "C1",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 18,
+  "image": "images/T1-18.png"
+ },
+ {
+  "id": "T1-19",
+  "question": "In recent years the economy of Japan has grown, despite the fact that the population of Japan has declined. Which of the following would best explain Japan's economic growth despite having a smaller population?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "immigration of new workers into Japan"
+   },
+   {
+    "letter": "B",
+    "text": "advancements in technology that make labor more productive"
+   },
+   {
+    "letter": "C",
+    "text": "reduced employment of capital because fewer workers are available to use it"
+   },
+   {
+    "letter": "D",
+    "text": "greater consumption of goods imported from other countries"
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "advancements in technology that make labor more productive",
+  "chapter": "C1",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 19
+ },
+ {
+  "id": "T1-20",
+  "question": "If a positive relationship exists between x and y,",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "an increase in x will cause y to decrease."
+   },
+   {
+    "letter": "B",
+    "text": "a decrease in x will cause y to increase."
+   },
+   {
+    "letter": "C",
+    "text": "the relationship will graph as an upward-sloping line."
+   },
+   {
+    "letter": "D",
+    "text": "the vertical intercept must be positive."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "the relationship will graph as an upward-sloping line.",
+  "chapter": "C1",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 20
+ },
+ {
+  "id": "T1-21",
+  "question": "An economic system",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "requires a grouping of private markets linked to one another."
+   },
+   {
+    "letter": "B",
+    "text": "is a particular set of institutional arrangements and a coordinating mechanism used to respond to the economizing problem."
+   },
+   {
+    "letter": "C",
+    "text": "requires some sort of centralized authority (such as government) to coordinate economic activity."
+   },
+   {
+    "letter": "D",
+    "text": "is a plan or scheme that allows a firm to make money at some other firm's expense."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "is a particular set of institutional arrangements and a coordinating mechanism used to respond to the economizing problem.",
+  "chapter": "C2",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 21
+ },
+ {
+  "id": "T1-22",
+  "question": "A fundamental difference between the command system and laissez-faire capitalism is that, in command systems,",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "the division of output is decided by central planning rather than by individuals operating freely through markets."
+   },
+   {
+    "letter": "B",
+    "text": "all economic decisions are made by the government, whereas there is no government in laissez-faire capitalism."
+   },
+   {
+    "letter": "C",
+    "text": "scarcity does not exist, whereas it does exist in laissez-faire capitalism."
+   },
+   {
+    "letter": "D",
+    "text": "money is not used, whereas it is used in laissez-faire capitalism."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "the division of output is decided by central planning rather than by individuals operating freely through markets.",
+  "chapter": "C2",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 22
+ },
+ {
+  "id": "T1-23",
+  "question": "Competition is the regulatory force in capitalism and limits abuse of economic power because",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "producers that charge more than the market price will lose sales to other producers."
+   },
+   {
+    "letter": "B",
+    "text": "producers that charge less than the market price will lose customers to other producers."
+   },
+   {
+    "letter": "C",
+    "text": "employers that pay more than the market wage rate will lose workers to other employers."
+   },
+   {
+    "letter": "D",
+    "text": "employers that pay less than market wage rate will attract workers from other employers."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "producers that charge more than the market price will lose sales to other producers.",
+  "chapter": "C2",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 23
+ },
+ {
+  "id": "T1-24",
+  "question": "Specialization is extensive in command and control economies.",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "True"
+   },
+   {
+    "letter": "B",
+    "text": "False"
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "False",
+  "chapter": "C2",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 24
+ },
+ {
+  "id": "T1-25",
+  "question": "Which of the following is one of the Five Fundamental Questions?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "Which products will be in scarce supply and which in excess supply?"
+   },
+   {
+    "letter": "B",
+    "text": "Who should appoint the head of the central bank?"
+   },
+   {
+    "letter": "C",
+    "text": "How much should society save?"
+   },
+   {
+    "letter": "D",
+    "text": "What goods and services will be produced?"
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "What goods and services will be produced?",
+  "chapter": "C2",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 25,
+  "ambiguous_chapters": [
+   "C1"
+  ]
+ },
+ {
+  "id": "T1-26",
+  "question": "From society's point of view, the economic function of profits and losses is to",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "promote the equal distribution of real assets and wealth."
+   },
+   {
+    "letter": "B",
+    "text": "achieve full employment and price level stability."
+   },
+   {
+    "letter": "C",
+    "text": "contribute to a more equal distribution of income."
+   },
+   {
+    "letter": "D",
+    "text": "reallocate resources from less-desired to more-desired uses."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "reallocate resources from less-desired to more-desired uses.",
+  "chapter": "C2",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 26
+ },
+ {
+  "id": "T1-27",
+  "question": "The news that restaurants like Shake Shack and Baskin-Robbins are responding to new consumer demand for Dubai chocolate–inspired desserts by putting them on the menu is an example of",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "consumer sovereignty."
+   },
+   {
+    "letter": "B",
+    "text": "least-cost production"
+   },
+   {
+    "letter": "C",
+    "text": "specialization."
+   },
+   {
+    "letter": "D",
+    "text": "creative destruction."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "consumer sovereignty.",
+  "chapter": "C2",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 27
+ },
+ {
+  "id": "T1-28",
+  "question": "The invisible hand refers to the",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "fact that the U.S. tax system redistributes income from the rich to the poor."
+   },
+   {
+    "letter": "B",
+    "text": "notion that, under competition, decisions motivated by self-interest promote the social interest."
+   },
+   {
+    "letter": "C",
+    "text": "tendency of monopolistic sellers to raise prices above competitive levels."
+   },
+   {
+    "letter": "D",
+    "text": "fact that government controls the functioning of the market system."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "notion that, under competition, decisions motivated by self-interest promote the social interest.",
+  "chapter": "C2",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 28
+ },
+ {
+  "id": "T1-29",
+  "question": "Refer to the diagram. Flow 2 represents",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "wage, rent, interest, and profit income."
+   },
+   {
+    "letter": "B",
+    "text": "land, labor, capital, and entrepreneurial ability."
+   },
+   {
+    "letter": "C",
+    "text": "goods and services."
+   },
+   {
+    "letter": "D",
+    "text": "consumption expenditures."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "land, labor, capital, and entrepreneurial ability.",
+  "chapter": "C2",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 29,
+  "image": "images/T1-29.png"
+ },
+ {
+  "id": "T1-30",
+  "question": "In a market system, employees and suppliers",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "are usually shielded from risk but at the cost of not sharing in the profits of the firm."
+   },
+   {
+    "letter": "B",
+    "text": "are usually shielded from risk and share in the profits of the firm."
+   },
+   {
+    "letter": "C",
+    "text": "are generally subject to as much risk as the owners of the firm but get to share in the profits."
+   },
+   {
+    "letter": "D",
+    "text": "bear as much risk as the owners of the firm but do not get to share in the profits."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "are usually shielded from risk but at the cost of not sharing in the profits of the firm.",
+  "chapter": "C2",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 30
+ },
+ {
+  "id": "T1-31",
+  "question": "A market",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "reflects upward sloping demand and downward sloping supply curves."
+   },
+   {
+    "letter": "B",
+    "text": "entails the exchange of goods, but not services."
+   },
+   {
+    "letter": "C",
+    "text": "is an institution that brings together buyers and sellers."
+   },
+   {
+    "letter": "D",
+    "text": "always requires face-to-face contact between buyer and seller."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "is an institution that brings together buyers and sellers.",
+  "chapter": "C2",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 31,
+  "ambiguous_chapters": [
+   "C3"
+  ]
+ },
+ {
+  "id": "T1-32",
+  "question": "Graphically, the market demand curve is",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "steeper than any individual demand curve that is part of it."
+   },
+   {
+    "letter": "B",
+    "text": "greater than the sum of the individual demand curves."
+   },
+   {
+    "letter": "C",
+    "text": "the horizontal sum of individual demand curves."
+   },
+   {
+    "letter": "D",
+    "text": "the vertical sum of individual demand curves."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "the horizontal sum of individual demand curves.",
+  "chapter": "C3",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 32
+ },
+ {
+  "id": "T1-33",
+  "question": "The construction of demand and supply curves assumes that the primary variable influencing decisions to produce and purchase goods is",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "price."
+   },
+   {
+    "letter": "B",
+    "text": "expectations."
+   },
+   {
+    "letter": "C",
+    "text": "preferences."
+   },
+   {
+    "letter": "D",
+    "text": "incomes."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "price.",
+  "chapter": "C3",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 33
+ },
+ {
+  "id": "T1-34",
+  "question": "An increase in the price of a product will reduce the amount of it purchased because",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "the higher price will signal to consumers that the good is of low quality."
+   },
+   {
+    "letter": "B",
+    "text": "the higher price means that real incomes have risen."
+   },
+   {
+    "letter": "C",
+    "text": "consumers will substitute other products for the one whose price has risen."
+   },
+   {
+    "letter": "D",
+    "text": "consumers substitute relatively high-priced products for relatively low-priced products."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "consumers will substitute other products for the one whose price has risen.",
+  "chapter": "C3",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 34
+ },
+ {
+  "id": "T1-35",
+  "question": "A recent study found that an increase in the federal tax on beer (which would increase the price of beer) would reduce the demand for marijuana. Based on this information we can conclude that",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "beer and marijuana are substitute goods."
+   },
+   {
+    "letter": "B",
+    "text": "beer and marijuana are complementary goods."
+   },
+   {
+    "letter": "C",
+    "text": "beer is an inferior good."
+   },
+   {
+    "letter": "D",
+    "text": "marijuana is an inferior good."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "beer and marijuana are complementary goods.",
+  "chapter": "C3",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 35
+ },
+ {
+  "id": "T1-36",
+  "question": "Refer to the diagram. A decrease in supply is depicted by a",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "move from point x to point y."
+   },
+   {
+    "letter": "B",
+    "text": "[formula7.mml]"
+   },
+   {
+    "letter": "C",
+    "text": "[formula8.mml]"
+   },
+   {
+    "letter": "D",
+    "text": "move from point y to point x."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "[formula8.mml]",
+  "chapter": "C3",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 36,
+  "image": "images/T1-36.png"
+ },
+ {
+  "id": "T1-37",
+  "question": "(Advanced analysis) The equation for the supply curve in the diagram shown is approximately",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "P = 4 + 0.3Q."
+   },
+   {
+    "letter": "B",
+    "text": "P = 4 + 2Q."
+   },
+   {
+    "letter": "C",
+    "text": "P = 4 + 0.5Q."
+   },
+   {
+    "letter": "D",
+    "text": "P = 4 − 3Q."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "P = 4 + 0.3Q.",
+  "chapter": "C3",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 37,
+  "image": "images/T1-37.png"
+ },
+ {
+  "id": "T1-38",
+  "question": "A leftward shift of a product supply curve might be caused by",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "an improvement in the relevant technique of production."
+   },
+   {
+    "letter": "B",
+    "text": "a decline in the prices of needed inputs."
+   },
+   {
+    "letter": "C",
+    "text": "an increase in consumer incomes."
+   },
+   {
+    "letter": "D",
+    "text": "some firms leaving an industry."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "some firms leaving an industry.",
+  "chapter": "C3",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 38
+ },
+ {
+  "id": "T1-39",
+  "question": "Assume a drought in the Great Plains reduces the supply of wheat. Noting that wheat is a basic ingredient in the production of bread, and potatoes are a consumer substitute for bread, we would expect the price of wheat to",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "rise, the supply of bread to increase, and the demand for potatoes to increase."
+   },
+   {
+    "letter": "B",
+    "text": "rise, the supply of bread to decrease, and the demand for potatoes to increase."
+   },
+   {
+    "letter": "C",
+    "text": "rise, the supply of bread to decrease, and the demand for potatoes to decrease."
+   },
+   {
+    "letter": "D",
+    "text": "fall, the supply of bread to increase, and the demand for potatoes to increase."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "rise, the supply of bread to decrease, and the demand for potatoes to increase.",
+  "chapter": "C3",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 39
+ },
+ {
+  "id": "T1-40",
+  "question": "The price at which the intentions of the buyers and sellers exactly match is the",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "market-clearing price."
+   },
+   {
+    "letter": "B",
+    "text": "future price of the product."
+   },
+   {
+    "letter": "C",
+    "text": "current price of the product."
+   },
+   {
+    "letter": "D",
+    "text": "All of these choices are correct."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "market-clearing price.",
+  "chapter": "C3",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 40
+ },
+ {
+  "id": "T1-41",
+  "question": "Answer the question based on the given supply and demand data for wheat. ------------------------------------------------------------------------------ Bushels Demanded per Month Price per Bushel Bushels Supplied per Month ---------------------------- -------------------- ---------------------------- 45 $ 5 77 50 4 73 56 3 68 61 2 61 67 1 57 ------------------------------------------------------------------------------ Equilibrium price will be\n\n| Bushels Demanded per Month | Price per Bushel | Bushels Supplied per Month |\n|---|---|---|\n| 45 | $5 | 77 |\n| 50 | $4 | 73 |\n| 56 | $3 | 68 |\n| 61 | $2 | 61 |\n| 67 | $1 | 57 |",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "$4."
+   },
+   {
+    "letter": "B",
+    "text": "$3."
+   },
+   {
+    "letter": "C",
+    "text": "$2."
+   },
+   {
+    "letter": "D",
+    "text": "$1."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "$2.",
+  "chapter": "C3",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 41
+ },
+ {
+  "id": "T1-42",
+  "question": "Refer to the diagram. The equilibrium price and quantity in this market will be",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "$1.00 and 200."
+   },
+   {
+    "letter": "B",
+    "text": "$1.60 and 130."
+   },
+   {
+    "letter": "C",
+    "text": "$0.50 and 130."
+   },
+   {
+    "letter": "D",
+    "text": "$1.60 and 290."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "$1.00 and 200.",
+  "chapter": "C3",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 42,
+  "image": "images/T1-42.png"
+ },
+ {
+  "id": "T1-43",
+  "question": "(Advanced analysis) The demand for commodity X is represented by the equation P = 10 − 0.2Q and supply by the equation P = 2 + 0.2Q. The equilibrium quantity is",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "10."
+   },
+   {
+    "letter": "B",
+    "text": "20."
+   },
+   {
+    "letter": "C",
+    "text": "15."
+   },
+   {
+    "letter": "D",
+    "text": "30."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "20.",
+  "chapter": "C3",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 43
+ },
+ {
+  "id": "T1-44",
+  "question": "Suppose that in each of four successive years, producers sell more of their product and at lower prices. This could be explained",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "by small annual increases in supply accompanied by large annual increases in demand."
+   },
+   {
+    "letter": "B",
+    "text": "in terms of a stable supply curve and increasing demand."
+   },
+   {
+    "letter": "C",
+    "text": "in terms of a stable demand curve and increasing supply."
+   },
+   {
+    "letter": "D",
+    "text": "as an exception to the law of supply."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "in terms of a stable demand curve and increasing supply.",
+  "chapter": "C3",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 44
+ },
+ {
+  "id": "T1-45",
+  "question": "Refer to the diagram, which shows demand and supply conditions in the competitive market for product X. Given D0, if the supply curve moved from S0 to S1, then",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "supply has increased and equilibrium quantity has decreased."
+   },
+   {
+    "letter": "B",
+    "text": "supply has decreased and equilibrium quantity has decreased."
+   },
+   {
+    "letter": "C",
+    "text": "there has been an increase in the quantity supplied."
+   },
+   {
+    "letter": "D",
+    "text": "supply has increased and price has risen to G."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "supply has decreased and equilibrium quantity has decreased.",
+  "chapter": "C3",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 45,
+  "image": "images/T1-45.png"
+ },
+ {
+  "id": "T1-46",
+  "question": "If the supply and demand curves for a product both decrease, then equilibrium",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "quantity must fall and equilibrium price must rise."
+   },
+   {
+    "letter": "B",
+    "text": "price must fall, but equilibrium quantity may rise, fall, or remain unchanged."
+   },
+   {
+    "letter": "C",
+    "text": "quantity must decline, but equilibrium price may rise, fall, or remain unchanged."
+   },
+   {
+    "letter": "D",
+    "text": "quantity and equilibrium price must both decline."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "quantity must decline, but equilibrium price may rise, fall, or remain unchanged.",
+  "chapter": "C3",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 46
+ },
+ {
+  "id": "T1-47",
+  "question": "A decrease in the number of consumers of product X will",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "decrease S, decrease P, and decrease Q."
+   },
+   {
+    "letter": "B",
+    "text": "increase D, increase P, and increase Q."
+   },
+   {
+    "letter": "C",
+    "text": "decrease D, decrease P, and decrease Q."
+   },
+   {
+    "letter": "D",
+    "text": "decrease D, decrease P, and increase Q."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "decrease D, decrease P, and decrease Q.",
+  "chapter": "C3",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 47
+ },
+ {
+  "id": "T1-48",
+  "question": "(Advanced analysis) The demand for commodity X is represented by the equation P = 10 − 0.2Q and supply by the equation P = 2 + 0.2Q. If demand changes from P = 10 − 0.2Q to P = 7 − 0.3Q, the new equilibrium price is",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "$2."
+   },
+   {
+    "letter": "B",
+    "text": "$4."
+   },
+   {
+    "letter": "C",
+    "text": "$6."
+   },
+   {
+    "letter": "D",
+    "text": "$7."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "$4.",
+  "chapter": "C3",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 48
+ },
+ {
+  "id": "T1-49",
+  "question": "Refer to the table. In relation to column (3), a change from column (4) to column (5) would most likely be caused by\n\n| (1) Qd | (2) Qd | (3) Price | (4) Qs | (5) Qs |\n|---|---|---|---|---|\n| 50 | 40 | $10 | 70 | 80 |\n| 60 | 50 | $9 | 60 | 70 |\n| 80 | 60 | $8 | 50 | 60 |\n| 90 | 70 | $7 | 40 | 50 |\n| 100 | 80 | $6 | 30 | 40 |",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "government placing an excise tax on the good."
+   },
+   {
+    "letter": "B",
+    "text": "an improvement in production technology."
+   },
+   {
+    "letter": "C",
+    "text": "an increase in consumer income."
+   },
+   {
+    "letter": "D",
+    "text": "an increase in input prices."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "an improvement in production technology.",
+  "chapter": "C3",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 49
+ },
+ {
+  "id": "T1-50",
+  "question": "A price ceiling in a competitive market will result in persistent surpluses of the product.",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "True"
+   },
+   {
+    "letter": "B",
+    "text": "False"
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "False",
+  "chapter": "C3",
+  "source_type": "exam",
+  "source": "Test 1",
+  "source_number": 50
+ }
+]

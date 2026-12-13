@@ -4,7 +4,7 @@ a site to study villanova intro to micro, vibe coded by claude, with all questio
 
 ## Question bank format
 
-Questions live in `data/` as JSON files, one file per source document (e.g. `data/C3_quiz.json`, `data/Test1_C3.json`). Each file is a list of questions. Diagrams are in `images/`, named after the question id. All questions are multiple choice (true/false uses A = True, B = False).
+Questions live in `data/` as JSON files, one file per source document (e.g. `data/C3_quiz.json`, `data/Test1.json`). Each file is a list of questions. Diagrams are in `images/`, named after the question id. All questions are multiple choice (true/false uses A = True, B = False).
 
 | Field | Meaning |
 |---|---|

@@ -1,0 +1,266 @@
+[
+ {
+  "id": "C6Q-01",
+  "question": "The price elasticity of demand coefficient measures",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "buyer responsiveness to price changes."
+   },
+   {
+    "letter": "B",
+    "text": "the extent to which a demand curve shifts as incomes change."
+   },
+   {
+    "letter": "C",
+    "text": "the slope of the demand curve."
+   },
+   {
+    "letter": "D",
+    "text": "how far business executives can stretch their fixed costs."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "buyer responsiveness to price changes.",
+  "chapter": "C6",
+  "source_type": "quiz",
+  "source": "C6 quiz",
+  "source_number": 1
+ },
+ {
+  "id": "C6Q-02",
+  "question": "The demand for a product is inelastic with respect to price if",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "consumers are largely unresponsive to a per unit price change."
+   },
+   {
+    "letter": "B",
+    "text": "the elasticity coefficient is greater than 1."
+   },
+   {
+    "letter": "C",
+    "text": "a drop in price is accompanied by a decrease in the quantity demanded."
+   },
+   {
+    "letter": "D",
+    "text": "a drop in price is accompanied by an increase in the quantity demanded."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "consumers are largely unresponsive to a per unit price change.",
+  "chapter": "C6",
+  "source_type": "quiz",
+  "source": "C6 quiz",
+  "source_number": 2
+ },
+ {
+  "id": "C6Q-03",
+  "question": "When the percentage change in price is greater than the resulting percentage change in quantity demanded,",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "a decrease in price will increase total revenue."
+   },
+   {
+    "letter": "B",
+    "text": "demand may be either elastic or inelastic."
+   },
+   {
+    "letter": "C",
+    "text": "an increase in price will increase total revenue."
+   },
+   {
+    "letter": "D",
+    "text": "demand is elastic."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "an increase in price will increase total revenue.",
+  "chapter": "C6",
+  "source_type": "quiz",
+  "source": "C6 quiz",
+  "source_number": 3
+ },
+ {
+  "id": "C6Q-04",
+  "question": "A manufacturer of frozen pizzas found that total revenue decreased when price was lowered from $5 to $4. It was also found that total revenue decreased when price was raised from $5 to $6. Thus,",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "the demand for pizza is elastic above $5 and inelastic below $5."
+   },
+   {
+    "letter": "B",
+    "text": "the demand for pizza is elastic both above and below $5."
+   },
+   {
+    "letter": "C",
+    "text": "the demand for pizza is inelastic above $5 and elastic below $5."
+   },
+   {
+    "letter": "D",
+    "text": "$5 is not the equilibrium price of pizza."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "the demand for pizza is elastic above $5 and inelastic below $5.",
+  "chapter": "C6",
+  "source_type": "quiz",
+  "source": "C6 quiz",
+  "source_number": 4
+ },
+ {
+  "id": "C6Q-05",
+  "question": "Generally speaking, the demand for luxury goods is more price elastic than is the demand for necessities.",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "True"
+   },
+   {
+    "letter": "B",
+    "text": "False"
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "True",
+  "chapter": "C6",
+  "source_type": "quiz",
+  "source": "C6 quiz",
+  "source_number": 5
+ },
+ {
+  "id": "C6Q-06",
+  "question": "The smaller the number of good substitutes for a product, the greater will be the price elasticity of demand for it.",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "True"
+   },
+   {
+    "letter": "B",
+    "text": "False"
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "False",
+  "chapter": "C6",
+  "source_type": "quiz",
+  "source": "C6 quiz",
+  "source_number": 6
+ },
+ {
+  "id": "C6Q-07",
+  "question": "The main determinant of elasticity of supply is the",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "number of close substitutes for the product available to consumers."
+   },
+   {
+    "letter": "B",
+    "text": "amount of time the producer has to adjust inputs in response to a price change."
+   },
+   {
+    "letter": "C",
+    "text": "urgency of consumer wants for the product."
+   },
+   {
+    "letter": "D",
+    "text": "number of uses for the product."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "amount of time the producer has to adjust inputs in response to a price change.",
+  "chapter": "C6",
+  "source_type": "quiz",
+  "source": "C6 quiz",
+  "source_number": 7
+ },
+ {
+  "id": "C6Q-08",
+  "question": "| Price | Quantity Supplied |\n| --- | --- |\n| $10 | 10 |\n| 8 | 9 |\n| 6 | 8 |\n| 4 | 7 |\n| 2 | 6 |\n\nRefer to the table. Over the $8–$6 price range, supply is",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "inelastic."
+   },
+   {
+    "letter": "B",
+    "text": "elastic."
+   },
+   {
+    "letter": "C",
+    "text": "perfectly inelastic."
+   },
+   {
+    "letter": "D",
+    "text": "perfectly elastic."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "inelastic.",
+  "chapter": "C6",
+  "source_type": "quiz",
+  "source": "C6 quiz",
+  "source_number": 8
+ },
+ {
+  "id": "C6Q-09",
+  "question": "Suppose the income elasticity of demand for secondhand clothing at the Salvation Army thrift store is −0.5. This means that",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "a 12 percent increase in income will decrease the purchase of secondhand clothing by 6 percent."
+   },
+   {
+    "letter": "B",
+    "text": "a 12 percent increase in income will decrease the purchase of secondhand clothing by 24 percent."
+   },
+   {
+    "letter": "C",
+    "text": "a 12 percent increase in income will increase the purchase of secondhand clothing by 6 percent."
+   },
+   {
+    "letter": "D",
+    "text": "secondhand clothes are a normal good."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "a 12 percent increase in income will decrease the purchase of secondhand clothing by 6 percent.",
+  "chapter": "C6",
+  "source_type": "quiz",
+  "source": "C6 quiz",
+  "source_number": 9
+ },
+ {
+  "id": "C6Q-10",
+  "question": "The formula for cross elasticity of demand is percentage change in",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "quantity demanded of X ÷ percentage change in price of X."
+   },
+   {
+    "letter": "B",
+    "text": "quantity demanded of X ÷ percentage change in income."
+   },
+   {
+    "letter": "C",
+    "text": "quantity demanded of X ÷ percentage change in price of Y."
+   },
+   {
+    "letter": "D",
+    "text": "price of X ÷ percentage change in quantity demanded of Y."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "quantity demanded of X ÷ percentage change in price of Y.",
+  "chapter": "C6",
+  "source_type": "quiz",
+  "source": "C6 quiz",
+  "source_number": 10
+ }
+]

@@ -1,0 +1,311 @@
+[
+ {
+  "id": "C4Q-01",
+  "question": "Market failures",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "are only a concern when they result in prices that are too high."
+   },
+   {
+    "letter": "B",
+    "text": "apply exclusively to situations where markets do not produce any of an economically desirable good."
+   },
+   {
+    "letter": "C",
+    "text": "result in overproduction or underproduction of a good."
+   },
+   {
+    "letter": "D",
+    "text": "result from government interference in markets."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "result in overproduction or underproduction of a good.",
+  "chapter": "C4",
+  "source_type": "quiz",
+  "source": "C4 quiz",
+  "source_number": 1
+ },
+ {
+  "id": "C4Q-02",
+  "question": "If the demand curve reflects consumers' full willingness to pay, and the supply curve reflects all costs of production, then which of the following is true?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "The benefit surpluses shared between consumers and producers will be maximized."
+   },
+   {
+    "letter": "B",
+    "text": "The benefit surpluses received by consumers and producers will be equal."
+   },
+   {
+    "letter": "C",
+    "text": "There will be no consumer or producer surplus."
+   },
+   {
+    "letter": "D",
+    "text": "Consumer surplus will be maximized, and producer surplus will be minimized."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "The benefit surpluses shared between consumers and producers will be maximized.",
+  "chapter": "C4",
+  "source_type": "quiz",
+  "source": "C4 quiz",
+  "source_number": 2
+ },
+ {
+  "id": "C4Q-03",
+  "question": "Refer to the graph. Which of the following areas best represent the efficiency loss from underproduction?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "a+c"
+   },
+   {
+    "letter": "B",
+    "text": "e+f"
+   },
+   {
+    "letter": "C",
+    "text": "a+b+c+d"
+   },
+   {
+    "letter": "D",
+    "text": "b+d"
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "b+d",
+  "chapter": "C4",
+  "source_type": "quiz",
+  "source": "C4 quiz",
+  "source_number": 3,
+  "image": "images/C4Q-03.png"
+ },
+ {
+  "id": "C4Q-04",
+  "question": "Deadweight losses",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "are realized in competitive markets that are not producing at equilibrium."
+   },
+   {
+    "letter": "B",
+    "text": "occur when the market fails to produce these units for which a consumer is willing to pay more than a producer is willing to accept."
+   },
+   {
+    "letter": "C",
+    "text": "cause society to suffer a loss of net benefits."
+   },
+   {
+    "letter": "D",
+    "text": "All of these choices are correct."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "All of these choices are correct.",
+  "chapter": "C4",
+  "source_type": "quiz",
+  "source": "C4 quiz",
+  "source_number": 4
+ },
+ {
+  "id": "C4Q-05",
+  "question": "A negative externality or spillover cost occurs when",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "firms fail to achieve allocative efficiency."
+   },
+   {
+    "letter": "B",
+    "text": "firms fail to achieve productive efficiency."
+   },
+   {
+    "letter": "C",
+    "text": "the price of a good exceeds the marginal cost of producing it."
+   },
+   {
+    "letter": "D",
+    "text": "the total cost of producing a good exceeds the costs borne by the producer."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "the total cost of producing a good exceeds the costs borne by the producer.",
+  "chapter": "C4",
+  "source_type": "quiz",
+  "source": "C4 quiz",
+  "source_number": 5
+ },
+ {
+  "id": "C4Q-06",
+  "question": "The socially optimal amount of pollution abatement occurs where society's marginal",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "benefit of abatement exceeds its marginal cost of abatement by the greatest amount."
+   },
+   {
+    "letter": "B",
+    "text": "benefit of abatement equals its marginal cost of abatement."
+   },
+   {
+    "letter": "C",
+    "text": "benefit of abatement is zero."
+   },
+   {
+    "letter": "D",
+    "text": "cost of abatement is at its maximum."
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "benefit of abatement equals its marginal cost of abatement.",
+  "chapter": "C4",
+  "source_type": "quiz",
+  "source": "C4 quiz",
+  "source_number": 6
+ },
+ {
+  "id": "C4Q-07",
+  "question": "The marginal benefit to society of reducing pollution declines with increases in pollution abatement because of the law of",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "increasing costs."
+   },
+   {
+    "letter": "B",
+    "text": "diminishing returns."
+   },
+   {
+    "letter": "C",
+    "text": "diminishing marginal utility."
+   },
+   {
+    "letter": "D",
+    "text": "conservation of matter and energy."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "diminishing marginal utility.",
+  "chapter": "C4",
+  "source_type": "quiz",
+  "source": "C4 quiz",
+  "source_number": 7
+ },
+ {
+  "id": "C4Q-08",
+  "question": "The marginal cost to society of reducing pollution rises with increases in pollution abatement because of the law of",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "diminishing marginal utility."
+   },
+   {
+    "letter": "B",
+    "text": "conservation of matter and energy."
+   },
+   {
+    "letter": "C",
+    "text": "demand."
+   },
+   {
+    "letter": "D",
+    "text": "increasing opportunity costs."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "increasing opportunity costs.",
+  "chapter": "C4",
+  "source_type": "quiz",
+  "source": "C4 quiz",
+  "source_number": 8
+ },
+ {
+  "id": "C4Q-09",
+  "question": "Suppose that the technology of pollution-control equipment improved noticeably. We would expect",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "the cost of pollution abatement to fall."
+   },
+   {
+    "letter": "B",
+    "text": "society's marginal cost curve of pollution abatement to shift rightward."
+   },
+   {
+    "letter": "C",
+    "text": "the optimal level of pollution abatement to rise."
+   },
+   {
+    "letter": "D",
+    "text": "All of these choices are correct."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "All of these choices are correct.",
+  "chapter": "C4",
+  "source_type": "quiz",
+  "source": "C4 quiz",
+  "source_number": 9
+ },
+ {
+  "id": "C4Q-10",
+  "question": "Buyers will opt out of markets in which",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "there are significant negative externalities."
+   },
+   {
+    "letter": "B",
+    "text": "standardized products are being produced."
+   },
+   {
+    "letter": "C",
+    "text": "there is inadequate information about sellers and their products."
+   },
+   {
+    "letter": "D",
+    "text": "there are only foreign sellers."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "there is inadequate information about sellers and their products.",
+  "chapter": "C4",
+  "source_type": "quiz",
+  "source": "C4 quiz",
+  "source_number": 10
+ },
+ {
+  "id": "C4Q-11",
+  "question": "Sellers will opt out of markets in which",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "there are significant negative externalities."
+   },
+   {
+    "letter": "B",
+    "text": "standardized products exist."
+   },
+   {
+    "letter": "C",
+    "text": "there are only foreign buyers."
+   },
+   {
+    "letter": "D",
+    "text": "information about buyers is inadequate which allows some buyers to consequently impose high costs on the sellers."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "information about buyers is inadequate which allows some buyers to consequently impose high costs on the sellers.",
+  "chapter": "C4",
+  "source_type": "quiz",
+  "source": "C4 quiz",
+  "source_number": 11
+ }
+]

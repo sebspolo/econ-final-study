@@ -475,10 +475,7 @@
   "chapter": "C9",
   "source_type": "exam",
   "source": "Test 3",
-  "source_number": 17,
-  "ambiguous_chapters": [
-   "C11"
-  ]
+  "source_number": 17
  },
  {
   "id": "T3-18",
@@ -1222,10 +1219,7 @@
   "chapter": "C10",
   "source_type": "exam",
   "source": "Test 3",
-  "source_number": 44,
-  "ambiguous_chapters": [
-   "C11"
-  ]
+  "source_number": 44
  },
  {
   "id": "T3-45",
@@ -1499,10 +1493,7 @@
   "chapter": "C11",
   "source_type": "exam",
   "source": "Test 3",
-  "source_number": 54,
-  "ambiguous_chapters": [
-   "C10"
-  ]
+  "source_number": 54
  },
  {
   "id": "T3-55",
@@ -1530,10 +1521,7 @@
   "chapter": "C11",
   "source_type": "exam",
   "source": "Test 3",
-  "source_number": 55,
-  "ambiguous_chapters": [
-   "C10"
-  ]
+  "source_number": 55
  },
  {
   "id": "T3-56",

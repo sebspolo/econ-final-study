@@ -166,10 +166,7 @@
   "chapter": "C1",
   "source_type": "exam",
   "source": "Test 1",
-  "source_number": 6,
-  "ambiguous_chapters": [
-   "C3"
-  ]
+  "source_number": 6
  },
  {
   "id": "T1-07",
@@ -281,10 +278,7 @@
   "chapter": "C1",
   "source_type": "exam",
   "source": "Test 1",
-  "source_number": 10,
-  "ambiguous_chapters": [
-   "C3"
-  ]
+  "source_number": 10
  },
  {
   "id": "T1-11",
@@ -313,10 +307,7 @@
   "source_type": "exam",
   "source": "Test 1",
   "source_number": 11,
-  "image": "images/T1-11.png",
-  "ambiguous_chapters": [
-   "C3"
-  ]
+  "image": "images/T1-11.png"
  },
  {
   "id": "T1-12",
@@ -702,10 +693,7 @@
   "chapter": "C2",
   "source_type": "exam",
   "source": "Test 1",
-  "source_number": 25,
-  "ambiguous_chapters": [
-   "C1"
-  ]
+  "source_number": 25
  },
  {
   "id": "T1-26",
@@ -874,10 +862,7 @@
   "chapter": "C2",
   "source_type": "exam",
   "source": "Test 1",
-  "source_number": 31,
-  "ambiguous_chapters": [
-   "C3"
-  ]
+  "source_number": 31
  },
  {
   "id": "T1-32",

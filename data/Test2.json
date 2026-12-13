@@ -592,10 +592,7 @@
   "chapter": "C4",
   "source_type": "exam",
   "source": "Test 2",
-  "source_number": 22,
-  "ambiguous_chapters": [
-   "C5"
-  ]
+  "source_number": 22
  },
  {
   "id": "T2-23",
@@ -623,10 +620,7 @@
   "chapter": "C4",
   "source_type": "exam",
   "source": "Test 2",
-  "source_number": 23,
-  "ambiguous_chapters": [
-   "C5"
-  ]
+  "source_number": 23
  },
  {
   "id": "T2-24",

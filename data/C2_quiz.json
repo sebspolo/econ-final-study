@@ -1,0 +1,254 @@
+[
+ {
+  "id": "C2Q-01",
+  "question": "Which of the following is a distinguishing feature of laissez-faire capitalism?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "public ownership of all capital"
+   },
+   {
+    "letter": "B",
+    "text": "central planning"
+   },
+   {
+    "letter": "C",
+    "text": "minimal government intervention"
+   },
+   {
+    "letter": "D",
+    "text": "an economy based on bartering"
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "minimal government intervention",
+  "chapter": "C2",
+  "source_type": "quiz",
+  "source": "C2 quiz",
+  "source_number": 1
+ },
+ {
+  "id": "C2Q-02",
+  "question": "Examples of command economies are",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "the United States and Japan."
+   },
+   {
+    "letter": "B",
+    "text": "Sweden and Norway."
+   },
+   {
+    "letter": "C",
+    "text": "Mexico and Brazil."
+   },
+   {
+    "letter": "D",
+    "text": "Cuba and North Korea."
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "Cuba and North Korea.",
+  "chapter": "C2",
+  "source_type": "quiz",
+  "source": "C2 quiz",
+  "source_number": 2
+ },
+ {
+  "id": "C2Q-03",
+  "question": "Which of the following is not a typical characteristic of a market system?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "freedom of choice"
+   },
+   {
+    "letter": "B",
+    "text": "government ownership of most property resources"
+   },
+   {
+    "letter": "C",
+    "text": "competition in product and resource markets"
+   },
+   {
+    "letter": "D",
+    "text": "use of money"
+   }
+  ],
+  "correct_letter": "B",
+  "correct_text": "government ownership of most property resources",
+  "chapter": "C2",
+  "source_type": "quiz",
+  "source": "C2 quiz",
+  "source_number": 3
+ },
+ {
+  "id": "C2Q-04",
+  "question": "Which of the following is a fundamental characteristic of the market system?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "property rights"
+   },
+   {
+    "letter": "B",
+    "text": "central planning by government"
+   },
+   {
+    "letter": "C",
+    "text": "unselfish behavior"
+   },
+   {
+    "letter": "D",
+    "text": "government-set wages and prices"
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "property rights",
+  "chapter": "C2",
+  "source_type": "quiz",
+  "source": "C2 quiz",
+  "source_number": 4
+ },
+ {
+  "id": "C2Q-05",
+  "question": "If competitive industry Y is incurring substantial losses, output will",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "expand as resources move toward industry Y."
+   },
+   {
+    "letter": "B",
+    "text": "contract as resources move toward industry Y."
+   },
+   {
+    "letter": "C",
+    "text": "contract as resources move away from industry Y."
+   },
+   {
+    "letter": "D",
+    "text": "expand as resources move away from industry Y."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "contract as resources move away from industry Y.",
+  "chapter": "C2",
+  "source_type": "quiz",
+  "source": "C2 quiz",
+  "source_number": 5
+ },
+ {
+  "id": "C2Q-06",
+  "question": "Which of the following best describes the concept of the invisible hand?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "The desires of resource suppliers and producers to further their own self-interest will automatically further the public interest."
+   },
+   {
+    "letter": "B",
+    "text": "The inability to substitute resources creates a conflict between private and public interests and calls for government intervention."
+   },
+   {
+    "letter": "C",
+    "text": "The market system is the best system for overcoming the scarce resources-unlimited wants problem."
+   },
+   {
+    "letter": "D",
+    "text": "Central direction by the government will improve resource allocation in a capitalistic economy."
+   }
+  ],
+  "correct_letter": "A",
+  "correct_text": "The desires of resource suppliers and producers to further their own self-interest will automatically further the public interest.",
+  "chapter": "C2",
+  "source_type": "quiz",
+  "source": "C2 quiz",
+  "source_number": 6
+ },
+ {
+  "id": "C2Q-07",
+  "question": "The simple circular flow model shows that",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "households are on the buying side of both product and resource markets."
+   },
+   {
+    "letter": "B",
+    "text": "businesses are on the selling side of both product and resource markets."
+   },
+   {
+    "letter": "C",
+    "text": "households are on the selling side of the resource market and on the buying side of the product market."
+   },
+   {
+    "letter": "D",
+    "text": "businesses are on the buying side of the product market and on the selling side of the resource market."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "households are on the selling side of the resource market and on the buying side of the product market.",
+  "chapter": "C2",
+  "source_type": "quiz",
+  "source": "C2 quiz",
+  "source_number": 7
+ },
+ {
+  "id": "C2Q-08",
+  "question": "The two basic markets shown by the simple circular flow model are",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "capital goods and consumer goods."
+   },
+   {
+    "letter": "B",
+    "text": "competitive and regulated."
+   },
+   {
+    "letter": "C",
+    "text": "product and resource."
+   },
+   {
+    "letter": "D",
+    "text": "household and business."
+   }
+  ],
+  "correct_letter": "C",
+  "correct_text": "product and resource.",
+  "chapter": "C2",
+  "source_type": "quiz",
+  "source": "C2 quiz",
+  "source_number": 8
+ },
+ {
+  "id": "C2Q-09",
+  "question": "Benjamin and Evelyn are the owners of a bicycle shop. They invested $100,000 each and pay an employee named Noah $28,000 per year. This year’s revenues are $300,000, while costs are $240,000. Who will receive the $60,000 in profit?",
+  "choices": [
+   {
+    "letter": "A",
+    "text": "just Noah"
+   },
+   {
+    "letter": "B",
+    "text": "No one, they had a loss of $60,000."
+   },
+   {
+    "letter": "C",
+    "text": "The three of them, Benjamin, Evelyn, and Noah will share the profits."
+   },
+   {
+    "letter": "D",
+    "text": "Benjamin and Evelyn"
+   }
+  ],
+  "correct_letter": "D",
+  "correct_text": "Benjamin and Evelyn",
+  "chapter": "C2",
+  "source_type": "quiz",
+  "source": "C2 quiz",
+  "source_number": 9
+ }
+]

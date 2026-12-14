@@ -421,7 +421,7 @@ function chooseLetter(l) {
     }
   }
   else if (a.answers[id] === l) delete a.answers[id]; // click again to clear
-  else { a.answers[id] = l; if (a.cur < a.qids.length - 1) a.cur++; } // auto-advance in at-end mode
+  else a.answers[id] = l;
   persist(); render();
 }
 
